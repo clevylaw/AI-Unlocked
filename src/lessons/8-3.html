@@ -1,51 +1,51 @@
 <!--
 {
-  "slug": "courts-and-ai",
-  "title": "Courts, candor and AI rules",
-  "intro": "Courts expect the same accuracy whether a person or a machine wrote the first draft. Some courts and judges have added their own AI rules.",
+  "slug": "laws-that-regulate-ai",
+  "title": "Laws that regulate AI",
+  "intro": "Lawmakers are writing rules for AI itself. Clients will ask about them, and they change often.",
   "tryIt": {
     "tool": "A chatbot that can search the web, such as ChatGPT, Gemini or Perplexity",
-    "prompt": "Find the official website for a court near me, [name the court]. Where on that site would I find local rules and each judge's standing orders? Give me the links. (Then open the site yourself and look for any rule about generative AI.)"
+    "prompt": "What is the current status of the EU AI Act's rules for high-risk AI systems, and when do they apply? Give the official sources. (Then check the dates on the official EU website yourself, because they have changed.)"
   },
   "quiz": {
-    "q": "Under the Northern District of Texas's Local Civil Rule 7.2(f), what must a brief prepared using generative AI include?",
+    "q": "How does the EU AI Act sort AI systems?",
     "opts": [
-      "Nothing, as long as the lawyer checked it",
-      "A copy of every prompt the lawyer used",
-      "A statement on its first page, under the heading \"Use of Generative Artificial Intelligence\"",
-      "Written permission from the judge"
+      "By the size of the company that built or sells the AI",
+      "By the country where the AI was developed",
+      "By risk, with the strictest rules for high-risk uses",
+      "By whether the AI is open or closed source"
     ],
     "correct": 2,
-    "feedback": "The rule requires the disclosure on the first page under that heading, and the judge can ask which parts AI prepared. Filing a brief without the disclosure counts as certifying that no part of it was prepared using generative AI."
+    "feedback": "The EU AI Act takes a risk-based approach. Some uses are banned, high-risk uses have strict duties, and lower-risk uses have lighter rules such as telling people they are talking to an AI."
   },
-  "tech": "In federal court, Rule 11 of the Federal Rules of Civil Procedure says that by signing a filing, a lawyer certifies that its legal contentions are warranted by existing law or a nonfrivolous argument, after a reasonable inquiry. Model Rule 3.3 forbids knowingly making false statements of law or fact to a tribunal and requires correcting them. Many state courts have their own versions of both rules.",
+  "tech": "The EU AI Act entered into force in August 2024 and applies in stages. Bans on certain practices came first, then rules for general-purpose AI models, then rules for high-risk systems. In July 2026, the EU adopted a package of changes called the digital omnibus on AI, Regulation (EU) 2026/1744, which took effect on July 27, 2026. It moves the high-risk deadlines to December 2, 2027, for stand-alone systems and August 2, 2028, for AI built into regulated products. Check the version in force on EUR-Lex before advising anyone. In April 2023, several U.S. federal agencies, including the FTC and the EEOC, issued a joint statement that existing laws on consumer protection and discrimination apply to AI. Agency priorities have shifted since, so check current guidance.",
   "sources": [
-    {
-      "title": "N.D. Tex. Loc. Civ. R. 7.2(f) (Local Civil Rules, eff. Sept. 1, 2026)",
-      "url": "https://www.txnd.uscourts.gov/sites/default/files/documents/CIVRULES.pdf"
-    },
-    {
-      "title": "U.S. Dist. Ct. for the N.D. Tex., Judge Brantley Starr, *Judge-Specific Requirements*",
-      "url": "https://www.txnd.uscourts.gov/judge/judge-brantley-starr"
-    },
-    {
-      "title": "*Mata v. Avianca, Inc.*, 678 F. Supp. 3d 443 (S.D.N.Y. 2023) (opinion and order on sanctions)",
-      "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0.pdf"
-    },
-    {
-      "title": "ABA Comm. on Ethics & Pro. Resp., Formal Op. 512, *Generative Artificial Intelligence Tools* (July 29, 2024)",
-      "url": "https://www.americanbar.org/content/dam/aba/administrative/professional_responsibility/ethics-opinions/aba-formal-opinion-512.pdf"
-    }
+    {"title": "Regulation (EU) 2024/1689 (Artificial Intelligence Act), OJ L, 12.7.2024", "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"},
+    {"title": "Regulation (EU) 2026/1744 (Digital Omnibus on AI), OJ L, 24.7.2026", "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj"},
+    {"title": "Colo. S.B. 24-205 (2024), *Consumer Protections for Artificial Intelligence*", "url": "https://leg.colorado.gov/bills/sb24-205"},
+    {"title": "Colo. S.B. 26-189 (2026), *Automated Decision-Making Technology* (repealing and reenacting S.B. 24-205, effective Jan. 1, 2027)", "url": "https://leg.colorado.gov/bills/sb26-189"},
+    {"title": "N.Y.C. Local Law 144 of 2021, *Automated Employment Decision Tools* (Dep't of Consumer & Worker Prot.)", "url": "https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page"},
+    {"title": "Tex. H.B. 149, 89th Leg., R.S. (2025) (Texas Responsible Artificial Intelligence Governance Act, adding Tex. Bus. & Com. Code tit. 11, subtit. D, eff. Jan. 1, 2026)", "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB00149F.htm"},
+    {"title": "Cal. S.B. 53 (2025), *Transparency in Frontier Artificial Intelligence Act*, Stats. 2025, ch. 138", "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"},
+    {"title": "Exec. Order No. 14365, *Ensuring a National Policy Framework for Artificial Intelligence*, 90 Fed. Reg. 58499 (Dec. 16, 2025)", "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-16/pdf/2025-23092.pdf"}
   ]
 }
 -->
-<h2>The duty that does not change</h2>
-<p>When you sign a court filing, you vouch for it. In federal court, Rule 11 says your signature means you looked into it with care and the law supports your arguments. The ethics rules also forbid false statements of law or fact to a court. It makes no difference whether you, a colleague or an AI wrote the first draft.</p>
-<p>This is why the lawyers in <em>Mata v. Avianca</em> were sanctioned.[[3]] The fake cases were bad enough. They also failed to come clean when the court asked about them.</p>
-<h2>Judges' and courts' own AI rules</h2>
-<p>In May 2023, Judge Brantley Starr, a federal judge in Texas, became one of the first judges to make a rule about generative AI. Lawyers had to file a signed statement. It said either that AI drafted no part of the filing, or that a person checked the AI-drafted parts against books or trusted legal databases.[[2]]</p>
-<p>The court later made a rule for every case. Under its Local Civil Rule 7.2(f), a brief prepared with generative AI must say so on its first page, under the heading "Use of Generative Artificial Intelligence." The judge can ask which parts AI prepared. If a brief leaves out that statement, the lawyer is treated as saying no part of it was prepared with AI.[[1]] Judge Starr no longer asks for his own separate statement.[[2]]</p>
-<p>Many other judges and courts have issued their own rules, and they differ. Some ask you to disclose AI use, some ask you to certify that you checked it, and a few limit it.</p>
-<div class="callout"><p class="label">Before every filing</p><p>Check the court's local rules, which apply to every case there. Then check the judge's standing orders, which are that judge's own rules. Look for anything about AI. Follow them exactly. If you used AI, keep a note of what you used it for and how you checked the result.</p></div>
-<h2>If you find a mistake after filing</h2>
-<p>Correct it quickly. The duty of candor requires lawyers to fix false statements they have made to a court. In <em>Mata v. Avianca</em>, the court stressed that the lawyers made things worse by standing by the fake cases after the court questioned them.</p>
+<h2>The European Union's AI Act</h2>
+<p>The EU AI Act covers AI across most industries, not just one. It sorts AI systems by risk.[[1]]</p>
+<dl class="kinds">
+<div><dt>Banned</dt><dd>A short list of uses seen as too harmful, such as social scoring that leads to unfair treatment of people.</dd></div>
+<div><dt>High risk</dt><dd>Uses that affect people's lives, such as hiring, credit, education and access to public services. These carry strict duties for testing, records, human oversight and transparency.</dd></div>
+<div><dt>Lower risk</dt><dd>Lighter duties, such as telling people they are talking to a chatbot or that content was made by AI.</dd></div>
+</dl>
+<p>The law applies in stages. In July 2026, the EU adopted changes that moved the main high-risk deadlines to December 2, 2027, and August 2, 2028.[[2]] The law can also apply to companies outside the EU that offer AI in the EU. Always check the current dates.</p>
+<h2>The United States</h2>
+<p>The U.S. has no single law that covers all AI. Rules come from several places.</p>
+<ul>
+<li><strong>Federal policy.</strong> In December 2025, Executive Order 14365 told the Justice Department to set up a task force to challenge state AI laws that conflict with federal policy.[[8]] An executive order does not cancel a state law. Courts decide those challenges.</li>
+<li><strong>Existing laws.</strong> Laws against discrimination, unfair business practices and privacy violations already apply when AI is used.</li>
+<li><strong>States.</strong> Colorado passed a broad AI law in 2024,[[3]] but it never took effect. In May 2026, the state replaced it with a narrower law that starts on January 1, 2027.[[4]] It covers computer systems that help make big decisions about people, such as jobs, housing, loans, insurance and health care. A business that uses one must tell people. After a decision that goes against someone, it must explain the system's role, let the person correct wrong data and offer a review by a person. Texas and California have AI laws that took effect on January 1, 2026. Texas bans some harmful uses of AI, such as using it to discriminate on purpose, and requires government agencies to tell people when they are dealing with AI.[[6]] California requires the largest AI developers to publish how they manage serious risks and to report serious safety incidents.[[7]] Other states have passed narrower laws.</li>
+<li><strong>Cities.</strong> New York City's Local Law 144 requires bias audits for AI hiring tools.[[5]]</li>
+<li><strong>Courts and bars.</strong> Court orders and ethics opinions govern how lawyers use AI, as earlier lessons showed.</li>
+</ul>
+<div class="callout"><p class="label">Check current law</p><p>Several of these laws changed in 2026. Treat anything in this lesson as a starting point, and check current official sources before advising a client.</p></div>

@@ -10,28 +10,20 @@
   "quiz": {
     "q": "In State v. Loomis (2016), what did the Wisconsin Supreme Court decide about COMPAS risk scores?",
     "opts": [
-      "Judges may never see them",
-      "Judges must follow them exactly",
-      "Judges may consider them along with other factors, with written warnings about their limits",
-      "Only juries may see them"
+      "Judges may not consider them at all at sentencing",
+      "Judges may use them as the deciding factor if accurate",
+      "Judges may consider them as one factor, with warnings",
+      "Only a jury, not the judge, may weigh the scores"
     ],
     "correct": 2,
     "feedback": "The court allowed judges to consider the score as one factor, but not as the deciding factor, and required written warnings about its limits."
   },
   "tech": "Researchers have several exact definitions of fairness. One is equal accuracy for every group. Another is equal rates of false alarms, such as being wrongly labeled high risk. A third is that a given score should mean the same thing for every group. These definitions usually cannot all be true at once, which is part of why COMPAS was so hotly debated. A <strong>bias audit</strong> breaks a tool's results down by group, for example by comparing selection rates by sex and race, to spot gaps.",
   "sources": [
-    {
-      "title": "*State v. Loomis*, 2016 WI 68, 371 Wis. 2d 235, 881 N.W.2d 749",
-      "url": "https://www.wicourts.gov/sc/opinion/DisplayDocument.pdf?content=pdf&seqNo=171690"
-    },
-    {
-      "title": "Julia Dressel & Hany Farid, *The Accuracy, Fairness, and Limits of Predicting Recidivism*, 4 Sci. Advances eaao5580 (2018)",
-      "url": "https://doi.org/10.1126/sciadv.aao5580"
-    },
-    {
-      "title": "N.Y.C. Local Law 144 of 2021, *Automated Employment Decision Tools* (Dep't of Consumer & Worker Prot.)",
-      "url": "https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page"
-    }
+    {"title": "*State v. Loomis*, 2016 WI 68, 371 Wis. 2d 235, 881 N.W.2d 749", "url": "https://www.wicourts.gov/sc/opinion/DisplayDocument.pdf?content=pdf&seqNo=171690"},
+    {"title": "Julia Dressel & Hany Farid, *The Accuracy, Fairness, and Limits of Predicting Recidivism*, 4 Sci. Advances eaao5580 (2018)", "url": "https://doi.org/10.1126/sciadv.aao5580"},
+    {"title": "N.Y.C. Local Law 144 of 2021, *Automated Employment Decision Tools* (Dep't of Consumer & Worker Prot.)", "url": "https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page"},
+    {"title": "N.Y. State Comptroller, *Enforcement of Local Law 144 – Automated Employment Decision Tools*, Rep. No. 2024-N-6 (Dec. 2, 2025)", "url": "https://www.osc.ny.gov/state-agencies/audits/2025/12/02/enforcement-local-law-144-automated-employment-decision-tools"}
   ]
 }
 -->
@@ -41,6 +33,6 @@
 <p>Some courts use software that scores how likely a defendant is to commit another crime. One tool is called COMPAS. In 2016, an analysis by the news group ProPublica found that Black defendants were more often wrongly labeled high risk than white defendants. The tool's maker disputed it, and the Wisconsin Supreme Court described both sides in the case below.[[1]] A 2018 study in the journal <em>Science Advances</em> found that COMPAS was no better at predicting who would commit another crime than people with no criminal justice training.[[2]]</p>
 <div class="example case"><p class="case-name" data-say="State versus Loomis, Wisconsin Supreme Court, 2016."><em>State v. Loomis</em>, 2016 WI 68, 881 N.W.2d 749<sup class="ref"><a href="#src-1" aria-label="Source 1">1</a></sup></p><p>A defendant argued that using a COMPAS score at his sentencing violated his right to due process, which means fair legal procedures. The Wisconsin Supreme Court disagreed, but it set limits. Judges may consider the score as one factor, not the deciding one. They must also get written warnings about the tool's limits. The U.S. Supreme Court declined to hear the case.</p></div>
 <h2>Hiring tools</h2>
-<p>Employers use AI to screen résumés and rank candidates. If a tool learned from a company's past hiring, it can copy past unfairness. New York City's Local Law 144 requires employers that use these tools for hiring or promotion to have a yearly independent bias audit and to publish a summary of the results. The city began enforcing it in July 2023.[[3]]</p>
+<p>Employers use AI to screen résumés and rank candidates. If a tool learned from a company's past hiring, it can copy past unfairness. New York City's Local Law 144 requires employers that use these tools for hiring or promotion to have a yearly independent bias audit and to publish a summary of the results. The city began enforcing it in July 2023.[[3]] A December 2025 audit by the New York State Comptroller found that the city's process for handling complaints under the law was ineffective.[[4]]</p>
 <h2>Why it matters for lawyers</h2>
 <p>AI now plays a part in decisions about bail, sentencing, jobs, loans and benefits. Lawyers may need to question how a tool works, ask for its testing results and argue about whether it treated their client fairly. Laws such as the European Union's AI Act require extra checks for these high-risk uses.</p>

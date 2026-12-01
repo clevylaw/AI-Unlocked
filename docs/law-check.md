@@ -22,16 +22,21 @@ The routine reports only. It never changes lessons. The site owner decides what 
    - new appellate decisions on AI and copyright, privilege or sanctions for fake citations
    - new or changed AI laws in the EU, U.S. states such as Colorado, Texas, California and New York, and New York City
 
-Lessons known to depend on changing law, as of November 2026:
+Lessons known to depend on changing law, as of December 2026 (modules were renumbered in December 2026: professional duties are now 7, legal AI tools and AI law 8, practice areas 9, and the technical module 10):
 - 2-3: *Thaler v. Perlmutter*; *Thomson Reuters v. Ross*
-- 5-1: NYC Local Law 144
-- 5-2, 8-2: *United States v. Heppner*
-- 8-1, 8-2, 8-3: ABA Formal Op. 512; Florida Op. 24-1; California guidance
-- 8-3, 10-1: N.D. Tex. Local Civil Rule 7.2(f)
-- 9-3: EU AI Act and the digital omnibus deadlines; Colorado S.B. 26-189 (effective January 1, 2027); NYC Local Law 144
-- 10-3: NYC Local Law 144; EU AI Act
-- 10-4: Federal Rule of Evidence 901; proposed Rules 707 and 901(c)
-- 10-5: California Rule of Court 10.430; federal judiciary interim AI guidance
+- 4-2: Gemini Notebook (formerly NotebookLM)
+- 5-1: NYC Local Law 144; New York State Comptroller audit of its enforcement (December 2025)
+- 5-2, 7-2, 9-6: *United States v. Heppner*
+- 7-1, 7-2, 7-3, 7-5, 8-4: ABA Formal Op. 512; Florida Op. 24-1; California guidance; Alabama Formal Op. 2026-01
+- 7-3, 9-1: N.D. Tex. Local Civil Rule 7.2(f) (the civil rule's own text, in the rules effective September 1, 2026, requires the first-page heading)
+- 7-3, 7-5, 9-6: *Fletcher v. Experian* (5th Cir. 2026); *Lnu v. Blanche* (9th Cir. 2026)
+- 8-3: EU AI Act and Regulation (EU) 2026/1744 deadlines; Colorado S.B. 26-189 (effective January 1, 2027); NYC Local Law 144; Texas H.B. 149; California S.B. 53; Executive Order 14365
+- 8-4: Oregon Formal Op. 2026-208; ABA Formal Op. 498
+- 9-3: NYC Local Law 144; EU AI Act
+- 9-4: Federal Rule of Evidence 901; proposed Rules 707 and 901(c)
+- 9-5: California Rule of Court 10.430; federal judiciary interim AI guidance (July 31, 2025)
+- 9-6: 8 C.F.R. §§ 103.2(b)(3) and 1003.33; ABA Model Rule 1.14; Uniform Electronic Wills Act
+- 10-4, 10-5: Model Context Protocol specification and governance (Agentic AI Foundation)
 
 ## Report
 Write `docs/law-check-report.md`, replacing the old report, with:

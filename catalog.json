@@ -314,6 +314,42 @@
       "desc": "Contract drafting and review inside Microsoft Word. It suggests clauses, flags risky terms and proposes changes.",
       "bestFor": "Contract drafting and review",
       "start": "Open a made-up contract in Word and ask it to list unusual or one-sided terms."
+    },
+    {
+      "id": "bloomberg-law-ai",
+      "name": "Bloomberg Law AI Assistant",
+      "maker": "Bloomberg Law",
+      "cat": "legal",
+      "price": "Paid",
+      "url": "https://pro.bloomberglaw.com",
+      "addedAt": "2026-12-01",
+      "desc": "AI features inside the Bloomberg Law research service. It answers research questions and sums up documents, with links to the sources it used.",
+      "bestFor": "Research with Bloomberg Law",
+      "start": "Ask it about a case you have already read, and check each source it links to."
+    },
+    {
+      "id": "disco-cecilia",
+      "name": "DISCO Cecilia AI",
+      "maker": "DISCO",
+      "cat": "legal",
+      "price": "Paid",
+      "url": "https://csdisco.com",
+      "addedAt": "2026-12-01",
+      "desc": "AI inside the DISCO e-discovery platform. It answers questions about the documents in a case, with citations to those documents, and can sum up depositions.",
+      "bestFor": "E-discovery fact finding",
+      "start": "Load a closed matter's documents and ask a question you already know the answer to."
+    },
+    {
+      "id": "luminance",
+      "name": "Luminance",
+      "maker": "Luminance",
+      "cat": "legal",
+      "price": "Paid",
+      "url": "https://www.luminance.com",
+      "addedAt": "2026-12-01",
+      "desc": "Contract review and negotiation software. It compares contracts with your organization's standard terms, flags risks and suggests changes, including inside Microsoft Word.",
+      "bestFor": "Contract review and negotiation",
+      "start": "Upload a made-up contract and compare the risks it flags with your own review."
     }
   ],
   "models": [

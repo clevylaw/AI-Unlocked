@@ -8,21 +8,25 @@
     "prompt": "I'm a first-year law student. Explain the difference between a motion to dismiss and a motion for summary judgment in U.S. federal court. Use a simple made-up example about a slip-and-fall case. Keep it under 250 words, and tell me which rules I should read to check your answer."
   },
   "quiz": {
-    "q": "Which prompt is most likely to get a useful answer?",
+    "q": "Which prompt is most likely to get a useful answer about whether non-competes are enforceable in Texas?",
     "opts": [
-      "\"Tell me about non-competes.\"",
-      "\"Is my client's non-compete enforceable?\" with the client's name and the full contract pasted in",
-      "\"Explain non-competes. Make it good.\"",
-      "\"I'm an associate in Texas. Summarize what Texas courts look at when deciding if a non-compete is enforceable. List the statutes and cases I should read to check this, and say where you are unsure.\""
+      "A short question with no state or role, so it isn't biased",
+      "Your role, the state, the task and a request to flag doubts",
+      "The client's full contract and name, so it has every fact",
+      "A request to answer confidently and leave out caveats"
     ],
-    "correct": 3,
-    "feedback": "The best prompt gives your role, the place, the task and the format, and asks the AI to point you to sources and flag doubts. The second prompt shares a client's private information with a chatbot, which you should not do."
+    "correct": 1,
+    "feedback": "A useful prompt gives your role, the place, the task and the format, and asks the AI to flag doubts. Pasting in a client's contract and name shares confidential information with a chatbot, which you should not do."
   },
-  "tech": "Behind the chat window, your message is joined to the earlier conversation and to hidden instructions from the company, called the <strong>system prompt</strong>. Methods that help with legal tasks include giving a clear role and task, showing an example of the output you want (called <strong>few-shot</strong> prompting), asking the model to list its assumptions, asking for a fixed format, and splitting a big job, such as a research memo, into smaller steps. Asking the model to cite sources does not make the sources real. You still have to check each one."
+  "tech": "Behind the chat window, your message is joined to the earlier conversation and to hidden instructions from the company, called the <strong>system prompt</strong>. Methods that help with legal tasks include giving a clear role and task, showing an example of the output you want (called <strong>few-shot</strong> prompting), asking the model to list its assumptions, asking for a fixed format, and splitting a big job, such as a research memo, into smaller steps. Asking the model to cite sources does not make the sources real. You still have to check each one.",
+  "sources": [
+    {"title": "Tom B. Brown et al., *Language Models Are Few-Shot Learners*, 33 Advances in Neural Information Processing Systems 1877 (2020)", "url": "https://proceedings.neurips.cc/paper/2020/hash/1457c0d6bfcb4967418bfb8ac142f64a-Abstract.html"},
+    {"title": "Jason Wei et al., *Chain-of-Thought Prompting Elicits Reasoning in Large Language Models*, 35 Advances in Neural Information Processing Systems (2022)", "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/9d5609613524ecf4f15af0f7b31abca4-Abstract-Conference.html"}
+  ]
 }
 -->
 <h2>Your words matter</h2>
-<p>The message you type is called a <strong>prompt</strong>. A vague prompt gets a vague answer. A specific prompt gets a specific, useful answer.</p>
+<p>The message you type is called a <strong>prompt</strong>. A prompt with no context gets a general answer. Adding your role, jurisdiction and task gets one you can use.</p>
 <div class="compare">
 <div class="compare-col weak"><p class="compare-label">Vague prompt</p><p class="compare-prompt">"Tell me about landlord-tenant law."</p><p class="compare-label">Usual answer</p><p>A general overview that fits no state in particular and no real problem.</p></div>
 <div class="compare-col strong"><p class="compare-label">Specific prompt</p><p class="compare-prompt">"I'm a paralegal in Illinois. Make a checklist of the facts to collect from a tenant who says the landlord kept the security deposit. Put it in a table, and list the statute I should read to confirm the rules."</p><p class="compare-label">Usual answer</p><p>A practical checklist you can use, plus a pointer to the law you must check yourself.</p></div>

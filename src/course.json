@@ -16,10 +16,10 @@
       "scenario": {
         "q": "Your firm's e-discovery vendor says it \"uses AI\" to rank documents. Which question best tells you whether you can rely on it?",
         "opts": [
-          "Is it the newest kind of AI?",
-          "How was it trained on this matter, and how was its accuracy checked on a sample of our documents?",
-          "Does it use a chatbot?",
-          "How much does it cost?"
+          "Is it the newest kind of AI on the market?",
+          "How was its accuracy tested on our own documents?",
+          "Does it use the same model as the big public chatbots?",
+          "How many large firms have already bought this same tool?"
         ],
         "correct": 1,
         "feedback": "What matters is how the tool learned from this matter's documents and how its results were checked. Testing on a sample is how courts and parties judge review tools."
@@ -34,17 +34,18 @@
       "title": "Generative AI",
       "desc": "AI that drafts, sums up and makes pictures and voices. What it means for evidence, copyright and fraud.",
       "recap": [
-        "Generative AI makes new text, pictures, sound and video. A fast draft is only useful once someone checks it.",
+        "Generative AI makes new text, pictures, sound and video. Check every draft before you use it.",
         "AI can make fake photos, voices and videos that look real. Ask where any file came from before relying on it.",
-        "Courts are still deciding who owns AI-made work and what AI may train on. Confirm payment changes by calling a number you already have."
+        "Courts are still deciding who owns AI-made work and what AI may train on.",
+        "Confirm any change to payment details by calling a number you already have on file."
       ],
       "scenario": {
         "q": "A client sends you a video that appears to show the other driver admitting fault. What do you do before relying on it?",
         "opts": [
-          "Use it, because videos cannot be faked",
-          "Ask a chatbot whether it is real",
-          "Ask where it came from, get the original file and its details, and consider an expert if it matters",
-          "Post it online to see what people think"
+          "Use it, since it came to you directly from your own client",
+          "Ask a chatbot whether the video looks real or edited",
+          "Trace its source, get the original, consider an expert",
+          "Run it through a free online deepfake detection tool"
         ],
         "correct": 2,
         "feedback": "AI can make realistic fake video. Where the file came from, the original file and, when the stakes are high, an expert are what count."
@@ -67,10 +68,10 @@
       "scenario": {
         "q": "Late at night, a chatbot gives you three cases that perfectly support a motion due in the morning. What do you do?",
         "opts": [
-          "File them, because they look right",
-          "Ask the chatbot whether the cases are real",
-          "Cite them with \"see generally\"",
-          "Find and read each case in a trusted database before citing it, and drop any you cannot find"
+          "File them, since the citations are in the right format",
+          "Ask the chatbot to confirm that each case is real",
+          "Cite them, but add a footnote saying AI found them",
+          "Find and read each case first, and drop any you can't"
         ],
         "correct": 3,
         "feedback": "This is how the lawyers in Mata v. Avianca got into trouble. Only reading the case from a trusted source shows that it exists and says what you need."
@@ -92,13 +93,13 @@
       "scenario": {
         "q": "A senior associate asks you to paste a client's draft merger agreement into a free chatbot to sum it up. What do you do?",
         "opts": [
-          "Use the firm's approved tool for client documents, or remove identifying details, and follow the firm's AI policy",
-          "Paste it in, because a senior associate asked",
-          "Paste it in and delete the chat afterward",
-          "Refuse to help with the summary at all"
+          "Use the firm's approved tool, or remove identifying details",
+          "Paste it in, since a senior associate asked you to",
+          "Paste it in, then delete the chat once you are done",
+          "Use your own paid personal chatbot account instead of a free one"
         ],
         "correct": 0,
-        "feedback": "Client documents belong only in tools approved for them. Deleting a chat afterward does not undo sharing it."
+        "feedback": "Client documents belong only in tools approved for them. Deleting a chat afterward does not undo sharing it, and a personal account is not approved either."
       }
     },
     {
@@ -117,10 +118,10 @@
       "scenario": {
         "q": "Your client wrote notes about their case using a consumer chatbot, on their own. The other side asks for them in discovery. What is the main risk?",
         "opts": [
-          "None, because all AI chats are privileged",
-          "Only the AI company can be asked for them",
-          "A court may find they are not privileged or work product, as the court did in United States v. Heppner",
-          "Chatbots delete everything after a day"
+          "None, because chats about a case are privileged",
+          "Only the AI company could be asked to produce them",
+          "A court may find they are not privileged or work product",
+          "They are work product, since the client wrote them for the case"
         ],
         "correct": 2,
         "feedback": "In Heppner, a federal judge held that a defendant's own AI chats were not privileged or work product. Warn clients early."
@@ -142,10 +143,10 @@
       "scenario": {
         "q": "An AI agent at your firm drafted a settlement offer and was about to email it to opposing counsel on its own. What safeguard was missing?",
         "opts": [
-          "A rule that a person approves anything sent to a client, a court or the other side",
-          "A faster AI model",
-          "A longer prompt",
-          "Nothing was missing"
+          "A person approving anything sent outside the firm",
+          "A more capable model that drafts with fewer errors",
+          "A longer prompt with clearer instructions about tone",
+          "A rule that the agent only works in business hours"
         ],
         "correct": 0,
         "feedback": "Agents need firm limits. A person should approve anything sent outside the firm, filed or paid."
@@ -153,105 +154,109 @@
     },
     {
       "id": 7,
-      "slug": "how-ai-works-inside",
-      "icon": "code",
-      "color": "violet",
-      "level": "Technical",
-      "title": "How AI works inside",
-      "desc": "An extra module for technical readers and legal technologists. Covers tokens, training, how legal AI tools are built, agents and testing.",
-      "recap": [
-        "Models read and write tokens, only see what fits in the context window, and pick each token by chance.",
-        "Training gives a model knowledge up to a cutoff date. Feedback training makes it helpful, and sometimes too eager to answer.",
-        "Most legal AI tools combine a model with search over real legal sources. Test them on your own kind of work."
-      ],
-      "scenario": {
-        "q": "A vendor says its legal research tool \"cannot hallucinate because it uses RAG.\" What is the best response?",
-        "opts": [
-          "Accept the claim",
-          "Ask the tool whether the claim is true",
-          "Turn off the retrieval feature",
-          "Ask for the vendor's test results and run your own test set, because retrieval reduces errors but does not remove them"
-        ],
-        "correct": 3,
-        "feedback": "Looking up real sources first helps, but the Stanford study found leading legal tools still gave false or misleading answers 17 to 33 percent of the time."
-      }
-    },
-    {
-      "id": 8,
       "slug": "professional-duties",
       "icon": "shield",
       "color": "berry",
       "level": "For legal professionals",
       "title": "Your professional duties",
-      "desc": "How the ethics rules on competence, confidentiality, privilege and candor to courts apply to AI, and how to check AI research.",
+      "desc": "How the ethics rules on competence, confidentiality, privilege and candor to courts apply to AI, how to check AI research, and what to do when an error gets through.",
       "recap": [
         "ABA Formal Opinion 512 and state bar guidance apply the existing ethics rules to AI. Check your own state's rules.",
         "Get informed consent when required before putting client information into an AI tool, and read the tool's terms.",
         "Check the court's local rules and the judge's standing orders on AI before every filing.",
-        "Find, read and check every authority yourself. Never ask the AI to check itself."
+        "Find, read and check every authority yourself. Never ask the AI to check itself.",
+        "If an AI error gets through, correct it, tell the client and keep notes that show how you checked the work."
       ],
       "scenario": {
         "q": "After filing a brief, you find that one case you cited does not say what you claimed. What should you do?",
         "opts": [
-          "Wait to see if anyone notices",
+          "Wait to see whether the court or the other side notices",
           "Promptly correct the record with the court",
-          "Blame the AI tool in a footnote",
-          "Delete the case from your own copy"
+          "Fix it quietly in your next filing in the case",
+          "Explain in a footnote that an AI tool caused it"
         ],
         "correct": 1,
         "feedback": "The duty of candor requires correcting false statements made to a court. In Mata v. Avianca, standing by the fake cases after the court questioned them made things worse for the lawyers."
       }
     },
     {
-      "id": 9,
+      "id": 8,
       "slug": "legal-tools-and-law",
       "icon": "compass",
       "color": "plum",
       "level": "For legal professionals",
       "title": "Legal AI tools and AI law",
-      "desc": "The main kinds of legal AI tools, how to choose one, and the laws that regulate AI.",
+      "desc": "The main kinds of legal AI tools, how to choose one, the laws that regulate AI, and using AI in a solo or small practice.",
       "recap": [
-        "Legal AI tools ground answers in real sources and protect data better, but they still make mistakes.",
+        "Legal AI tools usually ground answers in real sources and often protect data better, but they still make mistakes.",
         "Choose a tool for a specific task, get data promises in the contract and test it on your own work.",
-        "The EU AI Act sorts AI by risk. U.S. rules come from existing laws, states, cities, courts and bars."
+        "The EU AI Act sorts AI by risk. U.S. rules come from existing laws, states, cities, courts and bars.",
+        "A solo lawyer or small firm has the same duties. Read the tool's data terms and write a short policy."
       ],
       "scenario": {
         "q": "Your firm wants to buy a legal AI drafting tool. What should come first?",
         "opts": [
-          "Buy the most popular tool",
-          "Let each lawyer choose a different tool",
-          "Choose a specific task, check the vendor's data terms and run a trial on work like your own",
-          "Ask the tool's chatbot for a discount"
+          "Buy the tool that is named most often in legal tech rankings",
+          "Let each lawyer choose a different tool to try",
+          "Pick one task, check the data terms and run a trial",
+          "Start with the cheapest plan and upgrade later"
         ],
         "correct": 2,
         "feedback": "A specific task, written data promises and your own trial are the best evidence that a tool will help."
       }
     },
     {
-      "id": 10,
+      "id": 9,
       "slug": "practice-areas",
       "icon": "compass",
       "color": "coral",
       "level": "For legal professionals",
       "title": "AI by practice area",
-      "desc": "How AI shows up in litigation, contracts and deals, in-house teams, evidence in court, and in the courts and legal aid.",
+      "desc": "How AI shows up in litigation, contracts and deals, in-house teams, evidence in court, the courts and legal aid, and family, estate and immigration work.",
       "recap": [
         "Litigators can use AI for review, summaries and drafts, but must check every citation and quote and follow court rules on AI.",
         "Transactional lawyers can speed up contract review, but should check a sample by hand and decide the hard calls themselves.",
         "In-house teams use AI and also set the company's AI rules, including for high-risk uses such as hiring.",
         "AI evidence must still be shown to be real and reliable. Keep original files, and challenge suspected fakes with a basis.",
-        "Courts are writing their own AI rules, and people without lawyers use AI too. Check every case and rule an AI gives against official sources."
+        "Courts are writing their own AI rules, and people without lawyers use AI too. Check every case and rule an AI gives against official sources.",
+        "Family, estate and immigration work involves very personal information. Check translations, signing rules and capacity yourself."
       ],
       "scenario": {
         "q": "You want to load documents produced under a protective order into an AI review tool. What do you check first?",
         "opts": [
-          "Whether the protective order allows it, and whether the tool is approved and keeps the data secure",
-          "Whether the tool is fast",
-          "Whether opposing counsel uses AI",
-          "Nothing, because review tools are always allowed"
+          "Whether the order allows it and the tool keeps data secure",
+          "Whether the tool can handle the number of documents",
+          "Whether opposing counsel is also using AI for review",
+          "Whether the tool's vendor has signed the protective order itself"
         ],
         "correct": 0,
         "feedback": "A protective order limits how produced documents may be used and shared. Check it before loading the documents into any tool."
+      }
+    },
+    {
+      "id": 10,
+      "slug": "how-ai-works-inside",
+      "icon": "code",
+      "color": "violet",
+      "level": "Technical",
+      "title": "How AI works inside",
+      "desc": "An extra module for technical readers and legal technologists. Covers tokens, training, how legal AI tools are built, agents and testing, and connecting AI to your firm's systems.",
+      "recap": [
+        "Models read and write tokens, only see what fits in the context window, and pick each token by chance.",
+        "Training gives a model knowledge up to a cutoff date. Feedback training makes it helpful, and sometimes too eager to answer.",
+        "Most legal AI tools combine a model with search over real legal sources. Test them on your own kind of work.",
+        "When you connect AI to your systems with MCP, start with read-only tools and test with an account that has limited access."
+      ],
+      "scenario": {
+        "q": "A vendor says its legal research tool \"cannot hallucinate because it uses RAG.\" What is the best response?",
+        "opts": [
+          "Accept it, since retrieval uses real legal sources",
+          "Ask the tool itself whether the claim is true",
+          "Turn off retrieval so you can see the raw model",
+          "Ask for test results and run your own test set"
+        ],
+        "correct": 3,
+        "feedback": "Looking up real sources first helps, but the Stanford study found leading legal tools still gave false or misleading answers 17 to 33 percent of the time."
       }
     }
   ],
@@ -336,11 +341,11 @@
         "4-1",
         "4-3",
         "5-2",
-        "8-1",
-        "8-2",
-        "8-3",
-        "8-4",
-        "9-1"
+        "7-1",
+        "7-2",
+        "7-3",
+        "7-4",
+        "8-1"
       ]
     },
     "everyday": {
@@ -356,11 +361,11 @@
         "2-3",
         "5-1",
         "5-2",
-        "8-1",
-        "8-3",
-        "8-4",
+        "7-1",
+        "7-3",
+        "7-4",
         "5-3",
-        "10-5",
+        "9-5",
         "6-3"
       ]
     },
@@ -372,22 +377,26 @@
         "3-1",
         "3-2",
         "3-3",
-        "8-1",
-        "8-2",
-        "8-3",
-        "8-4",
+        "7-1",
+        "7-2",
+        "7-3",
+        "7-4",
+        "7-5",
         "4-1",
         "4-3",
         "5-2",
-        "10-1",
-        "10-4",
-        "10-2",
-        "10-3",
-        "10-5",
         "9-1",
+        "9-4",
         "9-2",
+        "9-3",
+        "9-5",
+        "9-6",
+        "8-1",
+        "8-2",
+        "8-4",
         "6-1",
-        "9-3"
+        "10-5",
+        "8-3"
       ]
     },
     "builder": {
@@ -396,19 +405,20 @@
       "steps": [
         "1-3",
         "3-1",
-        "7-1",
-        "7-2",
+        "10-1",
+        "10-2",
         "3-4",
         "3-2",
-        "7-3",
-        "9-1",
-        "9-2",
         "10-3",
-        "6-1",
-        "7-4",
-        "3-3",
+        "8-1",
         "8-2",
         "9-3",
+        "6-1",
+        "10-4",
+        "10-5",
+        "3-3",
+        "7-2",
+        "8-3",
         "5-1"
       ]
     }
@@ -428,7 +438,7 @@
     },
     {
       "term": "Deep learning",
-      "def": "A strong kind of machine learning. It uses neural networks with many layers to find complicated patterns."
+      "def": "Machine learning that uses neural networks with many layers to find complicated patterns."
     },
     {
       "term": "Neural network",
@@ -512,7 +522,7 @@
     },
     {
       "term": "AI bias",
-      "def": "When an AI gives unfair results for some groups of people. It usually happens because the training data was one-sided."
+      "def": "When an AI gives unfair results for some groups of people. It can come from one-sided training data, from what the tool was built to predict, or from how it is used."
     },
     {
       "term": "Deepfake",
@@ -633,7 +643,7 @@
   ],
   "author": {
     "name": "Colin S. Levy",
-    "bio": "an author, educator and general counsel focused on legal technology, AI and the future of legal practice",
+    "bio": "an author, educator and general counsel who writes and teaches on legal technology and AI",
     "url": "https://www.colinslevy.com/guides"
   },
   "guides": {
@@ -733,44 +743,54 @@
     "6-3": [
       "a-guide-to-legal-tech-resources"
     ],
-    "7-4": [
-      "ai-agents-for-lawyers"
-    ],
-    "8-1": [
+    "7-1": [
       "ai-governance-guide",
       "addressing-ai-concerns"
     ],
-    "8-2": [
+    "7-2": [
       "contracting-with-ai-vendors"
     ],
-    "8-3": [
+    "7-3": [
       "ai-in-the-courtroom"
     ],
-    "8-4": [
+    "7-4": [
       "managing-ai-hallucinations"
     ],
-    "9-1": [
+    "7-5": [
+      "managing-ai-hallucinations"
+    ],
+    "8-1": [
       "a-guide-to-legal-tech-resources",
       "ai-for-lawyers"
     ],
-    "9-2": [
+    "8-2": [
       "contracting-with-ai-vendors",
       "a-guide-to-ai-implementation"
     ],
-    "9-3": [
+    "8-3": [
       "ai-governance-guide"
     ],
-    "10-1": [
+    "8-4": [
+      "guide-to-ai-adoption-by-law-firms",
+      "contracting-with-ai-vendors"
+    ],
+    "9-1": [
       "ai-in-litigation-practice",
       "ai-in-the-courtroom"
     ],
-    "10-3": [
+    "9-3": [
       "ai-governance-guide",
       "contracting-with-ai-vendors"
     ],
-    "10-4": [
+    "9-4": [
       "ai-in-the-courtroom",
       "ai-in-litigation-practice"
+    ],
+    "10-4": [
+      "ai-agents-for-lawyers"
+    ],
+    "10-5": [
+      "ai-agents-and-data-handling"
     ]
   }
 }

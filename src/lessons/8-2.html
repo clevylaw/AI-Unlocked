@@ -1,49 +1,44 @@
 <!--
 {
-  "slug": "confidentiality-and-privilege",
-  "title": "Confidentiality and privilege",
-  "intro": "Client information is the thing lawyers must protect most. AI tools raise new questions about where that information goes.",
+  "slug": "choosing-a-legal-ai-tool",
+  "title": "Choosing a legal AI tool",
+  "intro": "Before a firm, court or legal department adopts an AI tool, asking the right questions and running a small trial show whether it fits.",
   "tryIt": {
     "tool": "ChatGPT, Claude or Gemini",
-    "prompt": "I'm reviewing an AI vendor's terms for a law firm. Make a list of 10 plain-language questions to ask about how the vendor stores, uses and shares the information we type in. Include questions about training on our data, how long data is kept, who can see it and what happens if they get a subpoena."
+    "prompt": "Help me plan a four-week trial of a legal AI drafting tool at a small law firm. Include who should take part, what made-up or approved test documents to use, how to measure accuracy and time saved, and what would make us decide not to buy it."
   },
   "quiz": {
-    "q": "Under ABA Formal Opinion 512, what is usually needed before putting confidential client information into an AI tool that may learn from it?",
+    "q": "What is the best way to judge whether a legal AI tool is accurate enough for your work?",
     "opts": [
-      "Nothing, if the tool is well known",
-      "A line in the standard engagement letter",
-      "The client's informed consent",
-      "Permission from the court"
+      "Read the vendor's published accuracy figures",
+      "Count how many large firms already use it",
+      "Test it on your own tasks with known answers",
+      "Ask the tool to rate its own accuracy"
     ],
     "correct": 2,
-    "feedback": "The opinion says informed consent is needed before putting client information into a tool that may learn from it or share it, and that general boilerplate in an engagement letter is not enough."
+    "feedback": "Your own test on your own kind of work is the best evidence. Vendor claims and popularity are a starting point, not proof."
   },
-  "tech": "When you review a vendor, ask whether inputs and outputs are used for training, how long they are kept, where they are stored, who at the vendor can access them, what security certifications the vendor holds, which other companies process the data, and how the vendor responds to subpoenas and breaches. Get the answers written into the contract. Also check whether the tool keeps data from different matters separate, so ethical walls hold.",
+  "tech": "A simple test plan has four parts. First, pick 30 to 50 tasks that look like your real work, such as research questions or contracts to review, where experienced lawyers already know the right answer. Second, run them through the tool and record every answer. Third, have lawyers grade the answers for accuracy and for errors that would cause harm. Fourth, repeat the test after major updates. Include the time spent checking when you measure time saved.",
   "sources": [
-    {
-      "title": "ABA Comm. on Ethics & Pro. Resp., Formal Op. 512, *Generative Artificial Intelligence Tools* (July 29, 2024)",
-      "url": "https://www.americanbar.org/content/dam/aba/administrative/professional_responsibility/ethics-opinions/aba-formal-opinion-512.pdf"
-    },
-    {
-      "title": "Fla. Bar Ethics Op. 24-1 (Jan. 19, 2024)",
-      "url": "https://www.floridabar.org/etopinions/opinion-24-1/"
-    },
-    {
-      "title": "*United States v. Heppner*, No. 25-cr-503 (JSR), ECF No. 27 (S.D.N.Y. Feb. 17, 2026) (scanned opinion)",
-      "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.652138/gov.uscourts.nysd.652138.27.0.pdf"
-    }
+    {"title": "Nat'l Inst. of Standards & Tech., *Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile*, NIST AI 600-1 (July 2024)", "url": "https://doi.org/10.6028/NIST.AI.600-1"},
+    {"title": "Varun Magesh et al., *Hallucination-Free? Assessing the Reliability of Leading AI Legal Research Tools*, 22 J. Empirical Legal Stud. 216 (2025)", "url": "https://doi.org/10.1111/jels.12413"}
   ]
 }
 -->
-<h2>Two different protections</h2>
-<p><strong>Confidentiality</strong> is a lawyer's duty to protect everything about a client's matter. <strong>Attorney-client privilege</strong> is a rule about evidence. It keeps private talks between a client and a lawyer, made to get legal advice, out of court. If you share privileged material with outsiders, you can <strong>waive</strong> the privilege, which means you lose it.</p>
-<h2>Where AI creates risk</h2>
+<h2>Start with the problem</h2>
+<p>Pick one task that takes a lot of time and has a clear right answer, such as first-pass contract review or summing up deposition transcripts. A tool bought without a specific task is hard to test and easy to leave unused.</p>
+<h2>Questions to ask the vendor</h2>
 <ul>
-<li><strong>The tool keeps or learns from what you type.</strong> Then client information could end up in the company's systems. In rare cases, it could show up in other people's answers.</li>
-<li><strong>People at the company can read it.</strong> Some companies review chats for safety.</li>
-<li><strong>Someone else can demand it.</strong> Stored chats can be requested in a lawsuit or by the government.</li>
-<li><strong>Clients use AI on their own.</strong> In <em>United States v. Heppner</em> (2026), a federal judge held that a defendant's own chats with an AI tool were not privileged.[[3]] The lesson <a href="lesson:your-privacy">Privacy and your data</a> explains the case.</li>
+<li><strong>Data.</strong> Do you train on our data? How long do you keep it? Where is it stored, and who can see it?</li>
+<li><strong>Security.</strong> What security checks and certifications do you have? What happens if there is a data breach?</li>
+<li><strong>Accuracy.</strong> How do you test accuracy? On what kinds of tasks? How often are citations wrong?</li>
+<li><strong>Sources.</strong> Where does the legal content come from, and how current is it?</li>
+<li><strong>Control.</strong> Can we limit who sees which matters? Can we export or delete our data?</li>
+<li><strong>Cost.</strong> How is it priced, and how will we explain any costs to clients?</li>
 </ul>
-<h2>What the ABA says</h2>
-<p>ABA Formal Opinion 512 says lawyers should know how a tool uses what they type into it. Some tools learn from it or share it. Before you put a client's secrets into one of those, you generally need the client's <strong>informed consent</strong>, which means a clear yes after you explain the risks. Standard wording in an engagement letter is not enough.[[1]] Florida's Opinion 24-1 also says to get informed consent before sharing client secrets with an outside AI tool.[[2]]</p>
-<div class="callout"><p class="label">A practical checklist</p><p>Use only tools your employer has approved for client data. Read the terms about training, data storage and access. Remove names and identifying details when you can. Get informed consent when the rules require it. Warn clients that their own AI chats about the case may not be private.</p></div>
+<div class="callout"><p class="label">Get it in writing</p><p>Put promises about data use and security in the contract. Involve whoever handles your IT security and your ethics or risk questions. The <em>Contracting with AI Vendors</em> guide under Further reading has sample clauses.</p></div>
+<h2>Run a small trial</h2>
+<p>Test the tool with a small group, using made-up documents or documents you are allowed to use. Compare its results with work by experienced people. Count the time spent checking its output as well as the time it saves. Decide ahead of time what would make you stop.</p>
+<p>Two outside sources help. The National Institute of Standards and Technology, a U.S. agency, publishes a free guide to the risks of generative AI and ways to manage them.[[1]] Independent testing has found that leading legal research tools still give false or misleading answers 17 to 33 percent of the time, so a vendor's own numbers are not enough.[[2]]</p>
+<h2>After you adopt it</h2>
+<p>Write a short policy on what the tool may and may not be used for. Train people on how to check its work. Review the policy as the tool and the rules change.</p>

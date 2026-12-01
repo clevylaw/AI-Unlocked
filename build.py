@@ -23,7 +23,7 @@ BASE_PATH = "/AI-Unlocked/"          # used only by 404.html, which can be serve
 TAGLINE = "A free course on AI for legal work, in plain English"
 VOICE_ID, VOICE_NAME, TTS_MODEL = "harper_32", "Harper", "simba-3.5"
 REDIRECTS = {"ai-in-everyday-life": "ai-in-legal-work", "using-generative-ai-responsibly": "copyright-and-deepfakes", "ai-for-writing": "ai-for-legal-writing", "ai-for-learning": "ai-for-law-school", "ai-and-jobs": "ai-and-legal-jobs"}
-REVIEWED = "November 2026"  # shown on the home page and footer; update after each content review
+REVIEWED = "December 2026"  # shown on the home page and footer; update after each content review
 GENERATED = ["path", "certificate", "lessons", "modules", "tools", "models", "glossary", "about", "resources", "search"]
 
 esc = lambda s: html.escape(str(s), quote=True)
@@ -252,6 +252,17 @@ def icon(name, cls="ico"):
 NAV = [("path", "path/", "Your path"), ("lessons", "lessons/", "Lessons"), ("resources", "resources/", "Resources"), ("tools", "tools/", "AI tools"),
        ("models", "models/", "AI models"), ("glossary", "glossary/", "Glossary"), ("about", "about/", "About")]
 
+def meta_desc(d, limit=160):
+    """Search results cut descriptions at about 160 characters, so end on a whole sentence or word before that."""
+    d = clean(d)
+    if len(d) <= limit:
+        return d
+    cut = d[:limit]
+    end = max(cut.rfind(". "), cut.rfind("? "))
+    if end >= 70:
+        return cut[:end + 1]
+    return cut[:cut.rfind(" ")].rstrip(",;:") + "…"
+
 def page(rel, *, key, title, desc, body, data=None, head_title=None, hero=None, crumbs=None, intro=None, eyebrow=None, root=None, wide=True, show_head=True, scripts=()):
     """rel: the page's folder relative to the site root ('' for home, 'lessons/x/' for a lesson)."""
     if root is None:
@@ -280,12 +291,12 @@ def page(rel, *, key, title, desc, body, data=None, head_title=None, hero=None, 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{esc(full_title)}</title>
-<meta name="description" content="{esc(desc)}">
+<meta name="description" content="{esc(meta_desc(desc))}">
 <link rel="canonical" href="{canonical}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{SITE_NAME}">
 <meta property="og:title" content="{esc(full_title)}">
-<meta property="og:description" content="{esc(desc)}">
+<meta property="og:description" content="{esc(meta_desc(desc))}">
 <meta property="og:url" content="{canonical}">
 <meta property="og:image" content="{SITE_URL}assets/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -398,11 +409,11 @@ def lesson_page(course, l, flat, manifest):
         opts = q["opts"]
         said = " ".join(sentence(o) for o in opts[:-1]) + f" Or, {sentence(lower_first(opts[-1]))}"
         blocks.append({"t": f"Check what you learned. {sentence(q['q'])} The choices are: {said}"})
-        quiz_html = (f'<section class="quiz-block" data-r="{n}" data-correct="{q["correct"]}" aria-labelledby="quiz-h">'
+        quiz_html = (f'<section class="quiz-block" data-r="{n}" data-correct="{q["correct"]}" data-shuffle aria-labelledby="quiz-h">'
                      f'<p class="label">Check what you learned</p><h2 id="quiz-h">{esc(q["q"])}</h2><div class="quiz-options">'
                      + "".join(f'<button class="quiz-opt" type="button" data-opt="{i}"><span class="opt-letter" aria-hidden="true">{chr(65 + i)}</span><span>{esc(o)}</span></button>' for i, o in enumerate(opts))
                      + f'</div><p class="quiz-feedback" role="status" aria-live="polite" data-feedback="{esc(q["feedback"])}"></p>'
-                     + f'<p class="print-only quiz-answer">Answer: {chr(65 + q["correct"])}. {esc(q["feedback"])}</p></section>')
+                     + f'<p class="print-only quiz-answer">Answer: {esc(opts[q["correct"]])}. {esc(q["feedback"])}</p></section>')
     sources_html = ""
     if l.get("sources"):
         sources_html = ('<section class="sources" aria-labelledby="src-h"><h2 id="src-h">Sources</h2><ol>'
@@ -616,7 +627,7 @@ def build_pages(course):
     body = f'<ul class="module-toc resource-list">{rows}</ul><p class="muted" style="margin-top:18px">Each resource has a Print button and prints cleanly on one or two pages. They are general education, not legal advice. Adapt them to your own rules.</p>'
     out["resources/"] = page("resources/", key="resources", title="Resources", body=body,
                              intro="Printable checklists and templates for using AI in legal work.",
-                             desc="Free printable resources for AI in legal work: an AI use checklist, a citation checking worksheet, vendor questions, a sample AI policy and links to bar guidance.")
+                             desc="Free printable resources for AI in legal work: an AI use checklist, a citation checking worksheet, vendor questions, a sample AI policy, bar guidance, client disclosure wording and an MCP server checklist.")
     for r in resources:
         rel = f"resources/{r['slug']}/"
         rbody = (f'<p class="lesson-tools no-print-top"><button class="link-btn" type="button" data-print>Print or save as a PDF</button> · '
@@ -752,6 +763,8 @@ def main():
 <meta http-equiv="refresh" content="0; url=../{new}/"><script>location.replace("../{new}/" + location.hash)</script></head>
 <body><p>This lesson has moved to <a href="../{new}/">a new address</a>.</p></body></html>
 ''')
+    sitemap = "".join(f"<url><loc>{SITE_URL}{'' if rel == '' else rel}</loc></url>\n" for rel in sorted(pages) if rel not in ("404", "certificate/", "search/"))
+    write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + sitemap + "</urlset>\n")
     flat = [l for m in course["modules"] for l in m["lessons"]]
     print(f"built {len(pages)} pages: {len(flat)} lessons, {len(course['modules'])} modules")
     return course

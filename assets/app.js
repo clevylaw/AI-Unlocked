@@ -6,7 +6,8 @@
      ailearn_certs_v1      [ { id, kind, pathId?, title, date, lessons, known, brand? } ]  brand is new; older certificates show the old name
      ailearn_certname_v1   "Name on the certificate"
      ailearn_rate          read-aloud speed
-     ailearn_voice_v1      read-aloud voice ("recorded" or a device voice name)  (new) */
+     ailearn_voice_v1      read-aloud voice ("recorded" or a device voice name)  (new)
+     ailearn_layout_v1     module numbering the saved progress uses (2 since December 2026) */
 (function () {
   "use strict";
   const C = window.COURSE, MODULES = C.modules, PATHS = C.paths, QUESTIONS = C.questions;
@@ -26,8 +27,17 @@
   // ---------- Saved state (this browser only) ----------
   const load = (k, d) => { try { const v = JSON.parse(localStorage.getItem(k)); return v ?? d; } catch (e) { return d; } };
   const store = (k, v) => { try { v === null ? localStorage.removeItem(k) : localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+  // Layout 2 (December 2026) moved the technical module from 7 to 10 and shifted modules 8 to 10 down by one.
+  const LAYOUT = 2, MOVED = { 7: 10, 8: 7, 9: 8, 10: 9 };
+  const toLayout2 = p => Object.fromEntries(Object.entries(p || {}).map(([k, v]) => {
+    const [mid, i] = k.split("_"); return [`${MOVED[mid] || mid}_${i}`, v];
+  }));
   let progress = load("ailearn_progress_v2", {});
   if (!progress || typeof progress !== "object" || Array.isArray(progress)) progress = {};
+  if (load("ailearn_layout_v1", 1) < LAYOUT) {
+    progress = toLayout2(progress);
+    store("ailearn_progress_v2", progress); store("ailearn_layout_v1", LAYOUT);
+  }
   let myPath = load("ailearn_path_v1", null);
   if (myPath && !PATHS[myPath.id]) myPath = null;
   let certs = load("ailearn_certs_v1", []);
@@ -98,7 +108,7 @@
     };
     $("#move-copy").addEventListener("click", async () => {
       const out = $("#move-out");
-      out.value = toCode({ p: progress, path: myPath, certs, name: certName, rate: load("ailearn_rate", null), voice: load("ailearn_voice_v1", null) });
+      out.value = toCode({ v: LAYOUT, p: progress, path: myPath, certs, name: certName, rate: load("ailearn_rate", null), voice: load("ailearn_voice_v1", null) });
       out.hidden = false; out.focus(); out.select();
       let copied = false;
       try { await navigator.clipboard.writeText(out.value); copied = true; } catch (e) {}
@@ -111,7 +121,7 @@
       if (!d || typeof d !== "object") { say("That doesn't look like a progress code. Copy the whole code and try again.", false); return; }
       let added = 0;
       const valid = new Set(MODULES.flatMap(m => m.lessons.map((l, i) => key(m.id, i))));
-      Object.entries(d.p || {}).forEach(([k, v]) => {
+      Object.entries(d.v === LAYOUT ? d.p || {} : toLayout2(d.p)).forEach(([k, v]) => {
         if (!valid.has(k) || (v !== true && v !== "known")) return;
         if (!progress[k]) added++;
         if (progress[k] !== true) progress[k] = v;
@@ -714,17 +724,42 @@
       const cut = src.slice(at, at + 220);
       return (at > 0 ? "…" : "") + mark(cut, words) + (at + 220 < src.length ? "…" : "");
     };
+    const find = (words, q) => IDX.map(e => {
+      if (!words.every(w => e.lt.includes(w) || e.ld.includes(w) || e.lx.includes(w))) return null;
+      let sc = 0; words.forEach(w => { if (e.lt.includes(w)) sc += 10; if (e.ld.includes(w)) sc += 4; sc += Math.min(5, e.lx.split(w).length - 1); });
+      if (e.lt === q) sc += 20;
+      return { e, sc };
+    }).filter(Boolean).sort((a, b) => b.sc - a.sc).slice(0, 30);
+    // Typo tolerance: a word found nowhere is swapped for the closest word in the index, if one is close enough.
+    const VOCAB = [...new Set(IDX.flatMap(e => `${e.lt} ${e.ld} ${e.lx}`.split(/[^a-z0-9]+/)).values())].filter(w => w.length > 3);
+    const dist = (a, b, max) => {
+      if (Math.abs(a.length - b.length) > max) return max + 1;
+      let prev = [...Array(b.length + 1).keys()];
+      for (let i = 1; i <= a.length; i++) {
+        const cur = [i]; let low = i;
+        for (let j = 1; j <= b.length; j++) { cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); low = Math.min(low, cur[j]); }
+        if (low > max) return max + 1;
+        prev = cur;
+      }
+      return prev[b.length];
+    };
+    const nearest = w => {
+      if (w.length < 4) return null;
+      const max = w.length < 7 ? 1 : 2; let best = null, bd = max + 1;
+      VOCAB.forEach(v => { const d = dist(w, v, max); if (d < bd) { bd = d; best = v; } });
+      return best;
+    };
     const run = () => {
-      const q = siteSearch.value.trim().toLowerCase(), words = q.split(/\s+/).filter(w => w.length > 1);
+      const q = siteSearch.value.trim().toLowerCase();
+      let words = q.split(/\s+/).filter(w => w.length > 1);
       try { history.replaceState(null, "", q ? `?q=${encodeURIComponent(siteSearch.value.trim())}` : location.pathname); } catch (e) {}
       if (!words.length) { out.innerHTML = ""; count.textContent = ""; return; }
-      const hits = IDX.map(e => {
-        if (!words.every(w => e.lt.includes(w) || e.ld.includes(w) || e.lx.includes(w))) return null;
-        let sc = 0; words.forEach(w => { if (e.lt.includes(w)) sc += 10; if (e.ld.includes(w)) sc += 4; sc += Math.min(5, e.lx.split(w).length - 1); });
-        if (e.lt === q) sc += 20;
-        return { e, sc };
-      }).filter(Boolean).sort((a, b) => b.sc - a.sc).slice(0, 30);
-      count.textContent = hits.length ? `${hits.length} result${hits.length > 1 ? "s" : ""} for \u201c${siteSearch.value.trim()}\u201d` : `No results for \u201c${siteSearch.value.trim()}\u201d. Try a shorter or different word.`;
+      let hits = find(words, q), shown = siteSearch.value.trim();
+      if (!hits.length) {
+        const fixed = words.map(w => IDX.some(e => e.lt.includes(w) || e.ld.includes(w) || e.lx.includes(w)) ? w : nearest(w) || w);
+        if (fixed.join(" ") !== words.join(" ")) { hits = find(fixed, fixed.join(" ")); if (hits.length) { words = fixed; shown = fixed.join(" "); } }
+      }
+      count.textContent = hits.length ? `${hits.length} result${hits.length > 1 ? "s" : ""} for \u201c${shown}\u201d` : `No results for \u201c${siteSearch.value.trim()}\u201d. Try a shorter or different word.`;
       out.innerHTML = hits.map(({ e }) => `<li><p class="result-kind">${esc(e.k)}${e.m ? ` · ${esc(e.m)}` : ""}</p><a href="${ROOT}${e.u}">${mark(e.t, words)}</a><p class="result-snip">${snippet(e, words)}</p></li>`).join("");
     };
     const q0 = new URLSearchParams(location.search).get("q");

@@ -1,47 +1,42 @@
 <!--
 {
-  "slug": "building-with-ai",
-  "title": "Building with AI",
-  "intro": "Legal AI tools are built from a few common parts. Knowing them helps you judge a tool and talk to vendors.",
+  "slug": "courts-and-ai",
+  "title": "Courts, candor and AI rules",
+  "intro": "Courts expect the same accuracy whether a person or a machine wrote the first draft. Some courts and judges have added their own AI rules.",
   "tryIt": {
-    "tool": "ChatGPT, Claude or Gemini",
-    "prompt": "Write a system prompt for an assistant that answers staff questions about a law firm's own written policies. Include its tone, what it must never do, that it must answer only from the policy documents provided and quote the section it relied on, and when it should send the question to a person."
+    "tool": "A chatbot that can search the web, such as ChatGPT, Gemini or Perplexity",
+    "prompt": "Find the official website for a court near me, [name the court]. Where on that site would I find local rules and each judge's standing orders? Give me the links. (Then open the site yourself and look for any rule about generative AI.)"
   },
   "quiz": {
-    "q": "What does retrieval-augmented generation (RAG) do in a legal research tool?",
+    "q": "Under the Northern District of Texas's Local Civil Rule 7.2(f), what must a brief prepared using generative AI include?",
     "opts": [
-      "It retrains the model every night on new cases",
-      "It finds relevant passages from a database of real legal sources and gives them to the model to answer from",
-      "It guarantees the answer is correct",
-      "It makes the tool work without the internet"
+      "Nothing, as long as the lawyer checked every citation",
+      "An appendix with every prompt the lawyer used",
+      "A disclosure on the first page under a set heading",
+      "A certificate that a second lawyer reviewed it"
     ],
-    "correct": 1,
-    "feedback": "RAG looks up relevant sources first and gives them to the model with your question. That reduces made-up answers, but it does not guarantee correct ones."
+    "correct": 2,
+    "feedback": "The rule requires the disclosure on the first page under that heading, and the judge can ask which parts AI prepared. Filing a brief without the disclosure counts as certifying that no part of it was prepared using generative AI."
   },
+  "tech": "In federal court, Rule 11 of the Federal Rules of Civil Procedure says that by signing a filing, a lawyer certifies that its legal contentions are warranted by existing law or a nonfrivolous argument, after a reasonable inquiry. Model Rule 3.3 forbids knowingly making false statements of law or fact to a tribunal and requires correcting them. Many state courts have their own versions of both rules.",
   "sources": [
-    {"title": "Patrick Lewis et al., *Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks*, 33 Advances in Neural Information Processing Systems 9459 (2020)", "url": "https://proceedings.neurips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html"}
+    {"title": "N.D. Tex. Loc. Civ. R. 7.2(f) (Local Civil Rules, eff. Sept. 1, 2026)", "url": "https://www.txnd.uscourts.gov/sites/default/files/documents/CIVRULES.pdf"},
+    {"title": "U.S. Dist. Ct. for the N.D. Tex., Judge Brantley Starr, *Judge-Specific Requirements*", "url": "https://www.txnd.uscourts.gov/judge/judge-brantley-starr"},
+    {"title": "*Mata v. Avianca, Inc.*, 678 F. Supp. 3d 443 (S.D.N.Y. 2023) (opinion and order on sanctions)", "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0.pdf"},
+    {"title": "ABA Comm. on Ethics & Pro. Resp., Formal Op. 512, *Generative Artificial Intelligence Tools* (July 29, 2024)", "url": "https://www.americanbar.org/content/dam/aba/administrative/professional_responsibility/ethics-opinions/aba-formal-opinion-512.pdf"},
+    {"title": "*Fletcher v. Experian Info. Sols., Inc.*, No. 25-20086 (5th Cir. Feb. 18, 2026)", "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-20086-CV0.pdf"},
+    {"title": "*Lnu v. Blanche*, No. 24-4790 (9th Cir. June 3, 2026) (order imposing sanctions)", "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2026/06/03/24-4790.pdf"}
   ]
 }
 -->
-<h2>An API call</h2>
-<p>Apps talk to models through an <strong>API</strong>, which is a set of rules that lets one program ask another program for something. Your code sends instructions and messages, and it gets a reply back. A typical request looks like this. The details differ from company to company.</p>
-<pre class="code" data-say="The page shows a short example request. It names the model, gives a system prompt that says to answer only from the provided policy and to cite the section, adds the question, and sets the longest answer allowed."><code>{
-  "model": "a-model-name",
-  "system": "Answer only from the firm policy provided. Quote the section you relied on. If the policy does not cover it, say so.",
-  "messages": [
-    { "role": "user", "content": "Can I use my personal laptop for client work?" }
-  ],
-  "max_tokens": 300
-}</code></pre>
-<p>The <strong>system prompt</strong> sets the model's role, tone and rules for the whole conversation. Results get much more reliable when you include one or two worked examples and ask for a fixed format.</p>
-<h2>Retrieval-augmented generation (RAG)</h2>
-<p>A model never saw your firm's documents in training. RAG lets it answer from them anyway. Most legal research tools work this way, using a database of cases and statutes. It works in three steps.</p>
-<ol class="steps">
-<li>Split the documents into short chunks. Turn each chunk into an <strong>embedding</strong>, which is a list of numbers that captures its meaning.</li>
-<li>When a question comes in, turn it into an embedding too. Then find the chunks whose meaning is closest.</li>
-<li>Put those chunks into the prompt. Ask the model to answer only from them and to say which chunks it used.</li>
-</ol>
-<p>If the search step finds the wrong passages, the answer will be wrong too, even with real citations attached. That is one reason legal research tools still make mistakes.</p>
-<h2>Prompting, RAG or fine-tuning</h2>
-<p>Start with a good prompt. Add RAG when answers depend on your own documents or on law that changes. Think about <strong>fine-tuning</strong>, which means extra training on your own examples, only when you need the same style at a large scale and a prompt cannot get you there.</p>
-<div class="callout"><p class="label">Two safety basics</p><p>Keep API keys on a server, never in a web page users can look inside. And do not trust incoming documents. Text hidden in a document, such as a file produced by the other side, can try to give the model orders. This is called <strong>prompt injection</strong>.</p></div>
+<h2>The duty that does not change</h2>
+<p>When you sign a court filing, you vouch for it. In federal court, Rule 11 says your signature means you looked into it with care and the law supports your arguments. The ethics rules also forbid false statements of law or fact to a court. It makes no difference whether you, a colleague or an AI wrote the first draft.</p>
+<p>This is why the lawyers in <em>Mata v. Avianca</em> were sanctioned.[[3]] The fake cases were bad enough. They also failed to come clean when the court asked about them.</p>
+<p>Federal appeals courts now sanction lawyers for the same thing. In February 2026, the Fifth Circuit ordered a lawyer to pay $2,500. She had used AI to draft a reply brief, did not check it, and was not candid when the court asked.[[5]] In June 2026, the Ninth Circuit fined two lawyers $2,500 each and suspended them from practice before that court for six months. It said the rules are broken when a lawyer signs and files a brief, not when the lawyer uses AI.[[6]]</p>
+<h2>Judges' and courts' own AI rules</h2>
+<p>In May 2023, Judge Brantley Starr, a federal judge in Texas, became one of the first judges to make a rule about generative AI. Lawyers had to file a signed statement. It said either that AI drafted no part of the filing, or that a person checked the AI-drafted parts against books or trusted legal databases.[[2]]</p>
+<p>The court later made a rule for every case. Under its Local Civil Rule 7.2(f), a brief prepared with generative AI must say so on its first page, under the heading "Use of Generative Artificial Intelligence." The judge can ask which parts AI prepared. If a brief leaves out that statement, the lawyer is treated as saying no part of it was prepared with AI.[[1]] Judge Starr no longer asks for his own separate statement.[[2]]</p>
+<p>Many other judges and courts have issued their own rules, and they differ. Some ask you to disclose AI use, some ask you to certify that you checked it, and a few limit it.</p>
+<div class="callout"><p class="label">Before every filing</p><p>Check the court's local rules, which apply to every case there. Then check the judge's standing orders, which are that judge's own rules. Look for anything about AI. Follow them exactly. If you used AI, keep a note of what you used it for and how you checked the result.</p></div>
+<h2>If you find a mistake after filing</h2>
+<p>Correct it quickly. The duty of candor requires lawyers to fix false statements they have made to a court. In <em>Mata v. Avianca</em>, the court stressed that the lawyers made things worse by standing by the fake cases after the court questioned them.</p>

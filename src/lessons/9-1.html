@@ -1,42 +1,46 @@
 <!--
 {
-  "slug": "legal-ai-tools",
-  "title": "Legal AI tools",
-  "intro": "Many AI tools are built for legal work. They fall into a few groups, and each has its own strengths and risks.",
+  "slug": "ai-in-litigation",
+  "title": "AI in litigation and discovery",
+  "intro": "Litigators, the lawyers who handle lawsuits, use AI to review documents, sum up testimony and draft. Each use comes with its own risks and rules.",
   "tryIt": {
     "tool": "ChatGPT, Claude or Gemini",
-    "prompt": "I work in [your type of legal work, such as a small family law practice or a corporate legal department]. Which kinds of legal AI tools might help with my work, and what is one risk to check for each kind? Don't recommend specific products. Describe the kinds of tools instead."
+    "prompt": "Use this made-up deposition excerpt. Q: When did you first see the crack in the ceiling? A: Maybe March. Or April. I told the manager right away. Q: In writing? A: No, I just told him. Make a short summary with page-line placeholders, list any statements that seem inconsistent, and list follow-up questions. Mark anything you are guessing."
   },
   "quiz": {
-    "q": "How do legal research AI tools usually differ from general chatbots?",
+    "q": "A colleague used AI to sum up a 300-page deposition. What should happen before the summary is used in a brief?",
     "opts": [
-      "They never make mistakes",
-      "They search a database of real legal sources before answering and link to them",
-      "They do not use language models",
-      "They are free"
+      "Nothing, if the tool was built for legal depositions",
+      "Check each point used against the transcript itself",
+      "Run it through a second AI tool to compare",
+      "Have the witness review and approve the summary"
     ],
     "correct": 1,
-    "feedback": "Legal research tools ground their answers in a database of real legal sources and link to them. That makes them much more useful for research, though they still make mistakes."
+    "feedback": "AI summaries can misstate testimony or invent page cites. Anything relied on in a filing must be checked against the transcript itself."
   },
-  "tech": "Most legal AI products combine a general language model, licensed from a large AI company or run privately, with the vendor's own data and workflows. Examples are a database of cases, a library of clauses, or a document review platform. The vendor's value is often in the data, the checking steps and the security, as much as in the model. That is why it is worth asking which model a product uses and what the vendor adds.",
+  "tech": "Technology-assisted review is usually checked with sampling. A team reviews a random sample of the documents the tool marked as not relevant to estimate how many relevant documents were missed, and reports measures such as recall. Generative review tools that read each document and explain their call can be checked the same way. Parties often agree on the review method, the validation steps and how results will be reported in an ESI protocol, the plan for handling electronically stored information.",
   "sources": [
-    {
-      "title": "Varun Magesh et al., *Hallucination-Free? Assessing the Reliability of Leading AI Legal Research Tools*, 22 J. Empirical Legal Stud. 216 (2025)",
-      "url": "https://doi.org/10.1111/jels.12413"
-    }
+    {"title": "*Da Silva Moore v. Publicis Groupe*, 287 F.R.D. 182 (S.D.N.Y. 2012)", "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.375665/gov.uscourts.nysd.375665.96.0.pdf"},
+    {"title": "*Mata v. Avianca, Inc.*, 678 F. Supp. 3d 443 (S.D.N.Y. 2023) (opinion and order on sanctions)", "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0.pdf"},
+    {"title": "N.D. Tex. Loc. Civ. R. 7.2(f) (Local Civil Rules, eff. Sept. 1, 2026)", "url": "https://www.txnd.uscourts.gov/sites/default/files/documents/CIVRULES.pdf"},
+    {"title": "Maura R. Grossman & Gordon V. Cormack, *Technology-Assisted Review in E-Discovery Can Be More Effective and More Efficient Than Exhaustive Manual Review*, 17 Rich. J.L. & Tech. 11 (2011)", "url": "https://jolt.richmond.edu/jolt-archive/v17i3/article11.pdf"}
   ]
 }
 -->
-<h2>The main kinds of legal AI tools</h2>
-<dl class="kinds">
-<div><dt>Research</dt><dd>AI features inside legal research services, such as Lexis+ with Protégé (called Lexis+ AI until February 2026) and Westlaw's AI tools. You ask a question in plain English and get an answer with links to cases and statutes.</dd></div>
-<div><dt>Drafting and contracts</dt><dd>Tools that draft clauses, compare contract versions or flag risky terms. Some work inside Microsoft Word.</dd></div>
-<div><dt>Document review</dt><dd>E-discovery tools that rank and sort the documents in a lawsuit. Newer tools can also sum up large sets of documents and answer questions about them.</dd></div>
-<div><dt>Legal assistants</dt><dd>AI tools built for law firms and legal departments that do many jobs in one place, such as research, drafting and document review.</dd></div>
-<div><dt>Practice management</dt><dd>AI features in the software firms use to track time, send bills, take in new clients and stay in touch with them.</dd></div>
-</dl>
-<p>The <a href="page:tools">AI tools page</a> lists some well-known tools in each group, with links. It is a starting point, not a recommendation.</p>
-<h2>What they do better than general chatbots</h2>
-<p>Legal tools are usually connected to real, current legal sources. They often come with contracts that protect client data, and they are built around legal tasks. For client work, this makes them a better fit than a free consumer chatbot.</p>
-<h2>What they still get wrong</h2>
-<p>They can still give wrong answers. The Stanford study found that leading legal research tools gave false or misleading answers between 17 and 33 percent of the time.[[1]] Some answers cited real cases for points those cases do not make. A link to a real case is a good start, not proof. Everything in the lesson <a href="lesson:checking-ai-legal-research">Checking AI legal research</a> still applies.</p>
+<h2>Where AI helps litigators</h2>
+<ul>
+<li><strong>Document review.</strong> Tools rank or sort documents by how likely they are to be relevant or privileged. Courts have accepted this kind of review since <em>Da Silva Moore</em> in 2012.[[1]]</li>
+<li><strong>Summaries.</strong> Deposition transcripts, hearing transcripts and large email sets can be summed up quickly.</li>
+<li><strong>Timelines and chronologies.</strong> Pulling dates and events from many documents into one table.</li>
+<li><strong>Drafting.</strong> First drafts of routine motions, discovery requests and letters to opposing counsel.</li>
+</ul>
+<h2>The risks that matter most</h2>
+<ul>
+<li><strong>Invented or misread authority.</strong> The sanctions in <em>Mata v. Avianca</em> came from a brief.[[2]] Every citation in a filing must be found and read.</li>
+<li><strong>Misstated testimony.</strong> A summary can put words in a witness's mouth or give the wrong page and line.</li>
+<li><strong>Missed documents.</strong> A review tool can miss relevant or privileged documents. Check its work with sampling, and agree on the method with the other side where needed.</li>
+<li><strong>Confidential and protected material.</strong> A protective order is a court order that limits how documents shared in a lawsuit may be used. Documents produced under one may only be used and shared as the order allows. Check before loading them into any AI tool.</li>
+</ul>
+<div class="callout"><p class="label">Court rules on AI</p><p>Some courts now require a disclosure when a brief was prepared using generative AI. One example is the Northern District of Texas's Local Civil Rule 7.2(f).[[3]] Check the local rules and the judge's standing orders before every filing.</p></div>
+<h2>Discovery about AI</h2>
+<p>AI also shows up as evidence. Parties may ask for the prompts and outputs someone created, or for information about how a company's AI tool made a decision. Think early about where your client's AI chats are stored and whether they need to be preserved.</p>

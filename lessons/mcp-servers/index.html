@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Connecting AI to your systems · AI for Legal Work</title>
+<meta name="description" content="An AI assistant can read and work with vendor tools and your firm&#x27;s own content without anyone writing code.">
+<link rel="canonical" href="https://clevylaw.github.io/AI-Unlocked/lessons/mcp-servers/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI for Legal Work">
+<meta property="og:title" content="Connecting AI to your systems · AI for Legal Work">
+<meta property="og:description" content="An AI assistant can read and work with vendor tools and your firm&#x27;s own content without anyone writing code.">
+<meta property="og:url" content="https://clevylaw.github.io/AI-Unlocked/lessons/mcp-servers/">
+<meta property="og:image" content="https://clevylaw.github.io/AI-Unlocked/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AI for Legal Work: a free course on AI for legal work, in plain English">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<meta name="theme-color" content="#2a1030">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;0,7..72,700;1,7..72,400&family=Courier+Prime&display=swap">
+<link rel="stylesheet" href="../../assets/site.css?v=cba3411a">
+</head>
+<body data-page="lessons" data-root="../../" data-ref="10-5">
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="../../"><svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="31" fill="#2a1030"/><circle cx="32" cy="32" r="26" fill="none" stroke="#ffb3cd" stroke-width="2"/><text x="32" y="41.5" text-anchor="middle" font-family="EB Garamond, Georgia, serif" font-size="25" font-weight="600" fill="#ffb3cd">AI</text></svg><span class="logo-text">AI for <span>Legal Work</span></span></a>
+    <a class="search-link" href="../../search/" aria-label="Search"><svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span class="search-text">Search</span></a>
+    <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main"><ul><li><a href="../../path/">Your path</a></li><li><a href="../../lessons/" aria-current="page">Lessons</a></li><li><a href="../../resources/">Resources</a></li><li><a href="../../tools/">AI tools</a></li><li><a href="../../models/">AI models</a></li><li><a href="../../glossary/">Glossary</a></li><li><a href="../../about/">About</a></li></ul></nav>
+  </div>
+</header>
+<main id="main" class="wrap narrow page"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li><a href="../../lessons/">Lessons</a></li><li><a href="../../modules/how-ai-works-inside/">Module 10: How AI works inside</a></li><li><span aria-current="page">Connecting AI to your systems</span></li></ol></nav>
+<p class="print-only print-head">AI for Legal Work · https://clevylaw.github.io/AI-Unlocked/lessons/mcp-servers/ · Content last reviewed December 2026</p>
+<header class="page-head lesson-head"><p class="eyebrow">Module 10 · Lesson 5 of 5</p><h1 id="page-title" tabindex="-1" data-r="0">Connecting AI to your systems</h1><p class="page-intro" data-r="1">An AI assistant can read and work with vendor tools and your firm’s own content without anyone writing code. MCP is a widely supported standard for making that connection.</p></header>
+<div class="lesson-bar"><div class="listen" id="listen" hidden></div><span class="lesson-time-note"><svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> 3 min read · 3 min practice</span></div>
+<p class="path-strip" id="path-strip"></p>
+<script type="application/json" id="read-data">{"blocks": [{"t": "Connecting AI to your systems.", "a": "../../audio/mcp-servers/0-28db833f0b.mp3"}, {"t": "An AI assistant can read and work with vendor tools and your firm's own content without anyone writing code. MCP is a widely supported standard for making that connection.", "a": "../../audio/mcp-servers/1-b354cddc70.mp3"}, {"t": "What MCP does.", "a": "../../audio/mcp-servers/2-d6696af84e.mp3"}, {"t": "The previous lesson introduced MCP as an open standard for connecting AI apps to tools and information. Once a connection is active, you can ask the assistant in plain language to find, read or sum up material in another system without leaving the chat. For a contract management platform, that might mean pulling the indemnification clause from one agreement or listing contracts that expire next quarter."}, {"t": "Connecting to a vendor server."}, {"t": "If a tool your firm uses supports MCP, the vendor runs the server and you point your assistant at it. Get the server URL from the vendor's documentation, confirm you have a login for the system and get IT or security approval. Some roles cannot add connections, so an admin may need to do it."}, {"t": "In Claude and ChatGPT, you add the connection in the app's settings, in a section called connectors, integrations or plugins. Paste in the URL, sign in on the vendor's page and confirm. Menu names change often, so check the app's current help pages. A server on a private network needs an extra link, such as a secure tunnel. Ask IT."}, {"t": "Building your own."}, {"t": "For content no vendor covers, such as firm playbooks or a clause library, you can build a server without writing code."}, {"t": "Hosted builder. Upload files or a website, choose which tools the assistant can call and publish to get a URL. Workflow platform. Turn workflows you already run into MCP tools. Each action has its own switch, so you can allow reading email without allowing sending. Coding agent. Describe the system, the tasks and what the server must never do. The agent writes and tests the code, but someone must own and maintain it."}, {"t": "Safeguards for lawyers."}, {"t": "Confidentiality. Anything the assistant reads passes through the AI provider, and through the builder if you used one. Read their terms before you connect client material. Sending privileged material to a provider that keeps or trains on it raises the waiver risk covered in Confidentiality and privilege. Read-only first. Allow search and read tools before you allow editing or sending. Permissions. The connection should respect each person's access, including ethical walls. Test it with an account that has limited access. Checking. Compare any clause summary or edit with the source document. Vendor or homemade. For a system of record, prefer the vendor's official server. Use homemade servers for low-risk internal content, with approval."}, {"t": "Use the checklists. The MCP server setup and review checklists give you one check to run before you go live and one to run each time the assistant reads or edits a document."}, {"t": "Try it yourself. Open Claude or ChatGPT, and paste in this prompt. I am a lawyer at a midsize firm. We use a contract management platform. Describe what an MCP server connection to it would let an AI assistant do for me, two things it should never be allowed to do without my approval, and what I should check about the provider's data terms before connecting it to client files."}, {"t": "Check what you learned. You are setting up an MCP connection to a contract platform. Which step best protects against an ethical wall violation? The choices are: Using a hosted builder instead of a workflow platform. Testing with an account that has limited access. Generating a new API key from the vendor. Or, turning on editing tools along with search tools."}], "voiceName": "Harper"}</script>
+<article class="lesson-body"><h2 data-r="2">What MCP does</h2>
+<p data-r="3">The previous lesson introduced MCP as an open standard for connecting AI apps to tools and information. Once a connection is active, you can ask the assistant in plain language to find, read or sum up material in another system without leaving the chat. For a contract management platform, that might mean pulling the indemnification clause from one agreement or listing contracts that expire next quarter.</p>
+<h2 data-r="4">Connecting to a vendor server</h2>
+<p data-r="5">If a tool your firm uses supports MCP, the vendor runs the server and you point your assistant at it. Get the server URL from the vendor’s documentation, confirm you have a login for the system and get IT or security approval. Some roles cannot add connections, so an admin may need to do it.</p>
+<p data-r="6">In Claude and ChatGPT, you add the connection in the app’s settings, in a section called connectors, integrations or plugins. Paste in the URL, sign in on the vendor’s page and confirm. Menu names change often, so check the app’s current help pages. A server on a private network needs an extra link, such as a secure tunnel. Ask IT.</p>
+<h2 data-r="7">Building your own</h2>
+<p data-r="8">For content no vendor covers, such as firm playbooks or a clause library, you can build a server without writing code.</p>
+<ul data-r="9">
+<li><strong>Hosted builder.</strong> Upload files or a website, choose which tools the assistant can call and publish to get a URL.</li>
+<li><strong>Workflow platform.</strong> Turn workflows you already run into MCP tools. Each action has its own switch, so you can allow reading email without allowing sending.</li>
+<li><strong>Coding agent.</strong> Describe the system, the tasks and what the server must never do. The agent writes and tests the code, but someone must own and maintain it.</li>
+</ul>
+<h2 data-r="10">Safeguards for lawyers</h2>
+<ul data-r="11">
+<li><strong>Confidentiality.</strong> Anything the assistant reads passes through the AI provider, and through the builder if you used one. Read their terms before you connect client material. Sending privileged material to a provider that keeps or trains on it raises the waiver risk covered in <a href="../../lessons/confidentiality-and-privilege/">Confidentiality and privilege</a>.</li>
+<li><strong>Read-only first.</strong> Allow search and read tools before you allow editing or sending.</li>
+<li><strong>Permissions.</strong> The connection should respect each person’s access, including ethical walls. Test it with an account that has limited access.</li>
+<li><strong>Checking.</strong> Compare any clause summary or edit with the source document.</li>
+<li><strong>Vendor or homemade.</strong> For a system of record, prefer the vendor’s official server. Use homemade servers for low-risk internal content, with approval.</li>
+</ul>
+<div data-r="12" class="callout"><p class="label">Use the checklists</p><p>The <a href="../../resources/mcp-setup-checklist/">MCP server setup and review checklists</a> give you one check to run before you go live and one to run each time the assistant reads or edits a document.</p></div></article>
+
+<section class="try-it" data-r="13" aria-labelledby="try-h"><h2 id="try-h"><svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 14 9-14 9z"/></svg> Try it yourself</h2><p class="try-tool">Open <strong>Claude or ChatGPT</strong> and paste in this prompt.</p><div class="try-prompt"><p id="try-text">I am a lawyer at a midsize firm. We use a contract management platform. Describe what an MCP server connection to it would let an AI assistant do for me, two things it should never be allowed to do without my approval, and what I should check about the provider’s data terms before connecting it to client files.</p><button class="copy-btn" type="button" data-copy="#try-text"><svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><span>Copy the prompt</span></button></div><p class="try-note">The <a href="../../tools/">AI tools page</a> links to each app. Most have a free plan.</p></section>
+<section class="quiz-block" data-r="14" data-correct="1" data-shuffle aria-labelledby="quiz-h"><p class="label">Check what you learned</p><h2 id="quiz-h">You are setting up an MCP connection to a contract platform. Which step best protects against an ethical wall violation?</h2><div class="quiz-options"><button class="quiz-opt" type="button" data-opt="0"><span class="opt-letter" aria-hidden="true">A</span><span>Using a hosted builder instead of a workflow platform</span></button><button class="quiz-opt" type="button" data-opt="1"><span class="opt-letter" aria-hidden="true">B</span><span>Testing with an account that has limited access</span></button><button class="quiz-opt" type="button" data-opt="2"><span class="opt-letter" aria-hidden="true">C</span><span>Generating a new API key from the vendor</span></button><button class="quiz-opt" type="button" data-opt="3"><span class="opt-letter" aria-hidden="true">D</span><span>Turning on editing tools along with search tools</span></button></div><p class="quiz-feedback" role="status" aria-live="polite" data-feedback="Ethical walls keep information about one matter away from people working on another. Testing with an account that has limited access confirms that the connection respects those limits and not just your own access."></p><p class="print-only quiz-answer">Answer: Testing with an account that has limited access. Ethical walls keep information about one matter away from people working on another. Testing with an account that has limited access confirms that the connection respects those limits and not just your own access.</p></section>
+<section class="sources" aria-labelledby="src-h"><h2 id="src-h">Sources</h2><ol><li id="src-1">Model Context Protocol, <em>Specification</em> (version 2026-07-28). <a href="https://modelcontextprotocol.io/specification/2026-07-28" target="_blank" rel="noopener">Open source<span class="sr-only"> 1 (opens in a new tab)</span></a></li><li id="src-2">Linux Found., <em>Linux Foundation Announces the Formation of the Agentic AI Foundation</em> (Dec. 9, 2025). <a href="https://linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation" target="_blank" rel="noopener">Open source<span class="sr-only"> 2 (opens in a new tab)</span></a></li></ol><p class="muted">Links go to other websites. Some may need a subscription. Check the original documents before relying on them.</p></section>
+<section class="further" aria-labelledby="fr-h"><h2 id="fr-h">Further reading</h2><p class="further-by">In-depth guides by <a href="https://www.colinslevy.com/guides" target="_blank" rel="noopener">Colin S. Levy<span class="sr-only"> (opens in a new tab)</span></a>, the author of this course and an author, educator and general counsel who writes and teaches on legal technology and AI.</p><ul><li><a href="https://www.colinslevy.com/post/ai-agents-and-data-handling" target="_blank" rel="noopener">AI Agents and Data Handling<span class="sr-only"> (opens in a new tab)</span></a> <span class="further-desc">Why AI agents create data-access and contract risks that standard software terms do not cover.</span></li></ul></section>
+<p class="lesson-tools"><button class="link-btn" type="button" data-print>Print this lesson or save it as a PDF</button> · <a href="https://github.com/clevylaw/AI-Unlocked/issues/new?title=Correction%3A+Connecting+AI+to+your+systems&amp;body=Page%3A+https%3A%2F%2Fclevylaw.github.io%2FAI-Unlocked%2Flessons%2Fmcp-servers%2F%0A%0AWhat+needs+correcting%3A%0A%0A%0ASource+for+the+correction%2C+if+you+have+one%3A%0A" target="_blank" rel="noopener">Report a correction<span class="sr-only"> (opens GitHub in a new tab)</span></a></p>
+<div class="lesson-end">
+  <p class="done-note" id="done-note" hidden><svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> You finished this lesson.</p>
+  <a class="btn-main" id="done-btn" href="../../modules/how-ai-works-inside/review/">Done, review this module →</a>
+  <nav class="pager" aria-label="Lessons"><a class="prev" href="../../lessons/agents-tools-and-testing/" data-pager="prev"><span class="pager-dir">← Previous lesson</span><strong>Agents, tools and testing</strong></a></nav>
+</div></main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <a class="logo" href="../../"><svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="31" fill="#2a1030"/><circle cx="32" cy="32" r="26" fill="none" stroke="#ffb3cd" stroke-width="2"/><text x="32" y="41.5" text-anchor="middle" font-family="EB Garamond, Georgia, serif" font-size="25" font-weight="600" fill="#ffb3cd">AI</text></svg><span class="logo-text">AI for <span>Legal Work</span></span></a>
+      <p>A free course on AI for legal work, in plain English. General education, not legal advice. Content last reviewed December 2026. Your progress is saved only in this browser. <a href="../../about/#move">Move it to another device</a>.</p>
+      <div class="reset">
+        <button class="link-btn" type="button" data-reset>Start over</button>
+        <div class="reset-confirm" id="reset-confirm" hidden>
+          <p>This clears your lesson progress and your learning path in this browser. Your certificates are kept. You can't undo this.</p>
+          <button class="btn-secondary" type="button" id="reset-yes">Clear my progress</button>
+          <button class="link-btn" type="button" id="reset-no">Cancel</button>
+        </div>
+        <p class="reset-done" id="reset-done" role="status" hidden>Your progress has been cleared.</p>
+      </div>
+    </div>
+    <ul class="footer-links" aria-label="More pages">
+      <li><a href="../../lessons/">All lessons</a></li><li><a href="../../glossary/">Glossary</a></li><li><a href="../../about/">About this site</a></li><li><a href="https://github.com/clevylaw/AI-Unlocked/issues/new?title=Correction%3A+Connecting+AI+to+your+systems&amp;body=Page%3A+https%3A%2F%2Fclevylaw.github.io%2FAI-Unlocked%2Flessons%2Fmcp-servers%2F%0A%0AWhat+needs+correcting%3A%0A%0A%0ASource+for+the+correction%2C+if+you+have+one%3A%0A" target="_blank" rel="noopener">Report a correction<span class="sr-only"> (opens GitHub in a new tab)</span></a></li>
+    </ul>
+  </div>
+</footer>
+<script src="../../assets/course.js?v=cba3411a"></script>
+
+<script src="../../assets/app.js?v=cba3411a"></script>
+</body>
+</html>

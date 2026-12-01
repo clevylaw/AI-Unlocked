@@ -1,34 +1,43 @@
 <!--
 {
-  "slug": "tokens-and-context",
-  "title": "Tokens, context and chance",
-  "intro": "Three basic ideas explain most of how a language model behaves, including some mistakes that matter in legal work.",
+  "slug": "duties-when-using-ai",
+  "title": "Your duties when you use AI",
+  "intro": "The ethics rules lawyers already follow apply to AI, and bars have explained how.",
   "tryIt": {
     "tool": "ChatGPT, Claude or Gemini",
-    "prompt": "How many times does the letter s appear in \"Mississippi\"? Then explain, using the idea of tokens, why language models used to find questions like this hard, and what that means for checking citations and numbers."
+    "prompt": "Make a one-page checklist a lawyer could use before using a generative AI tool on a client matter. Organize it under these headings: competence, confidentiality, telling the client, accuracy, supervision and fees. Then list the ABA and state bar sources I should read to check it."
   },
   "quiz": {
-    "q": "Why might a chatbot \"forget\" a fact from early in a long conversation about a case?",
+    "q": "According to ABA Formal Opinion 512, what level of understanding of AI do lawyers need?",
     "opts": [
-      "It decided the fact was not important",
-      "The conversation grew larger than its context window, so the app dropped or shortened older parts",
-      "Its safety rules hide old messages",
-      "It only reads the last sentence you type"
+      "Enough to trust the tool once the vendor is reputable",
+      "Expert knowledge of how the models are built",
+      "A reasonable grasp of what the tools do and their risks",
+      "Only what the vendor's training materials cover"
     ],
-    "correct": 1,
-    "feedback": "Everything the model considers must fit in its context window. When a conversation grows too long, apps drop or shorten the older parts."
+    "correct": 2,
+    "feedback": "The opinion says lawyers need a reasonable understanding of the benefits and risks of the tools they use. They do not need to be experts, but they must keep learning as the tools change."
   },
+  "tech": "Opinion 512 ties each duty to the ABA Model Rules. Competence is Rule 1.1. Confidentiality is Rules 1.6, 1.9(c) and 1.18(b). Communication is Rule 1.4. Candor and meritorious claims are Rules 3.1, 3.3 and 8.4(c). Supervision is Rules 5.1 and 5.3, and fees are Rule 1.5. The Model Rules are a template. Each state adopts its own version, sometimes with changes, and state ethics opinions can differ from the ABA's.",
   "sources": [
-    {"title": "Rico Sennrich, Barry Haddow & Alexandra Birch, *Neural Machine Translation of Rare Words with Subword Units*, Proc. 54th Ann. Meeting of the Ass'n for Computational Linguistics 1715 (2016)", "url": "https://aclanthology.org/P16-1162/"}
+    {"title": "ABA Comm. on Ethics & Pro. Resp., Formal Op. 512, *Generative Artificial Intelligence Tools* (July 29, 2024)", "url": "https://www.americanbar.org/content/dam/aba/administrative/professional_responsibility/ethics-opinions/aba-formal-opinion-512.pdf"},
+    {"title": "Fla. Bar Ethics Op. 24-1 (Jan. 19, 2024)", "url": "https://www.floridabar.org/etopinions/opinion-24-1/"},
+    {"title": "State Bar of Cal., *Ethics & Technology Resources* (generative AI practical guidance)", "url": "https://www.calbar.ca.gov/Legal-Professionals/Maintaining-Compliance/Administrative-Compliance/Ethics-Technology-Resources"},
+    {"title": "Ala. State Bar, Formal Op. 2026-01, *Artificial Intelligence Use: Best Practices Under Existing Professional Conduct Rules* (2026)", "url": "https://www.alabar.org/office-of-general-counsel/formal-opinions/artificial-intelligence-use-best-practices-under-existing-professional-conduct-rules/"}
   ]
 }
 -->
-<h2>Tokens, not words</h2>
-<p>Models do not read single letters or whole words. Text is split into <strong>tokens</strong>. A common word is usually one token. A rarer word, such as a party's name or a Latin phrase, is split into several pieces. In English, 1,000 tokens is about 750 words.</p>
-<pre class="code" data-say="For example, the words res ipsa loquitur might be split into several tokens, such as res, ips, a, and loquitur."><code>"res ipsa loquitur"  →  ["res", " ips", "a", " loqu", "itur"]   (a made-up example)</code></pre>
-<p>This explains a well-known weakness. A model sees chunks, while you see letters and digits. It can miscount letters or slip on a digit in a long number, such as a docket number or a dollar amount. Always check numbers, dates and citations against the source.</p>
-<h2>The context window</h2>
-<p>A model can only consider a limited amount of text at once. That text includes your instructions, the whole conversation, any documents and the answer it is writing. All of it must fit in the model's <strong>context window</strong>, which is measured in tokens. Current models hold from about a hundred thousand to more than a million tokens, which can be several long contracts. When a conversation grows too long, apps drop or shorten the older parts. That is why a long chat can "forget" a fact from the start.</p>
-<h2>Chance and temperature</h2>
-<p>At each step, the model gives every possible next token a chance of being picked. Then one token is chosen. A setting called <strong>temperature</strong> controls how adventurous that choice is. Near zero, the model almost always takes the most likely token, so its answers stay much the same. Higher settings give more variety. That is why asking the same question twice can give two different answers.</p>
-<div class="callout"><p class="label">What this means for cost</p><p>AI services for programmers, called <strong>APIs</strong>, charge by the million tokens. Tokens you send and tokens the model writes have separate prices. Sending a 300-page contract with every question gets expensive, which is one reason legal tools search for the relevant parts first.</p></div>
+<h2>The main guidance</h2>
+<p>In July 2024, the American Bar Association issued <strong>Formal Opinion 512</strong> on generative AI.[[1]] It does not create new rules. It explains how the existing rules of professional conduct apply when lawyers use AI. Many state bars have issued their own guidance too. Florida's Opinion 24-1 came out in January 2024.[[2]] California published practical guidance in 2023 and updated it in 2026.[[3]] Alabama's 2026 formal opinion reaches the same view as the ABA. AI does not create new duties, and the existing rules apply.[[4]]</p>
+<div class="callout"><p class="label">Check your own rules</p><p>The ABA's opinions are guidance. They do not have the force of law. Your state's rules and ethics opinions are the ones that apply to you, and they can differ. This course is general education, not legal advice.</p></div>
+<h2>The six duties in plain language</h2>
+<dl class="kinds">
+<div><dt>Competence</dt><dd>Understand what the tool does well and badly, enough to use it safely. Keep learning as it changes. Check its work.</dd></div>
+<div><dt>Confidentiality</dt><dd>Protect client information. Know what the tool does with what you type. Get the client's informed consent, meaning agreement after you explain the risks, when the rules require it.</dd></div>
+<div><dt>Communication</dt><dd>Tell clients about AI use when it matters to them, such as when they ask, when it affects the fee or when their information goes into a tool.</dd></div>
+<div><dt>Candor</dt><dd>Never give a court false statements of law or fact. Everything you file must be checked, whoever or whatever wrote the first draft.</dd></div>
+<div><dt>Supervision</dt><dd>Make sure associates, paralegals, staff and vendors use AI properly. Set policies and train people.</dd></div>
+<div><dt>Fees</dt><dd>Charge reasonable fees. Bill only for time actually spent, and explain any charges for AI tools.</dd></div>
+</dl>
+<h2>For law students</h2>
+<p>These duties start when you practice, but habits start now. Follow your school's honor code. Practice checking AI output as if a client depended on it. Many legal employers will ask how you use AI.</p>
