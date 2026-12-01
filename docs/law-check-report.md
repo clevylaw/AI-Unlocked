@@ -1,4 +1,4 @@
-Checked 2026-12-01. 1 item needs attention.
+Checked 2026-12-01. 1 item needed attention. It was resolved by hand the same day with no lesson change (see below).
 
 ## Needs a lesson change
 
@@ -9,6 +9,7 @@ Checked 2026-12-01. 1 item needs attention.
    - Source to check by hand: https://www.txnd.uscourts.gov/sites/default/files/documents/CIVRULES.pdf
    - Suggested sentence if the heading is not in the civil rule: "Under its Local Civil Rule 7.2(f), a brief must say whether it was prepared using generative AI. If the brief leaves out that statement, the lawyer is treated as saying no part of it was prepared with AI."
    - Action for the site owner: allow txnd.uscourts.gov in the routine's network settings so this can be checked automatically.
+   - **Resolved 2026-12-01 by hand, no lesson change needed.** The court's Local Civil Rules PDF (cover: "Effective September 1, 2026") was read directly. LR 7.2(f)(1) says: "A brief prepared using generative artificial intelligence must disclose this fact on the first page under the heading 'Use of Generative Artificial Intelligence.'" LR 7.2(f)(3) says a brief without the disclosure certifies that no part was prepared with generative AI. The lessons (now 7-3 and 9-1 after the December 2026 renumbering) match. The source cites the rules as effective September 1, 2026, which is the edition read, not the rule's first adoption date.
 
 ## Worth adding
 

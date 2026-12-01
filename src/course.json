@@ -589,6 +589,30 @@
       "def": "A client's agreement after the lawyer has explained the risks and the other options. Some AI uses need it."
     },
     {
+      "term": "Prospective client",
+      "def": "A person who talks with a lawyer about possibly hiring them. The lawyer must protect what they share even if no one is hired, and it can create conflicts."
+    },
+    {
+      "term": "Decision-making capacity",
+      "def": "A person's ability to understand a choice and its consequences and to make a decision. A lawyer forms their own view of it and does not rely only on a diagnosis."
+    },
+    {
+      "term": "Standard of care",
+      "def": "The skill and care that lawyers normally use in similar situations. A malpractice claim asks whether a lawyer fell below it."
+    },
+    {
+      "term": "Malpractice",
+      "def": "A client's claim that a lawyer's careless work caused them harm. The client must show the lawyer fell below the standard of care and that this caused the loss."
+    },
+    {
+      "term": "Sanction",
+      "def": "A penalty a court imposes for breaking its rules, such as a fine, an order to pay the other side's costs or a referral for discipline."
+    },
+    {
+      "term": "Protective order",
+      "def": "A court order that limits how documents shared in a lawsuit may be used and who may see them."
+    },
+    {
       "term": "Technology-assisted review (TAR)",
       "def": "Using machine learning to sort documents in a lawsuit by how likely they are to be relevant. Also called predictive coding."
     },
