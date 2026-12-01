@@ -36,6 +36,7 @@ Lessons known to depend on changing law, as of December 2026 (modules were renum
 - 9-4: Federal Rule of Evidence 901; proposed Rules 707 and 901(c)
 - 9-5: California Rule of Court 10.430; federal judiciary interim AI guidance (July 31, 2025)
 - 9-6: 8 C.F.R. §§ 103.2(b)(3) and 1003.33; ABA Model Rule 1.14; Uniform Electronic Wills Act
+- 9-7: *State v. Miles* (N.J. 2026) on facial recognition discovery; *State v. Pickett* (N.J. App. Div. 2021); Fed. R. Crim. P. 16(d); Fed. R. Evid. 702; NIST IR 8280
 - 10-4, 10-5: Model Context Protocol specification and governance (Agentic AI Foundation)
 
 ## Report

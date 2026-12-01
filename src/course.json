@@ -212,14 +212,15 @@
       "color": "coral",
       "level": "For legal professionals",
       "title": "AI by practice area",
-      "desc": "How AI shows up in litigation, contracts and deals, in-house teams, evidence in court, the courts and legal aid, and family, estate and immigration work.",
+      "desc": "How AI shows up in litigation, contracts and deals, in-house teams, evidence in court, the courts and legal aid, family, estate and immigration work, and criminal defense.",
       "recap": [
         "Litigators can use AI for review, summaries and drafts, but must check every citation and quote and follow court rules on AI.",
         "Transactional lawyers can speed up contract review, but should check a sample by hand and decide the hard calls themselves.",
         "In-house teams use AI and also set the company's AI rules, including for high-risk uses such as hiring.",
         "AI evidence must still be shown to be real and reliable. Keep original files, and challenge suspected fakes with a basis.",
         "Courts are writing their own AI rules, and people without lawyers use AI too. Check every case and rule an AI gives against official sources.",
-        "Family, estate and immigration work involves very personal information. Check translations, signing rules and capacity yourself."
+        "Family, estate and immigration work involves very personal information. Check translations, signing rules and capacity yourself.",
+        "Defense lawyers can use AI on large discovery sets. Ask which tools police used, how they were tested and what a person did to confirm the result."
       ],
       "scenario": {
         "q": "You want to load documents produced under a protective order into an AI review tool. What do you check first?",
@@ -391,6 +392,7 @@
         "9-3",
         "9-5",
         "9-6",
+        "9-7",
         "8-1",
         "8-2",
         "8-4",
@@ -611,6 +613,14 @@
     {
       "term": "Protective order",
       "def": "A court order that limits how documents shared in a lawsuit may be used and who may see them."
+    },
+    {
+      "term": "Facial recognition",
+      "def": "Software that compares a photo of a face with a collection of photos to suggest possible matches. Its accuracy depends on photo quality and can differ across groups of people."
+    },
+    {
+      "term": "Probabilistic genotyping",
+      "def": "Software that interprets complicated DNA samples, such as mixtures from several people, and reports how likely a person contributed to the sample."
     },
     {
       "term": "Technology-assisted review (TAR)",

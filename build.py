@@ -259,7 +259,7 @@ def meta_desc(d, limit=160):
         return d
     cut = d[:limit]
     end = max(cut.rfind(". "), cut.rfind("? "))
-    if end >= 70:
+    if end >= 60:
         return cut[:end + 1]
     return cut[:cut.rfind(" ")].rstrip(",;:") + "…"
 

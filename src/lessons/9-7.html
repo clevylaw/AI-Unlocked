@@ -1,0 +1,52 @@
+<!--
+{
+  "slug": "ai-in-criminal-defense",
+  "title": "AI in criminal and public defense",
+  "intro": "Defense lawyers can use AI to work through large amounts of discovery. They also need to know how to question AI tools that police and prosecutors use against their clients.",
+  "tryIt": {
+    "tool": "ChatGPT, Claude or Gemini",
+    "prompt": "Use this made-up body camera transcript. Officer: \"Where were you at nine tonight?\" Person: \"At my cousin's place on Fifth.\" Officer: \"Your cousin says you left at eight.\" Person: \"Maybe eight-thirty. I don't know.\" Make a short summary with timestamp placeholders, list any statements that seem inconsistent, and list questions to ask the client. Mark anything you are guessing."
+  },
+  "quiz": {
+    "q": "Police identified your client with facial recognition software, and the prosecution relies on that identification. What is a reasonable first request?",
+    "opts": [
+      "The software's full source code, in every case and right away",
+      "Which facial recognition tools were used, and how",
+      "Nothing, since a match by software is reliable on its own",
+      "A ruling that all AI evidence is barred from trial"
+    ],
+    "correct": 1,
+    "feedback": "In State v. Miles, the New Jersey Supreme Court said the defense was entitled to discovery identifying the tools used and how the State used them. Proprietary material such as source code needs a showing of particularized need."
+  },
+  "sources": [
+    {"title": "*United States v. Heppner*, No. 25-cr-503 (JSR), ECF No. 27 (S.D.N.Y. Feb. 17, 2026) (scanned opinion)", "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.652138/gov.uscourts.nysd.652138.27.0.pdf"},
+    {"title": "Fed. R. Crim. P. 16(d)(1) (protective and modifying orders)", "url": "https://www.law.cornell.edu/rules/frcrmp/rule_16"},
+    {"title": "Patrick Grother, Mei Ngan & Kayee Hanaoka, *Face Recognition Vendor Test Part 3: Demographic Effects*, NIST IR 8280 (Dec. 2019)", "url": "https://doi.org/10.6028/NIST.IR.8280"},
+    {"title": "*State v. Miles*, No. A-41-24 (N.J. June 24, 2026)", "url": "https://www.njcourts.gov/system/files/court-opinions/2026/a_41_24.pdf"},
+    {"title": "*State v. Pickett*, 466 N.J. Super. 270 (App. Div. 2021)", "url": "https://www.njcourts.gov/system/files/court-opinions/2021/a4207-19.pdf"},
+    {"title": "Fed. R. Evid. 702, *Testimony by Expert Witnesses*", "url": "https://www.law.cornell.edu/rules/fre/rule_702"}
+  ]
+}
+-->
+<h2>Where AI helps the defense</h2>
+<ul>
+<li><strong>Discovery review.</strong> Body camera video, jail calls and phone downloads can run to hundreds of hours. AI can transcribe them, search for names and places and build a timeline.</li>
+<li><strong>Finding conflicts.</strong> AI can compare police reports, witness statements and transcripts and list where they disagree.</li>
+<li><strong>Drafting.</strong> First drafts of routine motions and letters from your own forms.</li>
+<li><strong>Explaining.</strong> Plain-language explanations of charges, court dates and plea terms for clients.</li>
+</ul>
+<p>Check everything against the recording or document itself. An AI transcript can mishear names, numbers and slang, and a summary can leave out the line that matters.</p>
+<h2>Risks in criminal cases</h2>
+<ul>
+<li><strong>Client confidences.</strong> Use only tools approved for client information. Warn clients too. In <em>United States v. Heppner</em>, a court held that a defendant's own AI chats about his case were not privileged.[[1]]</li>
+<li><strong>Discovery limits.</strong> A court can restrict how discovery is used or shared.[[2]] Check any protective order before you load discovery into a tool.</li>
+</ul>
+<h2>Questioning AI used against your client</h2>
+<p>Police and prosecutors use software to identify suspects, interpret DNA and score risk. Each tool can be tested and questioned.</p>
+<ul>
+<li><strong>Facial recognition.</strong> Testing by the National Institute of Standards and Technology found that most face recognition algorithms it studied had different error rates for different demographic groups.[[3]] In 2026, the New Jersey Supreme Court held that a defendant was entitled to discovery identifying the facial recognition tools the State used and how it used them. It said source code and other proprietary material need a showing of particularized need.[[4]]</li>
+<li><strong>DNA software.</strong> In <em>State v. Pickett</em>, a New Jersey appeals court held that a defendant could review the source code of DNA analysis software the State relied on, under a protective order, after showing a particularized need.[[5]]</li>
+<li><strong>Expert testimony.</strong> Under Federal Rule of Evidence 702, the side offering an expert must show it is more likely than not that the expert's methods are reliable and reliably applied.[[6]] Many states have similar rules.</li>
+<li><strong>Risk scores.</strong> The lesson <a href="lesson:when-ai-is-unfair">When AI is unfair</a> covers how courts have treated risk scores at sentencing.</li>
+</ul>
+<div class="callout"><p class="label">Questions to ask about any tool</p><p>Which tool was used, and which version? Who ran it, and what did they put in? How was it tested, and what are its known error rates? What did a person do to confirm the result?</p></div>
