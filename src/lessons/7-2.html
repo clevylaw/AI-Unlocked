@@ -18,6 +18,36 @@
     "correct": 1,
     "feedback": "Everything the model considers must fit in its context window. When a conversation grows too long, apps drop or shorten the older parts."
   },
+  "scenarios": [
+    {
+      "q": "A model miscopies a docket number in a long summary. Why can that happen?",
+      "opts": [
+        "It refuses to copy long numbers on purpose",
+        "It reads text in chunks called tokens",
+        "Docket numbers are kept secret from AI models",
+        "It always rounds numbers to the nearest thousand"
+      ],
+      "correct": 1,
+      "feedback": "Models see text as tokens, while you see letters and digits. They can miscount or slip on a digit in a long number. Check numbers against the source."
+    },
+    {
+      "q": "You ask the same question twice and get two different answers. What setting explains that?",
+      "opts": [
+        "The context window",
+        "The knowledge cutoff",
+        "Temperature",
+        "The API key"
+      ],
+      "correct": 2,
+      "feedback": "Temperature controls how adventurous the model's choice of each next token is. Higher settings give more variety from one try to the next."
+    }
+  ],
+  "checklist": [
+    "Check numbers, dates and citations against the source. Models can slip on digits.",
+    "Start a new chat, or restate key facts, when a conversation gets long.",
+    "Use a low temperature setting when you need the same answer each time.",
+    "Send only the relevant parts of long documents when you pay by the token."
+  ],
   "sources": [
     {"title": "Rico Sennrich, Barry Haddow & Alexandra Birch, *Neural Machine Translation of Rare Words with Subword Units*, Proc. 54th Ann. Meeting of the Ass'n for Computational Linguistics 1715 (2016)", "url": "https://aclanthology.org/P16-1162/"}
   ]

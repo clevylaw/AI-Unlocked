@@ -18,26 +18,63 @@
     "correct": 2,
     "feedback": "Asking the AI does not confirm anything, because it can be wrong about its own answer. Only the case itself, from a trusted source, can show that it exists and says what you need."
   },
+  "scenarios": [
+    {
+      "q": "A legal research tool gives you a real case with a working link. It says the case holds that landlords are always liable for tenants' dogs. What do you still need to do?",
+      "opts": [
+        "Nothing more, because the working link proves the case is real",
+        "Ask the tool whether it is sure about the holding it gave",
+        "Read it to confirm the holding, and check it is good law",
+        "Check only that the citation format matches your court's rules"
+      ],
+      "correct": 2,
+      "feedback": "Legal research tools link to real cases, but they can still cite them for points the cases do not make. Read the passage and run the case through a citator."
+    },
+    {
+      "q": "The AI cites a statute section. Which check is easiest to forget?",
+      "opts": [
+        "Whether the statute has a short, memorable name",
+        "Whether the section number has the right punctuation",
+        "Whether other lawyers have cited it in their briefs",
+        "Whether that version is still the current law"
+      ],
+      "correct": 3,
+      "feedback": "Statutes and rules change. Check that you are reading the current version, from an official or trusted source."
+    },
+    {
+      "q": "A paralegal hands you an AI-assisted research memo for a brief you will sign. What should you ask?",
+      "opts": [
+        "How they checked each authority, and where",
+        "Which AI tool they used, so you can try it on your own matters",
+        "Whether the AI said it was confident in each of its answers",
+        "How long the memo took, so you can bill the client for the time"
+      ],
+      "correct": 0,
+      "feedback": "Your signature makes the research yours. Ask how each authority was checked, and check anything you are not sure about."
+    }
+  ],
   "tech": "Errors in AI legal research fall into a few types. The authority may not exist. It may exist but say something different. It may be real but no longer good law. It may be from the wrong jurisdiction or court level. A quote or page number may be wrong. A good review process checks for each type. For a high-stakes filing, a second person can check citations independently. Keep a short record of the checks, which helps if a court or client asks how AI was used.",
+  "checklist": [
+    "Find it: pull every case, statute and rule from a trusted legal database or an official source. If you cannot find it, do not use it.",
+    "Read it: read the full passage you rely on and make sure it supports your point.",
+    "Check it is still good law: run it through a citator such as Shepard's or KeyCite, and check statutes and rules are current.",
+    "Check the details: compare every quote, page number, court and date with the original.",
+    "Check where it applies: make sure your court must follow it, or is likely to find it persuasive.",
+    "Never ask the AI to check itself. Use sources outside the AI.",
+    "Ask anyone who did research for you how they checked it."
+  ],
   "sources": [
-    {"title": "Varun Magesh et al., *Hallucination-Free? Assessing the Reliability of Leading AI Legal Research Tools*, 22 J. Empirical Legal Stud. 216 (2025)", "url": "https://doi.org/10.1111/jels.12413"},
+    {"title": "*Mata v. Avianca, Inc.*, 678 F. Supp. 3d 443 (S.D.N.Y. 2023) (opinion and order on sanctions)", "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0.pdf"},
     {"title": "*Park v. Kim*, 91 F.4th 610 (2d Cir. 2024)", "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ca2-22-02057/pdf/USCOURTS-ca2-22-02057-0.pdf"},
-    {"title": "*Mata v. Avianca, Inc.*, 678 F. Supp. 3d 443 (S.D.N.Y. 2023) (opinion and order on sanctions)", "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0.pdf"}
+    {"title": "Varun Magesh et al., *Hallucination-Free? Assessing the Reliability of Leading AI Legal Research Tools*, 22 J. Empirical Legal Stud. 216 (2025)", "url": "https://doi.org/10.1111/jels.12413"}
   ]
 }
 -->
-<h2>Why a routine matters</h2>
-<p>AI mistakes in legal research can look exactly like real research. A made-up case has a plausible name, a real-looking citation and a convincing summary. A real case can be cited for something it never said. The Stanford study of legal research tools found both kinds of errors.[[1]] A routine you follow every time is the most dependable way to catch them.</p>
-<h2>A checking routine</h2>
-<ol class="steps">
-<li><strong>Find it.</strong> Pull every case, statute and rule from a trusted legal database or an official court or government website. If you cannot find it, do not use it.</li>
-<li><strong>Read it.</strong> Read the full passage you rely on. A summary is not enough. Make sure it supports your point.</li>
-<li><strong>Check it is still good law.</strong> Run it through a citator such as Shepard's or KeyCite. Check that statutes and rules are the current versions.</li>
-<li><strong>Check the details.</strong> Compare every quote, page number, court and date with the original.</li>
-<li><strong>Check where it applies.</strong> Make sure your court must follow the authority, or at least is likely to find it persuasive.</li>
-</ol>
+<h2>The task</h2>
+<p>AI is useful for getting oriented in an unfamiliar area, suggesting search terms, listing issues to consider and summing up a case you have already found and read. Treat its suggestions as leads to follow, never as authority. Every authority you rely on has to be found, read and checked by a person.</p>
+<h2>The rules</h2>
+<p>The duty of competence means checking AI output before you rely on it. The duty of candor means everything you tell a court about the law must be accurate. Courts have acted against lawyers who cited cases an AI made up. The court in <em>Mata v. Avianca</em> fined the lawyers,[[1]] and the federal appeals court in <em>Park v. Kim</em> referred a lawyer for possible discipline.[[2]] If someone else did the research, your signature on the filing still makes it yours.</p>
+<h2>How it goes wrong</h2>
+<p>AI mistakes in legal research can look exactly like real research. A made-up case has a plausible name, a real-looking citation and a convincing summary. A real case can be cited for something it never said. The Stanford study of legal research tools found both kinds of errors.[[3]]</p>
 <div class="callout"><p class="label">Do not ask the AI to check itself</p><p>Asking "Is this case real?" proves nothing. The AI can confirm a fake case as confidently as it invented it. Use sources outside the AI.</p></div>
-<h2>Good uses of AI in research</h2>
-<p>AI is useful for getting oriented in an unfamiliar area, suggesting search terms, listing issues to consider and summing up a case you have already found and read. Treat its suggestions as leads to follow, never as authority.</p>
-<h2>Supervising research by others</h2>
-<p>If a junior lawyer, paralegal or student researcher used AI, ask how they checked the results. Your signature on the filing makes the research yours.</p>
+<p>A routine you follow every time is the most dependable way to catch these errors. The checklist below is that routine.</p>

@@ -18,7 +18,38 @@
     "correct": 1,
     "feedback": "The court fined the lawyers and their firm $5,000. They had cited cases that did not exist and then failed to come clean when the court asked about them."
   },
+  "scenarios": [
+    {
+      "q": "In Park v. Kim, what did the appeals court say lawyers must do?",
+      "opts": [
+        "Stop using AI tools for any kind of legal research",
+        "Disclose every AI tool they used in a footnote",
+        "Read the authorities they cite to confirm them",
+        "Use only paid legal research services for briefs"
+      ],
+      "correct": 2,
+      "feedback": "The court referred the lawyer for possible discipline and said lawyers must read the authorities they rely on to confirm they exist and support the point."
+    },
+    {
+      "q": "Michael Cohen thought Google Bard was what kind of tool?",
+      "opts": [
+        "A legal research database",
+        "A court filing system",
+        "A citation checker",
+        "A kind of search engine"
+      ],
+      "correct": 3,
+      "feedback": "Cohen said he thought Bard was a kind of search engine. The cases it gave him were fake and ended up in a court filing."
+    }
+  ],
   "tech": "Hallucinations happen because training rewards text that sounds likely, and sounding likely is different from being true. Legal research tools reduce this by first searching a database of real cases and then asking the model to answer from what it found. This is called retrieval-augmented generation, or RAG. It helps, but it does not solve the problem. The Stanford study found that the legal tools it tested gave false or misleading answers between 17 and 33 percent of the time, including answers that cited real cases for points those cases do not make.",
+  "checklist": [
+    "Read every case you cite, from a trusted database or the court's website.",
+    "Check that each case is still good law, using a citator such as Shepard's or KeyCite.",
+    "Check every quote and page number against the original.",
+    "Use AI for first drafts and ideas, and fill in the law yourself from sources you have read.",
+    "If a court asks about a citation you cannot find, come clean right away."
+  ],
   "sources": [
     {"title": "*Mata v. Avianca, Inc.*, 678 F. Supp. 3d 443 (S.D.N.Y. 2023) (opinion and order on sanctions)", "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0.pdf"},
     {"title": "*Park v. Kim*, 91 F.4th 610 (2d Cir. 2024)", "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ca2-22-02057/pdf/USCOURTS-ca2-22-02057-0.pdf"},

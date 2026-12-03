@@ -18,30 +18,71 @@
     "correct": 1,
     "feedback": "A useful prompt gives your role, the place, the task and the format, and asks the AI to flag doubts. Pasting in a client's contract and name shares confidential information with a chatbot, which you should not do."
   },
+  "scenarios": [
+    {
+      "q": "You need a chatbot's help with a client's landlord dispute. The tool is not approved for client information. How do you describe the problem?",
+      "opts": [
+        "Paste in the lease and the client's emails so it has every detail",
+        "Give the client's real name but leave out their address",
+        "Ask the client to type the facts in themselves instead",
+        "Use made-up names and only the facts the AI needs"
+      ],
+      "correct": 3,
+      "feedback": "Describe the problem with made-up names and only the facts the task needs. Real client details go only into tools approved for them."
+    },
+    {
+      "q": "The first answer you get is too long and too technical for the client. What is the best next step?",
+      "opts": [
+        "Ask for a shorter version for a non-lawyer",
+        "Start a brand-new chat and ask exactly the same question again",
+        "Give up on AI for this and rewrite the whole answer by hand",
+        "Send the answer to the client as is and offer to explain it later"
+      ],
+      "correct": 0,
+      "feedback": "Chatbots remember the conversation, so improving an answer with follow-up requests is normal and usually faster than starting over."
+    },
+    {
+      "q": "You asked the chatbot to cite its sources, and it listed three cases. What does that tell you about the cases?",
+      "opts": [
+        "They are real, because you asked for real sources.",
+        "Nothing yet. You still have to find and read each one.",
+        "They are real, but they may be from the wrong state.",
+        "They are real if the citations are in the right format."
+      ],
+      "correct": 1,
+      "feedback": "Asking a model to cite sources does not make the sources real. Treat every citation as a lead to check, not as authority."
+    }
+  ],
   "tech": "Behind the chat window, your message is joined to the earlier conversation and to hidden instructions from the company, called the <strong>system prompt</strong>. Methods that help with legal tasks include giving a clear role and task, showing an example of the output you want (called <strong>few-shot</strong> prompting), asking the model to list its assumptions, asking for a fixed format, and splitting a big job, such as a research memo, into smaller steps. Asking the model to cite sources does not make the sources real. You still have to check each one.",
+  "checklist": [
+    "Say who you are and what you already know.",
+    "Name the country, state or court.",
+    "Say exactly what you want: a checklist, an outline, a summary or a draft.",
+    "Ask for a format: a table, bullet points or a set length.",
+    "Ask what it is unsure about and which sources you should check.",
+    "Use made-up names and leave out client details unless the tool is approved for them.",
+    "Improve the answer with follow-up requests, then check it before you use it."
+  ],
   "sources": [
     {"title": "Tom B. Brown et al., *Language Models Are Few-Shot Learners*, 33 Advances in Neural Information Processing Systems 1877 (2020)", "url": "https://proceedings.neurips.cc/paper/2020/hash/1457c0d6bfcb4967418bfb8ac142f64a-Abstract.html"},
     {"title": "Jason Wei et al., *Chain-of-Thought Prompting Elicits Reasoning in Large Language Models*, 35 Advances in Neural Information Processing Systems (2022)", "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/9d5609613524ecf4f15af0f7b31abca4-Abstract-Conference.html"}
   ]
 }
 -->
-<h2>Your words matter</h2>
+<h2>The task</h2>
 <p>The message you type is called a <strong>prompt</strong>. A prompt with no context gets a general answer. Adding your role, jurisdiction and task gets one you can use.</p>
 <div class="compare">
 <div class="compare-col weak"><p class="compare-label">Vague prompt</p><p class="compare-prompt">"Tell me about landlord-tenant law."</p><p class="compare-label">Usual answer</p><p>A general overview that fits no state in particular and no real problem.</p></div>
 <div class="compare-col strong"><p class="compare-label">Specific prompt</p><p class="compare-prompt">"I'm a paralegal in Illinois. Make a checklist of the facts to collect from a tenant who says the landlord kept the security deposit. Put it in a table, and list the statute I should read to confirm the rules."</p><p class="compare-label">Usual answer</p><p>A practical checklist you can use, plus a pointer to the law you must check yourself.</p></div>
 </div>
-<h2>What to put in a good prompt</h2>
-<ul>
-<li><strong>Who you are.</strong> Say your role, such as student, paralegal or associate, and what you already know.</li>
-<li><strong>Where.</strong> Name the country, state or court. Law differs from place to place.</li>
-<li><strong>The task.</strong> Say exactly what you want, such as a checklist, an outline or a plain-language summary.</li>
-<li><strong>The shape of the answer.</strong> Ask for a table, bullet points or a set length.</li>
-<li><strong>Honesty.</strong> Ask it to say what it is unsure about and which sources you should check.</li>
-</ul>
-<div class="callout"><p class="label">Leave client details out</p><p>Describe the problem with made-up names and only the facts the AI needs. Do not paste in client names, private documents or anything covered by your duty of confidentiality, unless your employer has approved the tool for that use. The lesson <a href="lesson:confidentiality-and-privilege">Confidentiality and privilege</a> explains why.</p></div>
-<h2>Keep the conversation going</h2>
 <p>Your first prompt does not need to be perfect. Reply with things like "make it shorter," "write it for a client with no legal training" or "what facts would change your answer?" Chatbots remember the conversation, so improving the answer bit by bit is normal.</p>
-<h2>What chatbots do well and less well</h2>
-<p>Chatbots are good at explaining ideas, making outlines and checklists, and rewriting text for a different reader. They are also good at summing up a long document you give them.</p>
-<p>They are weak at exact legal sources. They can invent cases and quotes, mix up states and miss recent changes in the law.</p>
+<h2>The rules</h2>
+<p>Your duty of confidentiality applies to what you type. Describe the problem with made-up names and only the facts the AI needs. Do not paste in client names, private documents or anything covered by your duty of confidentiality, unless your employer has approved the tool for that use. The lesson <a href="lesson:confidentiality-and-privilege">Confidentiality and privilege</a> explains why. Your duty of competence means checking the answer before you rely on it.</p>
+<h2>How it goes wrong</h2>
+<p>Chatbots are good at explaining ideas, making outlines and checklists, rewriting text for a different reader and summing up a document you give them. They are weak at exact legal sources.</p>
+<ul>
+<li><strong>Invented sources.</strong> They can make up cases and quotes, even when you ask for real ones.</li>
+<li><strong>The wrong place.</strong> Without a state or court in the prompt, they mix up rules from different places.</li>
+<li><strong>Old law.</strong> They can miss recent changes in the law.</li>
+<li><strong>Too much shared.</strong> A detailed prompt can include client details that should never have left the office.</li>
+</ul>

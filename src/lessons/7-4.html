@@ -18,6 +18,37 @@
     "correct": 1,
     "feedback": "RAG looks up relevant sources first and gives them to the model with your question. That reduces made-up answers, but it does not guarantee correct ones."
   },
+  "scenarios": [
+    {
+      "q": "A RAG tool gives a wrong answer with a real citation attached. What is a likely cause?",
+      "opts": [
+        "The model was not trained on any text",
+        "The search step found the wrong passages",
+        "The citation format was out of date",
+        "RAG tools cannot attach citations"
+      ],
+      "correct": 1,
+      "feedback": "If the search step finds the wrong passages, the answer will be wrong too, even with real citations attached."
+    },
+    {
+      "q": "A document produced by the other side contains hidden text telling the AI to ignore its instructions. What is this called?",
+      "opts": [
+        "Fine-tuning on the documents",
+        "Raising the temperature setting",
+        "Prompt injection",
+        "Creating an embedding"
+      ],
+      "correct": 2,
+      "feedback": "Text hidden in a document can try to give the model orders. This is called prompt injection. Treat incoming documents as untrusted."
+    }
+  ],
+  "checklist": [
+    "Start with a good prompt, then add retrieval when answers depend on your documents or changing law.",
+    "Ask the model to answer only from the passages it was given and to say which ones it used.",
+    "Test whether the search step finds the right passages.",
+    "Keep API keys on a server, never in a web page.",
+    "Treat incoming documents as untrusted. Hidden text can try to give the model orders."
+  ],
   "sources": [
     {"title": "Patrick Lewis et al., *Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks*, 33 Advances in Neural Information Processing Systems 9459 (2020)", "url": "https://proceedings.neurips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html"}
   ]

@@ -18,15 +18,57 @@
     "correct": 1,
     "feedback": "Keep client details out of tools that are not approved, and treat the draft as a starting point. You check the facts and the law, and you sign it."
   },
+  "scenarios": [
+    {
+      "q": "An AI draft of a demand letter reads well, but it quotes a statute you have not seen before. What do you do?",
+      "opts": [
+        "Keep the quote, since the rest of the letter is accurate",
+        "Find the statute and check the quote word for word",
+        "Remove the quotation marks and keep the wording",
+        "Add a note saying the quote came from an AI tool"
+      ],
+      "correct": 1,
+      "feedback": "AI drafts can invent quotes and state the law wrongly. Anything that goes to a client, the other side or a court must be checked against the source."
+    },
+    {
+      "q": "In the study of law students using GPT-4 for drafting, what did the researchers find?",
+      "opts": [
+        "Students worked slower, but the quality of their work improved a great deal",
+        "There was no difference in either speed or quality between the groups",
+        "Students worked much faster, and quality improved only slightly and unevenly",
+        "Quality fell sharply, so the students were told to stop using the tool"
+      ],
+      "correct": 2,
+      "feedback": "The study found large gains in speed and only small, uneven gains in quality. Speed is the main benefit, and checking is still your job."
+    },
+    {
+      "q": "Your AI draft of a motion could be about any case. What is the best fix?",
+      "opts": [
+        "Ask the AI to make the whole motion sound more persuasive",
+        "File it as is, since judges expect standard wording in motions",
+        "Run it through a second AI tool to make the wording unique",
+        "Add your client's facts and reasons, and cut the rest"
+      ],
+      "correct": 3,
+      "feedback": "AI drafts tend to be generic. Rewrite them in your own words, with the facts and reasons that only you know."
+    }
+  ],
   "tech": "To get the same style across many documents, put your style guide and a few approved examples in the system prompt. Ask for a fixed structure, such as headings for facts, issue, rule and next steps. A lower <strong>temperature</strong> setting makes the wording more consistent from one try to the next. Some firms keep a library of approved clauses and have the system look up and reuse them, which is usually more reliable than retraining a model, called <strong>fine-tuning</strong>.",
+  "checklist": [
+    "Use an approved tool, or made-up names and no client details.",
+    "Treat the draft as a starting point, never as finished work.",
+    "Check every fact, date, name and amount against the file.",
+    "Find and read every case, statute and quote the draft uses.",
+    "Rewrite it in your own voice, with the facts and reasons only you know.",
+    "Cut anything you would not say yourself."
+  ],
   "sources": [
     {"title": "Jonathan H. Choi, Amy B. Monahan & Daniel Schwarcz, *Lawyering in the Age of Artificial Intelligence*, 109 Minn. L. Rev. 147 (2024)", "url": "https://scholarship.law.umn.edu/minnlrev/vol109/iss1/3"}
   ]
 }
 -->
-<h2>Where AI helps</h2>
+<h2>The task</h2>
 <p>AI is good at writing a first draft that you can then fix. It is also good at shortening, reordering and changing the tone of text you already wrote.</p>
-<p>In one study, law students using GPT-4 finished drafting tasks much faster. The quality of their work improved only slightly and unevenly.[[1]]</p>
 <ul>
 <li><strong>Plain-language versions.</strong> Turn a dense paragraph into something a client can follow.</li>
 <li><strong>First drafts of routine letters.</strong> Cover notes for engagement letters (the letters that set out the terms of hiring a lawyer), scheduling emails and status updates.</li>
@@ -34,7 +76,13 @@
 <li><strong>Checklists and outlines.</strong> Turn your notes into an outline for a memo or a list of documents to request.</li>
 </ul>
 <div class="example"><p class="label">Sample writing prompt</p><p>"Write a short email to a client explaining that the hearing has moved from March 3 to March 17 and that they do not need to do anything yet. Use a warm, plain tone and no legal jargon. Use the name Jordan." Then you replace the made-up name and check every date before sending.</p></div>
-<h2>Where it can hurt you</h2>
-<p>AI drafts can state the law wrongly, leave out a key fact or invent a quote. They can also sound confident about things you never said. For anything that goes to a client, an opposing party or a court, you must check every fact, date and legal point.</p>
-<h2>Keep your own voice</h2>
-<p>AI drafts tend to be generic, as if they could be about any case. Rewrite the draft in your own words. Add the facts and reasons that only you know. Cut anything you would not say yourself.</p>
+<h2>The rules</h2>
+<p>You are responsible for everything you send or file, whoever wrote the first draft. Keep client details out of tools that are not approved for them. For anything that goes to a client, an opposing party or a court, check every fact, date and legal point.</p>
+<p>In one study, law students using GPT-4 finished drafting tasks much faster. The quality of their work improved only slightly and unevenly.[[1]] Speed is the main benefit. The checking is still yours.</p>
+<h2>How it goes wrong</h2>
+<ul>
+<li><strong>Wrong law.</strong> A draft can state a rule wrongly or use the wrong state's law.</li>
+<li><strong>Missing or invented facts.</strong> It can leave out a key fact or invent a quote.</li>
+<li><strong>False confidence.</strong> It can sound sure about things you never said.</li>
+<li><strong>Generic text.</strong> AI drafts tend to read as if they could be about any case. Add the facts and reasons that only you know.</li>
+</ul>

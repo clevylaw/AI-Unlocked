@@ -18,35 +18,80 @@
     "correct": 1,
     "feedback": "In State v. Miles, the New Jersey Supreme Court said the defense was entitled to discovery identifying the tools used and how the State used them. Proprietary material such as source code needs a showing of particularized need."
   },
+  "scenarios": [
+    {
+      "q": "An AI transcript of a jail call has your client saying \"I did it.\" What do you do before relying on it?",
+      "opts": [
+        "Rely on it, since AI transcripts are word for word",
+        "Ask the AI to transcribe it again and compare",
+        "Listen to that part of the recording yourself",
+        "Ask the prosecution whether it agrees"
+      ],
+      "correct": 2,
+      "feedback": "AI transcripts can mishear names, numbers and slang. Check anything that matters against the recording itself."
+    },
+    {
+      "q": "In State v. Miles (2026), what did the New Jersey Supreme Court say the defense was entitled to?",
+      "opts": [
+        "The facial recognition company's full source code, on request",
+        "Nothing, since facial recognition results are not evidence",
+        "A new trial in every case that ever used facial recognition",
+        "Discovery naming the tools the State used, and how"
+      ],
+      "correct": 3,
+      "feedback": "The court held the defendant was entitled to discovery identifying the facial recognition tools the State used and how it used them. Source code and other proprietary material need a showing of particularized need."
+    },
+    {
+      "q": "Why ask about error rates for different demographic groups when facial recognition was used?",
+      "opts": [
+        "NIST found most algorithms had different error rates by group",
+        "Because facial recognition is now banned in every U.S. state",
+        "Because only one demographic group is ever tested by anyone",
+        "Because error rates are known to be the same for everyone"
+      ],
+      "correct": 0,
+      "feedback": "Testing by the National Institute of Standards and Technology found that most face recognition algorithms it studied had different error rates for different demographic groups."
+    }
+  ],
+  "checklist": [
+    "Check any protective order before loading discovery into an AI tool.",
+    "Check AI transcripts and summaries against the recording or document itself.",
+    "Ask which tool police or prosecutors used, and which version.",
+    "Ask who ran it and what they put in.",
+    "Ask how it was tested and what its known error rates are.",
+    "Ask what a person did to confirm the result.",
+    "Request source code or proprietary material only with a showing of particularized need."
+  ],
   "sources": [
     {"title": "*United States v. Heppner*, No. 25-cr-503 (JSR), ECF No. 27 (S.D.N.Y. Feb. 17, 2026) (scanned opinion)", "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.652138/gov.uscourts.nysd.652138.27.0.pdf"},
     {"title": "Fed. R. Crim. P. 16(d)(1) (protective and modifying orders)", "url": "https://www.law.cornell.edu/rules/frcrmp/rule_16"},
-    {"title": "Patrick Grother, Mei Ngan & Kayee Hanaoka, *Face Recognition Vendor Test Part 3: Demographic Effects*, NIST IR 8280 (Dec. 2019)", "url": "https://doi.org/10.6028/NIST.IR.8280"},
     {"title": "*State v. Miles*, No. A-41-24 (N.J. June 24, 2026)", "url": "https://www.njcourts.gov/system/files/court-opinions/2026/a_41_24.pdf"},
     {"title": "*State v. Pickett*, 466 N.J. Super. 270 (App. Div. 2021)", "url": "https://www.njcourts.gov/system/files/court-opinions/2021/a4207-19.pdf"},
-    {"title": "Fed. R. Evid. 702, *Testimony by Expert Witnesses*", "url": "https://www.law.cornell.edu/rules/fre/rule_702"}
+    {"title": "Fed. R. Evid. 702, *Testimony by Expert Witnesses*", "url": "https://www.law.cornell.edu/rules/fre/rule_702"},
+    {"title": "Patrick Grother, Mei Ngan & Kayee Hanaoka, *Face Recognition Vendor Test Part 3: Demographic Effects*, NIST IR 8280 (Dec. 2019)", "url": "https://doi.org/10.6028/NIST.IR.8280"}
   ]
 }
 -->
-<h2>Where AI helps the defense</h2>
+<h2>The task</h2>
+<p>Defense lawyers, investigators and paralegals use AI on discovery that can run to hundreds of hours of video and calls. They also question the AI that police and prosecutors used.</p>
 <ul>
-<li><strong>Discovery review.</strong> Body camera video, jail calls and phone downloads can run to hundreds of hours. AI can transcribe them, search for names and places and build a timeline.</li>
+<li><strong>Discovery review.</strong> Body camera video, jail calls and phone downloads can be transcribed, searched for names and places and turned into a timeline.</li>
 <li><strong>Finding conflicts.</strong> AI can compare police reports, witness statements and transcripts and list where they disagree.</li>
 <li><strong>Drafting.</strong> First drafts of routine motions and letters from your own forms.</li>
 <li><strong>Explaining.</strong> Plain-language explanations of charges, court dates and plea terms for clients.</li>
 </ul>
-<p>Check everything against the recording or document itself. An AI transcript can mishear names, numbers and slang, and a summary can leave out the line that matters.</p>
-<h2>Risks in criminal cases</h2>
+<h2>The rules</h2>
+<p>Use only tools approved for client information, and warn clients too. In <em>United States v. Heppner</em>, a court held that a defendant's own AI chats about his case were not privileged.[[1]] A court can restrict how discovery is used or shared.[[2]] Check any protective order before you load discovery into a tool.</p>
+<p>The tools used against your client can be tested and questioned.</p>
 <ul>
-<li><strong>Client confidences.</strong> Use only tools approved for client information. Warn clients too. In <em>United States v. Heppner</em>, a court held that a defendant's own AI chats about his case were not privileged.[[1]]</li>
-<li><strong>Discovery limits.</strong> A court can restrict how discovery is used or shared.[[2]] Check any protective order before you load discovery into a tool.</li>
-</ul>
-<h2>Questioning AI used against your client</h2>
-<p>Police and prosecutors use software to identify suspects, interpret DNA and score risk. Each tool can be tested and questioned.</p>
-<ul>
-<li><strong>Facial recognition.</strong> Testing by the National Institute of Standards and Technology found that most face recognition algorithms it studied had different error rates for different demographic groups.[[3]] In 2026, the New Jersey Supreme Court held that a defendant was entitled to discovery identifying the facial recognition tools the State used and how it used them. It said source code and other proprietary material need a showing of particularized need.[[4]]</li>
-<li><strong>DNA software.</strong> In <em>State v. Pickett</em>, a New Jersey appeals court held that a defendant could review the source code of DNA analysis software the State relied on, under a protective order, after showing a particularized need.[[5]]</li>
-<li><strong>Expert testimony.</strong> Under Federal Rule of Evidence 702, the side offering an expert must show it is more likely than not that the expert's methods are reliable and reliably applied.[[6]] Many states have similar rules.</li>
+<li><strong>Facial recognition.</strong> In 2026, the New Jersey Supreme Court held that a defendant was entitled to discovery identifying the facial recognition tools the State used and how it used them. It said source code and other proprietary material need a showing of particularized need.[[3]]</li>
+<li><strong>DNA software.</strong> In <em>State v. Pickett</em>, a New Jersey appeals court held that a defendant could review the source code of DNA analysis software the State relied on, under a protective order, after showing a particularized need.[[4]]</li>
+<li><strong>Expert testimony.</strong> Under Federal Rule of Evidence 702, the side offering an expert must show it is more likely than not that the expert's methods are reliable and reliably applied.[[5]] Many states have similar rules.</li>
 <li><strong>Risk scores.</strong> The lesson <a href="lesson:when-ai-is-unfair">When AI is unfair</a> covers how courts have treated risk scores at sentencing.</li>
 </ul>
-<div class="callout"><p class="label">Questions to ask about any tool</p><p>Which tool was used, and which version? Who ran it, and what did they put in? How was it tested, and what are its known error rates? What did a person do to confirm the result?</p></div>
+<h2>How it goes wrong</h2>
+<ul>
+<li><strong>A misheard transcript.</strong> An AI transcript can mishear names, numbers and slang, and a summary can leave out the line that matters.</li>
+<li><strong>An unequal match.</strong> Testing by the National Institute of Standards and Technology found that most face recognition algorithms it studied had different error rates for different demographic groups.[[6]]</li>
+<li><strong>Unasked questions.</strong> A software result goes unchallenged because nobody asked which tool was used, how it was tested or what a person did to confirm it.</li>
+</ul>

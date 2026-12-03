@@ -18,7 +18,38 @@
     "correct": 1,
     "feedback": "Some places require everyone on a call to agree before it is recorded. The tool also receives confidential information, so it must be approved for that use."
   },
+  "scenarios": [
+    {
+      "q": "AI read a box of scanned invoices and built a table of amounts. What should you check?",
+      "opts": [
+        "Nothing, because scanning tools never misread numbers",
+        "The amounts that matter, against the original pages",
+        "Only the first and last rows of the table",
+        "Whether the table is sorted by date"
+      ],
+      "correct": 1,
+      "feedback": "AI can misread numbers and names in scans and handwriting. Check anything important against the original page."
+    },
+    {
+      "q": "Can an AI transcript replace the court reporter's transcript of a deposition?",
+      "opts": [
+        "Yes, as long as both sides agree to use it later",
+        "Yes, because AI transcripts are always word for word",
+        "No. It is a working draft, not the record.",
+        "Only in state court cases, not in federal court"
+      ],
+      "correct": 2,
+      "feedback": "An AI transcript can mishear legal terms, names and numbers. Treat it as a working draft, not as an official record of a deposition or hearing."
+    }
+  ],
   "tech": "Pictures are cut into small squares, and each square becomes a token, so pictures and text can go through the same model. Speech-to-text models turn sound into text and can label who is speaking, though they make more mistakes with accents, cross-talk and legal terms. Reading text from scans is called <strong>optical character recognition</strong>, or OCR. Modern AI does it better than older tools, but it can still misread numbers, which matters in contracts and financial records.",
+  "checklist": [
+    "Check the recording law where everyone on the call is, and get consent when it is required.",
+    "Use only recording and transcription tools approved for confidential information.",
+    "Treat AI transcripts as working drafts, never as the official record.",
+    "Check names, numbers and legal terms in scans and transcripts against the original.",
+    "Keep confidential details out of voice chats unless the tool is approved for them."
+  ],
   "sources": [
     {"title": "Alexey Dosovitskiy et al., *An Image Is Worth 16x16 Words: Transformers for Image Recognition at Scale*, Int'l Conf. on Learning Representations (2021)", "url": "https://openreview.net/forum?id=YicbFdNTTy"}
   ]

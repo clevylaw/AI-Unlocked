@@ -18,7 +18,49 @@
     "correct": 1,
     "feedback": "The judge held that the defendant's chats with the AI tool, made on his own and not at his lawyer's direction, were not privileged and were not work product."
   },
+  "scenarios": [
+    {
+      "q": "In Heppner, why weren't the defendant's AI chats work product?",
+      "opts": [
+        "Because no lawyer directed the chats",
+        "Because the chats were written in plain English",
+        "Because the defendant deleted them afterward",
+        "Because the chatbot gave him bad advice"
+      ],
+      "correct": 0,
+      "feedback": "Work product protects materials prepared by or for a lawyer for a lawsuit. The defendant used the chatbot on his own, and no lawyer directed it."
+    },
+    {
+      "q": "Which question did the Heppner ruling leave open?",
+      "opts": [
+        "Whether a chatbot can ever count as a lawyer under the law",
+        "What happens when a lawyer directs the AI use",
+        "Whether a company's privacy policy matters to privilege",
+        "Whether defendants may talk freely with their own lawyers"
+      ],
+      "correct": 1,
+      "feedback": "The ruling did not decide what happens when a lawyer directs the AI use or uses a closed business tool. Other courts may see it differently."
+    },
+    {
+      "q": "Your workplace gives you a paid business AI account. What is the main reason to use it for work instead of a free app?",
+      "opts": [
+        "Business plans always give correct legal answers with real citations",
+        "Free apps are not allowed to answer legal questions from lawyers at all",
+        "Business plans usually protect data better, such as not training on it",
+        "Business plans let you skip checking the output before you use it"
+      ],
+      "correct": 2,
+      "feedback": "Paid business plans usually protect data better, for example by promising not to train AI on it. You still check the output."
+    }
+  ],
   "tech": "Check whether a provider offers <strong>zero data retention</strong>, which means it does not keep what you send, and whether the contract promises not to train on your data. Check where the data is stored and who at the company can see it. For highly sensitive matters, options include removing names and identifying details before sending, running an open model on your organization's own computers, or a private setup from a cloud provider. Prompts may also be saved in your own systems' logs, which can be subject to discovery.",
+  "checklist": [
+    "Open the privacy settings in each AI app you use, and turn off training on your chats where you can.",
+    "Use temporary chats and delete history you do not need.",
+    "Never put client details, passwords or ID numbers into a public chatbot.",
+    "Use work accounts for work, and follow their rules.",
+    "Warn clients that their own AI chats about their case may be seen by the other side."
+  ],
   "sources": [
     {"title": "*United States v. Heppner*, No. 25-cr-503 (JSR), ECF No. 27 (S.D.N.Y. Feb. 17, 2026) (scanned opinion)", "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.652138/gov.uscourts.nysd.652138.27.0.pdf"},
     {"title": "Andrea Roth & Rebecca Wexler, *AI Privilege and the Legal Services Crisis*, 79 Stan. L. Rev. Online 78 (2026)", "url": "https://review.law.stanford.edu/wp-content/uploads/sites/3/2026/09/Roth-Wexler-79-Stan.-L.-Rev.-Online-78-1.pdf"}

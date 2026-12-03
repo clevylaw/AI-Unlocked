@@ -10,14 +10,49 @@
   "quiz": {
     "q": "An AI tool helps you finish a research memo in 1 hour. It used to take 4. You bill by the hour. What may you bill?",
     "opts": [
-      "4 hours, because that is what the work is worth",
-      "The 1 hour you actually spent, including checking the AI's work",
-      "Nothing, because the AI did the work",
-      "2 hours, as a middle ground"
+      "4 hours, because that is what the work is worth to the client",
+      "The 1 hour you spent, including checking",
+      "Nothing, because the AI did the research and drafting",
+      "2 hours, as a fair middle ground between the two"
     ],
     "correct": 1,
     "feedback": "Lawyers who bill by the hour may bill only for the time actually spent. Time spent prompting the tool and checking its work counts. Time the work would have taken without AI does not."
   },
+  "scenarios": [
+    {
+      "q": "You spent 90 minutes learning a new AI drafting tool the firm will use on every matter. Can you bill a client for that time?",
+      "opts": [
+        "Yes, split evenly across all your current clients",
+        "Yes, but only to the client whose matter you were working on that day",
+        "Generally no, because it is time spent learning a general tool",
+        "Yes, if you describe it as research in the time entry"
+      ],
+      "correct": 2,
+      "feedback": "Ethics opinions say lawyers generally should not charge clients for time spent learning a general AI tool."
+    },
+    {
+      "q": "Your firm pays a monthly subscription for an AI tool used on all matters. How is that cost usually treated?",
+      "opts": [
+        "As a separate charge on every client's bill each month",
+        "As a fee the client pays directly to the AI company",
+        "As a cost shared only by the firm's largest clients",
+        "As overhead, unless the client agrees to something else"
+      ],
+      "correct": 3,
+      "feedback": "Tools that work like general office software are usually part of overhead. A lawyer may charge only actual costs spent on a client's behalf, and must not charge again for overhead."
+    },
+    {
+      "q": "AI lets you finish a flat-fee task in a fraction of the usual time. What should you consider?",
+      "opts": [
+        "Whether the flat fee is still reasonable for the work",
+        "Nothing, since flat fees never need to be reviewed",
+        "Switching to hourly billing for this one task only",
+        "Adding an extra AI charge on top of the flat fee"
+      ],
+      "correct": 0,
+      "feedback": "All fees must be reasonable. When AI makes work much faster, check that the flat fee still makes sense."
+    }
+  ],
   "tech": "Some billing systems can now track AI use by matter. Tools that charge by use can be traced to each matter, so a firm can pass on actual costs where the engagement letter allows it. Subscriptions shared across the firm are harder to divide fairly, which is one reason they are usually treated as overhead.",
   "checklist": [
     "Bill hourly work for the time actually spent, including time to prompt the tool and check its output.",

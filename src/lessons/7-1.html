@@ -18,7 +18,37 @@
     "correct": 2,
     "feedback": "Diffusion tools start with random dots, like TV static. They clean up the dots a little at a time, guided by your words, until a picture appears. The result can look like a real photo even though nothing in it happened."
   },
+  "scenarios": [
+    {
+      "q": "Where do your words come in when a picture tool makes an image?",
+      "opts": [
+        "They are pasted onto the finished picture as a caption",
+        "The tool searches the web for a matching photo to copy",
+        "They decide only the size and shape of the picture",
+        "Another AI turns them into directions for each step"
+      ],
+      "correct": 3,
+      "feedback": "Another AI turns your words into directions. The picture AI then cleans up the static step by step, moving toward a picture that matches your words."
+    },
+    {
+      "q": "A party claims a real video of an accident is a deepfake. What does this lesson suggest a careful lawyer does?",
+      "opts": [
+        "Check its origin and handling, and consider an expert",
+        "Accept the claim, since deepfakes are so common now",
+        "Ask an AI tool whether the video is real or fake",
+        "Ignore the claim, since the judge decides it anyway"
+      ],
+      "correct": 0,
+      "feedback": "A party may claim real evidence is a deepfake to cast doubt on it. Check where the file came from, who handled it and its details, and use an expert when the stakes are high."
+    }
+  ],
   "tech": "Most picture models run diffusion in a squeezed-down version of the image, called a <strong>latent space</strong>, instead of on every pixel. A text encoder turns your words into lists of numbers called <strong>embeddings</strong>. At each clean-up step, those numbers steer the picture. A standard called <strong>C2PA</strong> can attach signed \"content credentials\" to a file to record how it was made and edited. Some companies also hide invisible watermarks in AI-made media. Tools that claim to detect AI pictures are unreliable, so treat their answers as one clue, never as proof.",
+  "checklist": [
+    "Ask where any photo, recording or video came from and who has handled it.",
+    "Get the original file and its details, such as when and on what device it was made.",
+    "Look for a content label that says how the file was made.",
+    "Hire an expert to examine the file when the stakes are high."
+  ],
   "sources": [
     {"title": "Robin Rombach et al., *High-Resolution Image Synthesis with Latent Diffusion Models*, Proc. IEEE/CVF Conf. on Computer Vision and Pattern Recognition 10684 (2022)", "url": "https://openaccess.thecvf.com/content/CVPR2022/html/Rombach_High-Resolution_Image_Synthesis_With_Latent_Diffusion_Models_CVPR_2022_paper.html"}
   ]

@@ -18,7 +18,37 @@
     "correct": 0,
     "feedback": "Writing a draft makes something new. The other three sort or find information that already exists."
   },
+  "scenarios": [
+    {
+      "q": "Why do voice-copying tools matter for legal work?",
+      "opts": [
+        "They make court reporters and interpreters unnecessary",
+        "They are banned for any use in every U.S. state",
+        "They can be used for fraud and fake evidence",
+        "They only work in English, so they rarely matter"
+      ],
+      "correct": 2,
+      "feedback": "Generative AI can copy a real person's voice. That matters for scams aimed at law firms and for evidence that may be fake."
+    },
+    {
+      "q": "An AI draft of a demand letter reads well. What is still your job?",
+      "opts": [
+        "Nothing, if the AI is a paid legal tool",
+        "Only fixing spelling and grammar",
+        "Asking the AI whether the letter is correct",
+        "Checking the facts, the law and the tone"
+      ],
+      "correct": 3,
+      "feedback": "A draft can leave out a key fact, use the wrong law or state something false. A lawyer's judgment decides what is sent."
+    }
+  ],
   "tech": "Different kinds of media have used different designs. Text and code mostly use <strong>Transformers</strong>. Images, sound and video often use <strong>diffusion</strong> or a related method called flow matching. More and more, one <strong>multimodal</strong> model handles every kind of media by turning it all into small pieces called tokens. The output involves some chance, so the same request can give different results. Settings such as temperature and the random seed control how much the results vary. For legal drafting, that variation is a reason to review every version you get.",
+  "checklist": [
+    "Treat every AI draft as a starting point.",
+    "Check the facts, the law and the tone before you use it.",
+    "Look for a key fact it left out.",
+    "Remember that voice and picture tools can copy real people. Ask where any file came from."
+  ],
   "sources": [
     {"title": "Rishi Bommasani et al., *On the Opportunities and Risks of Foundation Models*, Stanford Ctr. for Research on Foundation Models (2021), arXiv:2108.07258", "url": "https://arxiv.org/abs/2108.07258"}
   ]

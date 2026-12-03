@@ -18,7 +18,37 @@
     "correct": 2,
     "feedback": "The review tool learns from examples and makes predictions. The others follow fixed steps and never learn anything new."
   },
+  "scenarios": [
+    {
+      "q": "In Da Silva Moore (2012), what did the court approve?",
+      "opts": [
+        "Predictive coding to rank documents",
+        "A chatbot that drafts briefs for lawyers in the case",
+        "Replacing all document review in the case with AI",
+        "Using AI to decide which party should win"
+      ],
+      "correct": 0,
+      "feedback": "The court approved predictive coding, now often called technology-assisted review. Lawyers marked a sample of documents, and the software learned from those choices to rank the rest."
+    },
+    {
+      "q": "A review tool flags an email as relevant to a price-fixing claim. What does the tool actually know?",
+      "opts": [
+        "That the email proves the price-fixing claim",
+        "That its patterns match emails lawyers marked",
+        "That the sender meant to fix prices with rivals",
+        "Nothing, since review tools only sort emails by date"
+      ],
+      "correct": 1,
+      "feedback": "A review tool does not understand the email. It learned which words and patterns appeared in emails lawyers marked as relevant, and looks for them in new emails."
+    }
+  ],
   "tech": "Most AI today is <strong>machine learning</strong>. A machine learning model is a math formula with millions or even trillions of settings, called <strong>parameters</strong>. Training adjusts those settings until the formula fits the examples. A document review tool is a <strong>classifier</strong>, which means it sorts things into groups. It learns from documents that lawyers have already marked as relevant or not relevant. This is called <strong>supervised learning</strong>. For each new document, it gives a score for how likely the document is to be relevant.",
+  "checklist": [
+    "Notice where you already use AI at work, such as spam filters, research suggestions and review tools.",
+    "Treat every AI result as a prediction from patterns, not as knowledge.",
+    "Remember that you stay responsible for the work, whatever tool helped.",
+    "Ask how a tool was tested before you rely on it."
+  ],
   "sources": [
     {"title": "*Da Silva Moore v. Publicis Groupe*, 287 F.R.D. 182 (S.D.N.Y. 2012)", "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.375665/gov.uscourts.nysd.375665.96.0.pdf"}
   ]

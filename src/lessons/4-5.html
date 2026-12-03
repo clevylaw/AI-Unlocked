@@ -18,7 +18,49 @@
     "correct": 2,
     "feedback": "The court allowed judges to consider the score as one factor, but not as the deciding factor, and required written warnings about its limits."
   },
+  "scenarios": [
+    {
+      "q": "Your client was rejected for a job by an AI screening tool in New York City. What does Local Law 144 require of the employer?",
+      "opts": [
+        "Nothing, since the law covers only government agencies",
+        "Hiring everyone the tool screens out",
+        "Using no AI tools for any hiring decision",
+        "A yearly independent bias audit and a published summary"
+      ],
+      "correct": 3,
+      "feedback": "Local Law 144 requires employers that use these tools for hiring or promotion to have a yearly independent bias audit and publish a summary of the results."
+    },
+    {
+      "q": "Why can an AI tool trained on a company's past hiring decisions be unfair?",
+      "opts": [
+        "Because it can copy unfair patterns from the past",
+        "Because AI tools cannot read résumés correctly in most formats",
+        "Because companies must delete old hiring records under federal law",
+        "Because past decisions are always too few for an AI to learn from"
+      ],
+      "correct": 0,
+      "feedback": "AI learns from data made by people. If past decisions were unfair, the tool can repeat that unfairness for many people at once."
+    },
+    {
+      "q": "What did the 2018 study in Science Advances find about COMPAS?",
+      "opts": [
+        "It predicted reoffending far better than any judge or expert",
+        "It was no better than people with no special training",
+        "It was banned by the U.S. Supreme Court later that same year",
+        "It was never used outside the state of Wisconsin at all"
+      ],
+      "correct": 1,
+      "feedback": "The study found COMPAS was no better at predicting who would commit another crime than people with no criminal justice training."
+    }
+  ],
   "tech": "Researchers have several exact definitions of fairness. One is equal accuracy for every group. Another is equal rates of false alarms, such as being wrongly labeled high risk. A third is that a given score should mean the same thing for every group. These definitions usually cannot all be true at once, which is part of why COMPAS was so hotly debated. A <strong>bias audit</strong> breaks a tool's results down by group, for example by comparing selection rates by sex and race, to spot gaps.",
+  "checklist": [
+    "Ask how a tool was trained and tested, and on which groups of people.",
+    "Ask for bias audit results and the error rates for different groups.",
+    "Ask whether a person reviews the tool's results before a decision.",
+    "Check the laws that apply to the use, such as NYC Local Law 144 for hiring tools.",
+    "When AI helped decide something about your client, ask how it works and challenge it if it treated them unfairly."
+  ],
   "sources": [
     {"title": "*State v. Loomis*, 2016 WI 68, 371 Wis. 2d 235, 881 N.W.2d 749", "url": "https://www.wicourts.gov/sc/opinion/DisplayDocument.pdf?content=pdf&seqNo=171690"},
     {"title": "Julia Dressel & Hany Farid, *The Accuracy, Fairness, and Limits of Predicting Recidivism*, 4 Sci. Advances eaao5580 (2018)", "url": "https://doi.org/10.1126/sciadv.aao5580"},

@@ -18,6 +18,37 @@
     "correct": 1,
     "feedback": "The model only asks for a tool to be used. Your code decides whether to run it, runs it and sends back the result. That is also where safety limits belong."
   },
+  "scenarios": [
+    {
+      "q": "Your vendor switched to a new model version. Your evaluation set passed last month. What should you do?",
+      "opts": [
+        "Nothing, since it passed last month",
+        "Ask the vendor whether anything changed",
+        "Delete the old test results",
+        "Run the evaluation set again"
+      ],
+      "correct": 3,
+      "feedback": "A new model version or a reworded prompt can change answers on questions that used to pass. Run the tests again every time something changes."
+    },
+    {
+      "q": "Who decides what an AI agent is allowed to access?",
+      "opts": [
+        "The people who set it up and grant its access",
+        "The model itself, based on what seems useful to it",
+        "The AI vendor alone, with no input from the firm",
+        "Opposing counsel, through requests in discovery"
+      ],
+      "correct": 0,
+      "feedback": "You describe the tools, and your code runs them. Give each agent only the access it needs, and respect ethical walls."
+    }
+  ],
+  "checklist": [
+    "Give each agent only the access it needs, and respect ethical walls.",
+    "Have a person approve anything that is filed, sent to a client or paid.",
+    "Keep a record of every tool the agent uses, with limits on time and spending.",
+    "Build an evaluation set of real tasks with known good answers.",
+    "Run the tests again whenever the tool, the model or your prompts change."
+  ],
   "sources": [
     {"title": "Shunyu Yao et al., *ReAct: Synergizing Reasoning and Acting in Language Models*, Int'l Conf. on Learning Representations (2023)", "url": "https://openreview.net/forum?id=WE_vluYUL-X"},
     {"title": "Linux Found., *Linux Foundation Announces the Formation of the Agentic AI Foundation* (Dec. 9, 2025)", "url": "https://linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation"}

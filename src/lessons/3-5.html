@@ -10,14 +10,49 @@
   "quiz": {
     "q": "Your firm adds an AI chatbot to its website to take in new clients. What does Florida's ethics opinion require it to do?",
     "opts": [
-      "Give each visitor a short opinion on whether they have a case",
-      "Say that it is an AI program, not a lawyer or an employee of the firm",
-      "Promise a reply from a lawyer within one hour",
-      "Collect every detail of the person's problem before anything else"
+      "Give each visitor a short opinion on whether they have a case worth bringing",
+      "Say it is an AI program, not a lawyer or employee",
+      "Promise every visitor a reply from a lawyer within one hour",
+      "Collect every detail of the person's problem before anything else happens"
     ],
     "correct": 1,
     "feedback": "Florida's Opinion 24-1 says chatbots that talk with clients or others must include a disclaimer that the chatbot is an AI program, not a lawyer or employee of the firm. It should collect facts, not give legal advice."
   },
+  "scenarios": [
+    {
+      "q": "A visitor tells your firm's intake chatbot every detail of a business dispute before anyone checks for conflicts. Why is that a problem?",
+      "opts": [
+        "It slows the chatbot down for the other visitors on the site",
+        "Visitors are not allowed to type long messages into law firm websites",
+        "The chatbot will charge the visitor a fee for a full consultation",
+        "The firm may learn facts that conflict it out"
+      ],
+      "correct": 3,
+      "feedback": "People who share information with a chatbot may be prospective clients, with protections for their information. Learning too much too soon can create conflicts with current clients."
+    },
+    {
+      "q": "A visitor asks your intake chatbot, \"Will I win my case?\" What should it do?",
+      "opts": [
+        "Say it can't give legal advice and offer a lawyer",
+        "Give its best estimate of the odds, based on similar cases",
+        "Say yes, to encourage the visitor to hire the firm right away",
+        "End the conversation without saying anything at all"
+      ],
+      "correct": 0,
+      "feedback": "Ethics opinions say chatbots must not give legal advice or mislead people about likely results. A clear handoff to a person is the safe answer."
+    },
+    {
+      "q": "AI drafted a client update with a hearing date. Who should check the date before it is sent?",
+      "opts": [
+        "No one, if the AI copied the date straight from the file",
+        "A person at the firm, against the court's notice",
+        "The client, after they receive the message and read it",
+        "The AI tool, by asking it to double-check its own work"
+      ],
+      "correct": 1,
+      "feedback": "Anything sent to a client is the firm's statement. A person checks dates, deadlines and facts against the file before it goes out."
+    }
+  ],
   "tech": "A website intake bot is usually built to answer only from pages the firm approves, using the search-then-answer method covered in the lesson <a href=\"lesson:building-with-ai\">Building with AI</a>. Store its transcripts as securely as other client information, and send the names it collects through your conflicts check. Test it with hard questions, such as \"Will I win?\" or \"What should I do?\", to make sure it does not give advice or make promises.",
   "checklist": [
     "Have a person read every AI-drafted message to a client before it is sent.",

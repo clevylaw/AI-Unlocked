@@ -12,11 +12,26 @@
   "agents-tools-and-testing/11-95a2ef2702.mp3": {
    "chars": 194
   },
+  "agents-tools-and-testing/12-68aecb7683.mp3": {
+   "chars": 371
+  },
   "agents-tools-and-testing/12-958ea6be58.mp3": {
    "chars": 355
   },
   "agents-tools-and-testing/13-5c8afc7639.mp3": {
    "chars": 289
+  },
+  "agents-tools-and-testing/13-958ea6be58.mp3": {
+   "chars": 355
+  },
+  "agents-tools-and-testing/14-5c8afc7639.mp3": {
+   "chars": 289
+  },
+  "agents-tools-and-testing/15-fbdea0418e.mp3": {
+   "chars": 278
+  },
+  "agents-tools-and-testing/16-cf905f99a7.mp3": {
+   "chars": 286
   },
   "agents-tools-and-testing/2-862cbde976.mp3": {
    "chars": 6
@@ -51,11 +66,29 @@
   "ai-agents/10-407854c8b9.mp3": {
    "chars": 434
   },
+  "ai-agents/10-cc5d0cbe89.mp3": {
+   "chars": 248
+  },
   "ai-agents/11-03aeb23464.mp3": {
+   "chars": 364
+  },
+  "ai-agents/11-407854c8b9.mp3": {
+   "chars": 434
+  },
+  "ai-agents/12-03aeb23464.mp3": {
    "chars": 364
   },
   "ai-agents/12-f07ae8a94f.mp3": {
    "chars": 310
+  },
+  "ai-agents/13-f07ae8a94f.mp3": {
+   "chars": 310
+  },
+  "ai-agents/14-0f7726bd3e.mp3": {
+   "chars": 324
+  },
+  "ai-agents/15-593be4bbcb.mp3": {
+   "chars": 326
   },
   "ai-agents/2-15d84c4560.mp3": {
    "chars": 15
@@ -90,7 +123,13 @@
   "ai-and-legal-jobs/10-651a7d3cef.mp3": {
    "chars": 351
   },
+  "ai-and-legal-jobs/11-0c61ffe205.mp3": {
+   "chars": 395
+  },
   "ai-and-legal-jobs/11-430c877b11.mp3": {
+   "chars": 451
+  },
+  "ai-and-legal-jobs/12-430c877b11.mp3": {
    "chars": 451
   },
   "ai-and-legal-jobs/12-e41a249273.mp3": {
@@ -98,6 +137,18 @@
   },
   "ai-and-legal-jobs/13-02b4a069b3.mp3": {
    "chars": 300
+  },
+  "ai-and-legal-jobs/13-e41a249273.mp3": {
+   "chars": 292
+  },
+  "ai-and-legal-jobs/14-02b4a069b3.mp3": {
+   "chars": 300
+  },
+  "ai-and-legal-jobs/15-3cd7a2963c.mp3": {
+   "chars": 214
+  },
+  "ai-and-legal-jobs/16-81573717d4.mp3": {
+   "chars": 245
   },
   "ai-and-legal-jobs/2-b04ff8628c.mp3": {
    "chars": 32
@@ -129,8 +180,14 @@
   "ai-evidence-in-court/1-885ab0b804.mp3": {
    "chars": 142
   },
+  "ai-evidence-in-court/10-019d636279.mp3": {
+   "chars": 18
+  },
   "ai-evidence-in-court/10-4dbcf84f56.mp3": {
    "chars": 128
+  },
+  "ai-evidence-in-court/11-8e35ab0b05.mp3": {
+   "chars": 591
   },
   "ai-evidence-in-court/11-9103a28120.mp3": {
    "chars": 405
@@ -138,8 +195,17 @@
   "ai-evidence-in-court/12-0bf878b19f.mp3": {
    "chars": 27
   },
+  "ai-evidence-in-court/12-0e62a9f590.mp3": {
+   "chars": 525
+  },
+  "ai-evidence-in-court/13-aff3b5ceaa.mp3": {
+   "chars": 466
+  },
   "ai-evidence-in-court/13-da1bc40114.mp3": {
    "chars": 216
+  },
+  "ai-evidence-in-court/14-3f386ef5fc.mp3": {
+   "chars": 319
   },
   "ai-evidence-in-court/14-aff3b5ceaa.mp3": {
    "chars": 466
@@ -147,8 +213,23 @@
   "ai-evidence-in-court/15-3f386ef5fc.mp3": {
    "chars": 319
   },
+  "ai-evidence-in-court/15-88277b49ef.mp3": {
+   "chars": 379
+  },
+  "ai-evidence-in-court/16-3503441fd8.mp3": {
+   "chars": 322
+  },
   "ai-evidence-in-court/16-88277b49ef.mp3": {
    "chars": 379
+  },
+  "ai-evidence-in-court/17-0aa878df71.mp3": {
+   "chars": 342
+  },
+  "ai-evidence-in-court/18-e7107e7420.mp3": {
+   "chars": 284
+  },
+  "ai-evidence-in-court/2-4542469ba2.mp3": {
+   "chars": 9
   },
   "ai-evidence-in-court/2-db049116cf.mp3": {
    "chars": 25
@@ -156,11 +237,17 @@
   "ai-evidence-in-court/3-096a33e963.mp3": {
    "chars": 67
   },
+  "ai-evidence-in-court/3-9f68c5104b.mp3": {
+   "chars": 131
+  },
   "ai-evidence-in-court/4-bcd358dad1.mp3": {
    "chars": 353
   },
   "ai-evidence-in-court/5-47ea6e4dfe.mp3": {
    "chars": 16
+  },
+  "ai-evidence-in-court/5-7aa744ae1d.mp3": {
+   "chars": 10
   },
   "ai-evidence-in-court/6-b83d1382cb.mp3": {
    "chars": 392
@@ -168,11 +255,20 @@
   "ai-evidence-in-court/7-3274712c02.mp3": {
    "chars": 22
   },
+  "ai-evidence-in-court/7-c415856663.mp3": {
+   "chars": 82
+  },
+  "ai-evidence-in-court/8-26c62a5c81.mp3": {
+   "chars": 436
+  },
   "ai-evidence-in-court/8-c415856663.mp3": {
    "chars": 82
   },
   "ai-evidence-in-court/9-26c62a5c81.mp3": {
    "chars": 436
+  },
+  "ai-evidence-in-court/9-4dbcf84f56.mp3": {
+   "chars": 128
   },
   "ai-for-law-school/0-d46da1032d.mp3": {
    "chars": 28
@@ -183,7 +279,13 @@
   "ai-for-law-school/10-69977cecbf.mp3": {
    "chars": 223
   },
+  "ai-for-law-school/11-4822316af3.mp3": {
+   "chars": 318
+  },
   "ai-for-law-school/11-b151af5b23.mp3": {
+   "chars": 557
+  },
+  "ai-for-law-school/12-b151af5b23.mp3": {
    "chars": 557
   },
   "ai-for-law-school/12-b960859138.mp3": {
@@ -191,6 +293,18 @@
   },
   "ai-for-law-school/13-4d1e628d9e.mp3": {
    "chars": 289
+  },
+  "ai-for-law-school/13-b960859138.mp3": {
+   "chars": 248
+  },
+  "ai-for-law-school/14-dfe6b859b2.mp3": {
+   "chars": 278
+  },
+  "ai-for-law-school/15-e70b4567e7.mp3": {
+   "chars": 385
+  },
+  "ai-for-law-school/16-6067279a5f.mp3": {
+   "chars": 270
   },
   "ai-for-law-school/2-640c7b22ea.mp3": {
    "chars": 32
@@ -225,7 +339,16 @@
   "ai-for-legal-writing/10-8c74a54886.mp3": {
    "chars": 189
   },
+  "ai-for-legal-writing/10-dd53c8830a.mp3": {
+   "chars": 331
+  },
   "ai-for-legal-writing/11-0f4ab1463d.mp3": {
+   "chars": 482
+  },
+  "ai-for-legal-writing/11-335201190c.mp3": {
+   "chars": 370
+  },
+  "ai-for-legal-writing/12-0f4ab1463d.mp3": {
    "chars": 482
   },
   "ai-for-legal-writing/12-d42ba629f1.mp3": {
@@ -233,6 +356,24 @@
   },
   "ai-for-legal-writing/13-43fa533299.mp3": {
    "chars": 329
+  },
+  "ai-for-legal-writing/13-d42ba629f1.mp3": {
+   "chars": 405
+  },
+  "ai-for-legal-writing/14-43fa533299.mp3": {
+   "chars": 329
+  },
+  "ai-for-legal-writing/15-c7feed5b3d.mp3": {
+   "chars": 355
+  },
+  "ai-for-legal-writing/16-92c25414ee.mp3": {
+   "chars": 421
+  },
+  "ai-for-legal-writing/17-947e435816.mp3": {
+   "chars": 348
+  },
+  "ai-for-legal-writing/2-4542469ba2.mp3": {
+   "chars": 9
   },
   "ai-for-legal-writing/2-b150bc9538.mp3": {
    "chars": 15
@@ -243,17 +384,35 @@
   "ai-for-legal-writing/4-2c84ec76f0.mp3": {
    "chars": 138
   },
+  "ai-for-legal-writing/4-7e2734cc45.mp3": {
+   "chars": 442
+  },
   "ai-for-legal-writing/5-7e2734cc45.mp3": {
    "chars": 442
   },
+  "ai-for-legal-writing/5-cce36d1971.mp3": {
+   "chars": 301
+  },
+  "ai-for-legal-writing/6-7aa744ae1d.mp3": {
+   "chars": 10
+  },
   "ai-for-legal-writing/6-cce36d1971.mp3": {
    "chars": 301
+  },
+  "ai-for-legal-writing/7-2105e85531.mp3": {
+   "chars": 254
   },
   "ai-for-legal-writing/7-2c4b3e0b1e.mp3": {
    "chars": 22
   },
   "ai-for-legal-writing/8-8d5ad33a95.mp3": {
    "chars": 250
+  },
+  "ai-for-legal-writing/8-ddbc0abf0c.mp3": {
+   "chars": 194
+  },
+  "ai-for-legal-writing/9-019d636279.mp3": {
+   "chars": 18
   },
   "ai-for-legal-writing/9-6a43eb2792.mp3": {
    "chars": 20
@@ -264,8 +423,14 @@
   "ai-in-a-small-practice/1-7208171769.mp3": {
    "chars": 146
   },
+  "ai-in-a-small-practice/10-24d7070bf2.mp3": {
+   "chars": 352
+  },
   "ai-in-a-small-practice/10-7b7a257a34.mp3": {
    "chars": 173
+  },
+  "ai-in-a-small-practice/11-5ec055b907.mp3": {
+   "chars": 505
   },
   "ai-in-a-small-practice/11-8d876c01d9.mp3": {
    "chars": 363
@@ -273,14 +438,38 @@
   "ai-in-a-small-practice/12-3dc242cbea.mp3": {
    "chars": 384
   },
+  "ai-in-a-small-practice/12-8d876c01d9.mp3": {
+   "chars": 363
+  },
+  "ai-in-a-small-practice/13-3dc242cbea.mp3": {
+   "chars": 384
+  },
+  "ai-in-a-small-practice/14-1d048259b2.mp3": {
+   "chars": 348
+  },
+  "ai-in-a-small-practice/15-4a5a735743.mp3": {
+   "chars": 310
+  },
+  "ai-in-a-small-practice/2-4542469ba2.mp3": {
+   "chars": 9
+  },
   "ai-in-a-small-practice/2-4bad5fed61.mp3": {
    "chars": 26
+  },
+  "ai-in-a-small-practice/3-3d05c9098f.mp3": {
+   "chars": 180
   },
   "ai-in-a-small-practice/3-a4f3e8b2f9.mp3": {
    "chars": 365
   },
+  "ai-in-a-small-practice/4-88fd5fbd11.mp3": {
+   "chars": 425
+  },
   "ai-in-a-small-practice/4-903c468565.mp3": {
    "chars": 28
+  },
+  "ai-in-a-small-practice/5-7aa744ae1d.mp3": {
+   "chars": 10
   },
   "ai-in-a-small-practice/5-d2ef6ed16a.mp3": {
    "chars": 601
@@ -288,11 +477,23 @@
   "ai-in-a-small-practice/6-4bf6908c9a.mp3": {
    "chars": 18
   },
+  "ai-in-a-small-practice/6-a4f3e8b2f9.mp3": {
+   "chars": 365
+  },
   "ai-in-a-small-practice/7-30278a0ac1.mp3": {
    "chars": 330
   },
+  "ai-in-a-small-practice/7-aa02ecf6a2.mp3": {
+   "chars": 369
+  },
+  "ai-in-a-small-practice/8-019d636279.mp3": {
+   "chars": 18
+  },
   "ai-in-a-small-practice/8-42188a0745.mp3": {
    "chars": 25
+  },
+  "ai-in-a-small-practice/9-24f097733a.mp3": {
+   "chars": 321
   },
   "ai-in-a-small-practice/9-aa02ecf6a2.mp3": {
    "chars": 369
@@ -306,13 +507,46 @@
   "ai-in-contracts-and-deals/10-ee91d4d2f7.mp3": {
    "chars": 420
   },
+  "ai-in-contracts-and-deals/10-f067dd635e.mp3": {
+   "chars": 192
+  },
   "ai-in-contracts-and-deals/11-81d9d6efe0.mp3": {
    "chars": 371
+  },
+  "ai-in-contracts-and-deals/11-ac32f80524.mp3": {
+   "chars": 490
+  },
+  "ai-in-contracts-and-deals/12-d19b3c389b.mp3": {
+   "chars": 520
+  },
+  "ai-in-contracts-and-deals/13-ee91d4d2f7.mp3": {
+   "chars": 420
+  },
+  "ai-in-contracts-and-deals/14-81d9d6efe0.mp3": {
+   "chars": 371
+  },
+  "ai-in-contracts-and-deals/15-b4ff86c0c1.mp3": {
+   "chars": 419
+  },
+  "ai-in-contracts-and-deals/16-b0dbbbc91e.mp3": {
+   "chars": 347
+  },
+  "ai-in-contracts-and-deals/17-a546f90e3a.mp3": {
+   "chars": 305
+  },
+  "ai-in-contracts-and-deals/2-4542469ba2.mp3": {
+   "chars": 9
   },
   "ai-in-contracts-and-deals/2-9cded53d6a.mp3": {
    "chars": 37
   },
+  "ai-in-contracts-and-deals/3-d8dd8b67e7.mp3": {
+   "chars": 110
+  },
   "ai-in-contracts-and-deals/3-e06e97ff16.mp3": {
+   "chars": 678
+  },
+  "ai-in-contracts-and-deals/4-e06e97ff16.mp3": {
    "chars": 678
   },
   "ai-in-contracts-and-deals/4-ee547f6c94.mp3": {
@@ -321,14 +555,29 @@
   "ai-in-contracts-and-deals/5-28a4ab43f4.mp3": {
    "chars": 660
   },
+  "ai-in-contracts-and-deals/5-7aa744ae1d.mp3": {
+   "chars": 10
+  },
+  "ai-in-contracts-and-deals/6-211784d412.mp3": {
+   "chars": 276
+  },
   "ai-in-contracts-and-deals/6-f067dd635e.mp3": {
    "chars": 192
+  },
+  "ai-in-contracts-and-deals/7-18c6d42553.mp3": {
+   "chars": 190
   },
   "ai-in-contracts-and-deals/7-ac74de95ca.mp3": {
    "chars": 28
   },
+  "ai-in-contracts-and-deals/8-019d636279.mp3": {
+   "chars": 18
+  },
   "ai-in-contracts-and-deals/8-18c6d42553.mp3": {
    "chars": 190
+  },
+  "ai-in-contracts-and-deals/9-6de5e209d1.mp3": {
+   "chars": 431
   },
   "ai-in-contracts-and-deals/9-d19b3c389b.mp3": {
    "chars": 520
@@ -339,11 +588,17 @@
   "ai-in-courts-and-self-help/1-9eda99fb8a.mp3": {
    "chars": 210
   },
+  "ai-in-courts-and-self-help/10-1ca4fdbdfe.mp3": {
+   "chars": 575
+  },
   "ai-in-courts-and-self-help/10-71851d7560.mp3": {
    "chars": 271
   },
   "ai-in-courts-and-self-help/11-4e6215b69f.mp3": {
    "chars": 331
+  },
+  "ai-in-courts-and-self-help/11-a7f71d2a07.mp3": {
+   "chars": 486
   },
   "ai-in-courts-and-self-help/12-3f100ab767.mp3": {
    "chars": 421
@@ -354,26 +609,59 @@
   "ai-in-courts-and-self-help/14-ca6654bebe.mp3": {
    "chars": 354
   },
+  "ai-in-courts-and-self-help/15-552038c5f6.mp3": {
+   "chars": 342
+  },
+  "ai-in-courts-and-self-help/16-b7d5d0bfab.mp3": {
+   "chars": 378
+  },
+  "ai-in-courts-and-self-help/17-25762dd894.mp3": {
+   "chars": 376
+  },
+  "ai-in-courts-and-self-help/2-4542469ba2.mp3": {
+   "chars": 9
+  },
   "ai-in-courts-and-self-help/2-6acb51615e.mp3": {
    "chars": 18
   },
   "ai-in-courts-and-self-help/3-5bd6e760cc.mp3": {
    "chars": 507
   },
+  "ai-in-courts-and-self-help/3-8c3a0594ce.mp3": {
+   "chars": 252
+  },
   "ai-in-courts-and-self-help/4-786f55a12d.mp3": {
    "chars": 330
+  },
+  "ai-in-courts-and-self-help/4-7aa744ae1d.mp3": {
+   "chars": 10
   },
   "ai-in-courts-and-self-help/5-8411bba5b8.mp3": {
    "chars": 201
   },
+  "ai-in-courts-and-self-help/5-bd08ef034f.mp3": {
+   "chars": 385
+  },
+  "ai-in-courts-and-self-help/6-71851d7560.mp3": {
+   "chars": 271
+  },
   "ai-in-courts-and-self-help/6-9f309e75ef.mp3": {
    "chars": 23
+  },
+  "ai-in-courts-and-self-help/7-019d636279.mp3": {
+   "chars": 18
   },
   "ai-in-courts-and-self-help/7-87212dbdcd.mp3": {
    "chars": 260
   },
   "ai-in-courts-and-self-help/8-024471ef1c.mp3": {
    "chars": 314
+  },
+  "ai-in-courts-and-self-help/8-786f55a12d.mp3": {
+   "chars": 330
+  },
+  "ai-in-courts-and-self-help/9-8411bba5b8.mp3": {
+   "chars": 201
   },
   "ai-in-courts-and-self-help/9-fd84b41c63.mp3": {
    "chars": 25
@@ -387,23 +675,59 @@
   "ai-in-criminal-defense/10-ea5273ee49.mp3": {
    "chars": 209
   },
+  "ai-in-criminal-defense/10-ea94c4566a.mp3": {
+   "chars": 474
+  },
   "ai-in-criminal-defense/11-87f3f73c11.mp3": {
    "chars": 454
+  },
+  "ai-in-criminal-defense/11-e740bc2ec2.mp3": {
+   "chars": 452
   },
   "ai-in-criminal-defense/12-42d08a6206.mp3": {
    "chars": 420
   },
+  "ai-in-criminal-defense/12-87f3f73c11.mp3": {
+   "chars": 454
+  },
+  "ai-in-criminal-defense/13-42d08a6206.mp3": {
+   "chars": 420
+  },
+  "ai-in-criminal-defense/14-837dd3e20d.mp3": {
+   "chars": 326
+  },
+  "ai-in-criminal-defense/15-81c6f84f3c.mp3": {
+   "chars": 370
+  },
+  "ai-in-criminal-defense/16-ff4d6035f9.mp3": {
+   "chars": 375
+  },
   "ai-in-criminal-defense/2-11f4fb8b4f.mp3": {
    "chars": 27
+  },
+  "ai-in-criminal-defense/2-4542469ba2.mp3": {
+   "chars": 9
   },
   "ai-in-criminal-defense/3-1f343fe541.mp3": {
    "chars": 453
   },
+  "ai-in-criminal-defense/3-814a3acc0c.mp3": {
+   "chars": 179
+  },
+  "ai-in-criminal-defense/4-21d6b57d9f.mp3": {
+   "chars": 427
+  },
   "ai-in-criminal-defense/4-f276c26ebc.mp3": {
    "chars": 164
   },
+  "ai-in-criminal-defense/5-7aa744ae1d.mp3": {
+   "chars": 10
+  },
   "ai-in-criminal-defense/5-81962a424c.mp3": {
    "chars": 24
+  },
+  "ai-in-criminal-defense/6-a15b7add6b.mp3": {
+   "chars": 299
   },
   "ai-in-criminal-defense/6-d616e3f57b.mp3": {
    "chars": 333
@@ -411,8 +735,17 @@
   "ai-in-criminal-defense/7-8f86882452.mp3": {
    "chars": 40
   },
+  "ai-in-criminal-defense/7-ee0bd37031.mp3": {
+   "chars": 64
+  },
   "ai-in-criminal-defense/8-05ee6e0b1b.mp3": {
    "chars": 127
+  },
+  "ai-in-criminal-defense/8-51ab30c559.mp3": {
+   "chars": 807
+  },
+  "ai-in-criminal-defense/9-019d636279.mp3": {
+   "chars": 18
   },
   "ai-in-criminal-defense/9-95da6ea2e3.mp3": {
    "chars": 984
@@ -423,17 +756,38 @@
   "ai-in-family-estate-and-immigration/1-75a34e5ebc.mp3": {
    "chars": 139
   },
+  "ai-in-family-estate-and-immigration/10-62e1c14a11.mp3": {
+   "chars": 111
+  },
   "ai-in-family-estate-and-immigration/10-9cab8fa5af.mp3": {
    "chars": 606
   },
   "ai-in-family-estate-and-immigration/11-2611b92704.mp3": {
    "chars": 199
   },
+  "ai-in-family-estate-and-immigration/11-97b1d413bb.mp3": {
+   "chars": 676
+  },
   "ai-in-family-estate-and-immigration/12-4f8933549d.mp3": {
    "chars": 384
   },
+  "ai-in-family-estate-and-immigration/13-2aa9a57972.mp3": {
+   "chars": 423
+  },
   "ai-in-family-estate-and-immigration/13-cc1b4ed260.mp3": {
    "chars": 444
+  },
+  "ai-in-family-estate-and-immigration/14-1bcb4cb1c6.mp3": {
+   "chars": 348
+  },
+  "ai-in-family-estate-and-immigration/15-a98daf539e.mp3": {
+   "chars": 339
+  },
+  "ai-in-family-estate-and-immigration/16-a4534897e8.mp3": {
+   "chars": 347
+  },
+  "ai-in-family-estate-and-immigration/2-4542469ba2.mp3": {
+   "chars": 9
   },
   "ai-in-family-estate-and-immigration/2-cb9a4b13ee.mp3": {
    "chars": 27
@@ -441,11 +795,23 @@
   "ai-in-family-estate-and-immigration/3-a9fe98b0e0.mp3": {
    "chars": 242
   },
+  "ai-in-family-estate-and-immigration/3-f3bd46fc40.mp3": {
+   "chars": 201
+  },
+  "ai-in-family-estate-and-immigration/4-1402aa6492.mp3": {
+   "chars": 406
+  },
   "ai-in-family-estate-and-immigration/4-a0449d233d.mp3": {
    "chars": 212
   },
   "ai-in-family-estate-and-immigration/5-20a84b1783.mp3": {
    "chars": 11
+  },
+  "ai-in-family-estate-and-immigration/5-7aa744ae1d.mp3": {
+   "chars": 10
+  },
+  "ai-in-family-estate-and-immigration/6-30bd149876.mp3": {
+   "chars": 266
   },
   "ai-in-family-estate-and-immigration/6-41942eb40d.mp3": {
    "chars": 459
@@ -453,11 +819,20 @@
   "ai-in-family-estate-and-immigration/7-5770bcced3.mp3": {
    "chars": 16
   },
+  "ai-in-family-estate-and-immigration/7-ae6af72a2b.mp3": {
+   "chars": 1191
+  },
+  "ai-in-family-estate-and-immigration/8-019d636279.mp3": {
+   "chars": 18
+  },
   "ai-in-family-estate-and-immigration/8-72837d49b3.mp3": {
    "chars": 876
   },
   "ai-in-family-estate-and-immigration/9-3c25adedd4.mp3": {
    "chars": 12
+  },
+  "ai-in-family-estate-and-immigration/9-989461d155.mp3": {
+   "chars": 528
   },
   "ai-in-house/0-1f03c338fd.mp3": {
    "chars": 43
@@ -468,14 +843,44 @@
   "ai-in-house/10-988daf36de.mp3": {
    "chars": 322
   },
+  "ai-in-house/10-b9f736266a.mp3": {
+   "chars": 259
+  },
   "ai-in-house/11-655750660e.mp3": {
    "chars": 383
+  },
+  "ai-in-house/11-7900a2ae51.mp3": {
+   "chars": 481
+  },
+  "ai-in-house/12-25fc6eccfe.mp3": {
+   "chars": 454
+  },
+  "ai-in-house/13-988daf36de.mp3": {
+   "chars": 322
+  },
+  "ai-in-house/14-655750660e.mp3": {
+   "chars": 383
+  },
+  "ai-in-house/15-6495eb4b68.mp3": {
+   "chars": 401
+  },
+  "ai-in-house/16-762edf46fd.mp3": {
+   "chars": 396
+  },
+  "ai-in-house/2-4542469ba2.mp3": {
+   "chars": 9
   },
   "ai-in-house/2-64faef455b.mp3": {
    "chars": 17
   },
+  "ai-in-house/3-3fe55e7108.mp3": {
+   "chars": 184
+  },
   "ai-in-house/3-b824e9d30b.mp3": {
    "chars": 238
+  },
+  "ai-in-house/4-5f5becc867.mp3": {
+   "chars": 253
   },
   "ai-in-house/4-bfd64c8faa.mp3": {
    "chars": 27
@@ -483,17 +888,32 @@
   "ai-in-house/5-5f5becc867.mp3": {
    "chars": 253
   },
+  "ai-in-house/5-7aa744ae1d.mp3": {
+   "chars": 10
+  },
   "ai-in-house/6-082458440b.mp3": {
    "chars": 28
   },
+  "ai-in-house/6-0be77c6808.mp3": {
+   "chars": 372
+  },
+  "ai-in-house/7-46ef4924df.mp3": {
+   "chars": 189
+  },
   "ai-in-house/7-a05d5db66f.mp3": {
    "chars": 668
+  },
+  "ai-in-house/8-019d636279.mp3": {
+   "chars": 18
   },
   "ai-in-house/8-b9f736266a.mp3": {
    "chars": 259
   },
   "ai-in-house/9-25fc6eccfe.mp3": {
    "chars": 454
+  },
+  "ai-in-house/9-c085822778.mp3": {
+   "chars": 320
   },
   "ai-in-legal-work/0-ef1b3720c0.mp3": {
    "chars": 26
@@ -510,14 +930,32 @@
   "ai-in-legal-work/12-7b52a0413a.mp3": {
    "chars": 352
   },
+  "ai-in-legal-work/13-0a0f35657f.mp3": {
+   "chars": 309
+  },
   "ai-in-legal-work/13-c0625966d4.mp3": {
    "chars": 531
   },
   "ai-in-legal-work/14-285ece5550.mp3": {
    "chars": 270
   },
+  "ai-in-legal-work/14-c0625966d4.mp3": {
+   "chars": 531
+  },
+  "ai-in-legal-work/15-285ece5550.mp3": {
+   "chars": 270
+  },
   "ai-in-legal-work/15-ddc67390ae.mp3": {
    "chars": 273
+  },
+  "ai-in-legal-work/16-ddc67390ae.mp3": {
+   "chars": 273
+  },
+  "ai-in-legal-work/17-e3d26034b6.mp3": {
+   "chars": 276
+  },
+  "ai-in-legal-work/18-de89f6c41b.mp3": {
+   "chars": 333
   },
   "ai-in-legal-work/2-7e8201227e.mp3": {
    "chars": 19
@@ -549,20 +987,56 @@
   "ai-in-litigation/1-0b9035607d.mp3": {
    "chars": 145
   },
+  "ai-in-litigation/10-434dc5c0c2.mp3": {
+   "chars": 548
+  },
   "ai-in-litigation/10-e54669fa85.mp3": {
    "chars": 415
   },
   "ai-in-litigation/11-4aa999693d.mp3": {
    "chars": 355
   },
+  "ai-in-litigation/11-c2ee4068bd.mp3": {
+   "chars": 522
+  },
+  "ai-in-litigation/12-2d80f4731b.mp3": {
+   "chars": 533
+  },
+  "ai-in-litigation/13-e54669fa85.mp3": {
+   "chars": 415
+  },
+  "ai-in-litigation/14-4aa999693d.mp3": {
+   "chars": 355
+  },
+  "ai-in-litigation/15-f7f7001010.mp3": {
+   "chars": 430
+  },
+  "ai-in-litigation/16-716a032b8a.mp3": {
+   "chars": 395
+  },
+  "ai-in-litigation/17-e7e82ae6ed.mp3": {
+   "chars": 328
+  },
+  "ai-in-litigation/2-4542469ba2.mp3": {
+   "chars": 9
+  },
   "ai-in-litigation/2-645371b7fc.mp3": {
    "chars": 26
+  },
+  "ai-in-litigation/3-1c5dca526d.mp3": {
+   "chars": 138
   },
   "ai-in-litigation/3-6243dbefb0.mp3": {
    "chars": 455
   },
+  "ai-in-litigation/4-6626978397.mp3": {
+   "chars": 384
+  },
   "ai-in-litigation/4-ee547f6c94.mp3": {
    "chars": 27
+  },
+  "ai-in-litigation/5-7aa744ae1d.mp3": {
+   "chars": 10
   },
   "ai-in-litigation/5-978fa2c2e4.mp3": {
    "chars": 649
@@ -570,11 +1044,20 @@
   "ai-in-litigation/6-72c7203cc1.mp3": {
    "chars": 250
   },
+  "ai-in-litigation/6-9af6a059c1.mp3": {
+   "chars": 319
+  },
+  "ai-in-litigation/7-5538cbe6e5.mp3": {
+   "chars": 323
+  },
   "ai-in-litigation/7-747911fbc7.mp3": {
    "chars": 19
   },
   "ai-in-litigation/8-1c953d7a3c.mp3": {
    "chars": 253
+  },
+  "ai-in-litigation/9-019d636279.mp3": {
+   "chars": 18
   },
   "ai-in-litigation/9-2d80f4731b.mp3": {
    "chars": 533
@@ -591,11 +1074,29 @@
   "ai-that-sees-and-hears/11-1fae4f1d9a.mp3": {
    "chars": 498
   },
+  "ai-that-sees-and-hears/11-de459cf429.mp3": {
+   "chars": 427
+  },
+  "ai-that-sees-and-hears/12-1fae4f1d9a.mp3": {
+   "chars": 498
+  },
   "ai-that-sees-and-hears/12-c7aa1c4901.mp3": {
+   "chars": 331
+  },
+  "ai-that-sees-and-hears/13-c7aa1c4901.mp3": {
    "chars": 331
   },
   "ai-that-sees-and-hears/13-d5e9acf92b.mp3": {
    "chars": 347
+  },
+  "ai-that-sees-and-hears/14-d5e9acf92b.mp3": {
+   "chars": 347
+  },
+  "ai-that-sees-and-hears/15-d6cba2a190.mp3": {
+   "chars": 312
+  },
+  "ai-that-sees-and-hears/16-d62c57d46c.mp3": {
+   "chars": 311
   },
   "ai-that-sees-and-hears/2-982aae47ab.mp3": {
    "chars": 14
@@ -630,8 +1131,17 @@
   "asking-good-questions/10-2e49a0ee95.mp3": {
    "chars": 36
   },
+  "asking-good-questions/10-3bfa89ac56.mp3": {
+   "chars": 335
+  },
+  "asking-good-questions/11-2f56881484.mp3": {
+   "chars": 451
+  },
   "asking-good-questions/11-d8c1b2a4d2.mp3": {
    "chars": 177
+  },
+  "asking-good-questions/12-22445ca2dc.mp3": {
+   "chars": 557
   },
   "asking-good-questions/12-c36cc1e52e.mp3": {
    "chars": 121
@@ -639,14 +1149,32 @@
   "asking-good-questions/13-22445ca2dc.mp3": {
    "chars": 557
   },
+  "asking-good-questions/13-8b3fca9db6.mp3": {
+   "chars": 354
+  },
   "asking-good-questions/14-8b3fca9db6.mp3": {
    "chars": 354
+  },
+  "asking-good-questions/14-e2b627c212.mp3": {
+   "chars": 383
+  },
+  "asking-good-questions/15-47f566c926.mp3": {
+   "chars": 410
   },
   "asking-good-questions/15-e2b627c212.mp3": {
    "chars": 383
   },
+  "asking-good-questions/16-592782b323.mp3": {
+   "chars": 372
+  },
+  "asking-good-questions/17-d0a01dd10e.mp3": {
+   "chars": 363
+  },
   "asking-good-questions/2-0b2b8157fe.mp3": {
    "chars": 18
+  },
+  "asking-good-questions/2-4542469ba2.mp3": {
+   "chars": 9
   },
   "asking-good-questions/3-797d8d145a.mp3": {
    "chars": 150
@@ -657,17 +1185,32 @@
   "asking-good-questions/5-14038c1b76.mp3": {
    "chars": 29
   },
+  "asking-good-questions/5-37d9a33ff3.mp3": {
+   "chars": 259
+  },
+  "asking-good-questions/6-7aa744ae1d.mp3": {
+   "chars": 10
+  },
   "asking-good-questions/6-c9aac33ece.mp3": {
    "chars": 423
   },
   "asking-good-questions/7-1747da5f05.mp3": {
    "chars": 311
   },
+  "asking-good-questions/7-2169267038.mp3": {
+   "chars": 413
+  },
+  "asking-good-questions/8-019d636279.mp3": {
+   "chars": 18
+  },
   "asking-good-questions/8-4b2546bc8e.mp3": {
    "chars": 28
   },
   "asking-good-questions/9-37d9a33ff3.mp3": {
    "chars": 259
+  },
+  "asking-good-questions/9-c1726a5164.mp3": {
+   "chars": 187
   },
   "billing-and-fees/0-c8e38b8506.mp3": {
    "chars": 21
@@ -681,7 +1224,19 @@
   "billing-and-fees/11-fc0b39cdc9.mp3": {
    "chars": 447
   },
+  "billing-and-fees/12-e0a2caaa1b.mp3": {
+   "chars": 369
+  },
   "billing-and-fees/12-e0b8d7e8c4.mp3": {
+   "chars": 340
+  },
+  "billing-and-fees/13-7aa30cbabe.mp3": {
+   "chars": 403
+  },
+  "billing-and-fees/14-f98e5cdc6b.mp3": {
+   "chars": 364
+  },
+  "billing-and-fees/15-13a1816b52.mp3": {
    "chars": 340
   },
   "billing-and-fees/2-4542469ba2.mp3": {
@@ -723,11 +1278,26 @@
   "building-with-ai/12-36b8e3c942.mp3": {
    "chars": 262
   },
+  "building-with-ai/13-00017577ce.mp3": {
+   "chars": 395
+  },
   "building-with-ai/13-d6cf460548.mp3": {
    "chars": 370
   },
   "building-with-ai/14-778b4bd29d.mp3": {
    "chars": 340
+  },
+  "building-with-ai/14-d6cf460548.mp3": {
+   "chars": 370
+  },
+  "building-with-ai/15-778b4bd29d.mp3": {
+   "chars": 340
+  },
+  "building-with-ai/16-5f1ba34052.mp3": {
+   "chars": 277
+  },
+  "building-with-ai/17-cef5098c95.mp3": {
+   "chars": 264
   },
   "building-with-ai/2-109262c262.mp3": {
    "chars": 12
@@ -759,6 +1329,9 @@
   "checking-ai-legal-research/1-aaa0adfc37.mp3": {
    "chars": 148
   },
+  "checking-ai-legal-research/10-37d60d86de.mp3": {
+   "chars": 659
+  },
   "checking-ai-legal-research/10-40da17c45c.mp3": {
    "chars": 149
   },
@@ -771,20 +1344,47 @@
   "checking-ai-legal-research/13-e82c6999c4.mp3": {
    "chars": 327
   },
+  "checking-ai-legal-research/14-d0fe27e065.mp3": {
+   "chars": 452
+  },
+  "checking-ai-legal-research/15-9c6356f2f6.mp3": {
+   "chars": 306
+  },
+  "checking-ai-legal-research/16-f76fa52028.mp3": {
+   "chars": 370
+  },
+  "checking-ai-legal-research/2-4542469ba2.mp3": {
+   "chars": 9
+  },
   "checking-ai-legal-research/2-b505cb7731.mp3": {
    "chars": 22
   },
   "checking-ai-legal-research/3-a283ed674d.mp3": {
    "chars": 352
   },
+  "checking-ai-legal-research/3-fe28549a3c.mp3": {
+   "chars": 300
+  },
+  "checking-ai-legal-research/4-7aa744ae1d.mp3": {
+   "chars": 10
+  },
   "checking-ai-legal-research/4-d63694195a.mp3": {
    "chars": 19
+  },
+  "checking-ai-legal-research/5-116a6d86e0.mp3": {
+   "chars": 441
   },
   "checking-ai-legal-research/5-8c4c6897a2.mp3": {
    "chars": 600
   },
+  "checking-ai-legal-research/6-019d636279.mp3": {
+   "chars": 18
+  },
   "checking-ai-legal-research/6-db08cef175.mp3": {
    "chars": 171
+  },
+  "checking-ai-legal-research/7-6af20f9446.mp3": {
+   "chars": 278
   },
   "checking-ai-legal-research/7-836476e62a.mp3": {
    "chars": 28
@@ -792,8 +1392,14 @@
   "checking-ai-legal-research/8-3f541983ab.mp3": {
    "chars": 225
   },
+  "checking-ai-legal-research/8-db08cef175.mp3": {
+   "chars": 171
+  },
   "checking-ai-legal-research/9-4e6ffa2b61.mp3": {
    "chars": 31
+  },
+  "checking-ai-legal-research/9-ba6a9d6320.mp3": {
+   "chars": 118
   },
   "choosing-a-legal-ai-tool/0-056fe67af2.mp3": {
    "chars": 25
@@ -810,11 +1416,32 @@
   "choosing-a-legal-ai-tool/12-283efdb569.mp3": {
    "chars": 484
   },
+  "choosing-a-legal-ai-tool/12-e1d1aa2d51.mp3": {
+   "chars": 559
+  },
+  "choosing-a-legal-ai-tool/13-283efdb569.mp3": {
+   "chars": 484
+  },
   "choosing-a-legal-ai-tool/13-60c4c0522d.mp3": {
+   "chars": 317
+  },
+  "choosing-a-legal-ai-tool/14-60c4c0522d.mp3": {
    "chars": 317
   },
   "choosing-a-legal-ai-tool/14-7fec871977.mp3": {
    "chars": 306
+  },
+  "choosing-a-legal-ai-tool/15-7fec871977.mp3": {
+   "chars": 306
+  },
+  "choosing-a-legal-ai-tool/16-f93d313582.mp3": {
+   "chars": 332
+  },
+  "choosing-a-legal-ai-tool/17-894fe72bcf.mp3": {
+   "chars": 339
+  },
+  "choosing-a-legal-ai-tool/18-af1ebf28e8.mp3": {
+   "chars": 271
   },
   "choosing-a-legal-ai-tool/2-975fc13278.mp3": {
    "chars": 23
@@ -855,7 +1482,13 @@
   "choosing-an-ai-model/12-82204fc909.mp3": {
    "chars": 191
   },
+  "choosing-an-ai-model/13-09d88d24a5.mp3": {
+   "chars": 462
+  },
   "choosing-an-ai-model/13-345aafdd5a.mp3": {
+   "chars": 500
+  },
+  "choosing-an-ai-model/14-345aafdd5a.mp3": {
    "chars": 500
   },
   "choosing-an-ai-model/14-ce6797ac72.mp3": {
@@ -863,6 +1496,18 @@
   },
   "choosing-an-ai-model/15-56426492fb.mp3": {
    "chars": 334
+  },
+  "choosing-an-ai-model/15-ce6797ac72.mp3": {
+   "chars": 397
+  },
+  "choosing-an-ai-model/16-56426492fb.mp3": {
+   "chars": 334
+  },
+  "choosing-an-ai-model/17-307104c5e6.mp3": {
+   "chars": 360
+  },
+  "choosing-an-ai-model/18-ebc94792c1.mp3": {
+   "chars": 357
   },
   "choosing-an-ai-model/2-3ce13652ad.mp3": {
    "chars": 22
@@ -906,6 +1551,18 @@
   "client-communication-and-intake/13-038a3eb169.mp3": {
    "chars": 413
   },
+  "client-communication-and-intake/13-d7bca6b16f.mp3": {
+   "chars": 430
+  },
+  "client-communication-and-intake/14-7b8c7365f8.mp3": {
+   "chars": 421
+  },
+  "client-communication-and-intake/15-07c11760d3.mp3": {
+   "chars": 341
+  },
+  "client-communication-and-intake/16-d7e6bef498.mp3": {
+   "chars": 350
+  },
   "client-communication-and-intake/2-4542469ba2.mp3": {
    "chars": 9
   },
@@ -939,8 +1596,29 @@
   "confidentiality-and-privilege/10-4d43ab6afa.mp3": {
    "chars": 373
   },
+  "confidentiality-and-privilege/10-8df6c4dfbe.mp3": {
+   "chars": 471
+  },
+  "confidentiality-and-privilege/11-4d43ab6afa.mp3": {
+   "chars": 373
+  },
   "confidentiality-and-privilege/11-a204f6d8ae.mp3": {
    "chars": 352
+  },
+  "confidentiality-and-privilege/12-a204f6d8ae.mp3": {
+   "chars": 352
+  },
+  "confidentiality-and-privilege/13-ff399fb768.mp3": {
+   "chars": 444
+  },
+  "confidentiality-and-privilege/14-61365c097d.mp3": {
+   "chars": 468
+  },
+  "confidentiality-and-privilege/15-823eebd1ef.mp3": {
+   "chars": 358
+  },
+  "confidentiality-and-privilege/2-4542469ba2.mp3": {
+   "chars": 9
   },
   "confidentiality-and-privilege/2-c8843bbffe.mp3": {
    "chars": 26
@@ -948,8 +1626,17 @@
   "confidentiality-and-privilege/3-6ef0decfc4.mp3": {
    "chars": 330
   },
+  "confidentiality-and-privilege/3-bc476b2ec1.mp3": {
+   "chars": 145
+  },
   "confidentiality-and-privilege/4-71e6abcc42.mp3": {
    "chars": 22
+  },
+  "confidentiality-and-privilege/4-7aa744ae1d.mp3": {
+   "chars": 10
+  },
+  "confidentiality-and-privilege/5-6ef0decfc4.mp3": {
+   "chars": 330
   },
   "confidentiality-and-privilege/5-7b0b0e3dec.mp3": {
    "chars": 538
@@ -957,11 +1644,23 @@
   "confidentiality-and-privilege/6-0f9de528f5.mp3": {
    "chars": 18
   },
+  "confidentiality-and-privilege/6-e313bfc6fa.mp3": {
+   "chars": 511
+  },
+  "confidentiality-and-privilege/7-019d636279.mp3": {
+   "chars": 18
+  },
   "confidentiality-and-privilege/7-d1589268fe.mp3": {
    "chars": 449
   },
   "confidentiality-and-privilege/8-5474c941ca.mp3": {
    "chars": 370
+  },
+  "confidentiality-and-privilege/8-7b0b0e3dec.mp3": {
+   "chars": 538
+  },
+  "confidentiality-and-privilege/9-1ce6db3f17.mp3": {
+   "chars": 471
   },
   "confidentiality-and-privilege/9-8df6c4dfbe.mp3": {
    "chars": 471
@@ -978,11 +1677,29 @@
   "copyright-and-deepfakes/11-38c0e31797.mp3": {
    "chars": 625
   },
+  "copyright-and-deepfakes/11-908687864b.mp3": {
+   "chars": 450
+  },
   "copyright-and-deepfakes/12-1eec3893dd.mp3": {
+   "chars": 345
+  },
+  "copyright-and-deepfakes/12-38c0e31797.mp3": {
+   "chars": 625
+  },
+  "copyright-and-deepfakes/13-1eec3893dd.mp3": {
    "chars": 345
   },
   "copyright-and-deepfakes/13-d048a5dbd4.mp3": {
    "chars": 332
+  },
+  "copyright-and-deepfakes/14-d048a5dbd4.mp3": {
+   "chars": 332
+  },
+  "copyright-and-deepfakes/15-d08e99c4e4.mp3": {
+   "chars": 391
+  },
+  "copyright-and-deepfakes/16-feefae2c5b.mp3": {
+   "chars": 391
   },
   "copyright-and-deepfakes/2-8d9e9cef11.mp3": {
    "chars": 23
@@ -1014,14 +1731,23 @@
   "courts-and-ai/1-280da7c8d0.mp3": {
    "chars": 138
   },
+  "courts-and-ai/10-0614485a3f.mp3": {
+   "chars": 179
+  },
   "courts-and-ai/10-48eb5aa3c4.mp3": {
    "chars": 291
   },
   "courts-and-ai/11-112e12f286.mp3": {
    "chars": 35
   },
+  "courts-and-ai/11-ac3b09a18e.mp3": {
+   "chars": 456
+  },
   "courts-and-ai/12-5ef7c13abd.mp3": {
    "chars": 243
+  },
+  "courts-and-ai/12-d415a45f16.mp3": {
+   "chars": 413
   },
   "courts-and-ai/13-de10967253.mp3": {
    "chars": 431
@@ -1032,8 +1758,23 @@
   "courts-and-ai/15-1ea36ceef9.mp3": {
    "chars": 366
   },
+  "courts-and-ai/16-7f0d021452.mp3": {
+   "chars": 365
+  },
+  "courts-and-ai/17-2b9506d73b.mp3": {
+   "chars": 314
+  },
+  "courts-and-ai/18-9fe9471791.mp3": {
+   "chars": 377
+  },
+  "courts-and-ai/2-4542469ba2.mp3": {
+   "chars": 9
+  },
   "courts-and-ai/2-86707f9272.mp3": {
    "chars": 30
+  },
+  "courts-and-ai/3-3121179315.mp3": {
+   "chars": 205
   },
   "courts-and-ai/3-d81ca58e03.mp3": {
    "chars": 318
@@ -1041,17 +1782,35 @@
   "courts-and-ai/4-7228270b42.mp3": {
    "chars": 155
   },
+  "courts-and-ai/4-7aa744ae1d.mp3": {
+   "chars": 10
+  },
+  "courts-and-ai/5-5da0ddfaa6.mp3": {
+   "chars": 351
+  },
   "courts-and-ai/5-ac3b09a18e.mp3": {
    "chars": 456
   },
   "courts-and-ai/6-79404e3643.mp3": {
    "chars": 33
   },
+  "courts-and-ai/6-ab414978b8.mp3": {
+   "chars": 309
+  },
   "courts-and-ai/7-ab414978b8.mp3": {
    "chars": 309
   },
+  "courts-and-ai/7-f908c6de76.mp3": {
+   "chars": 416
+  },
+  "courts-and-ai/8-0eddb7c2cc.mp3": {
+   "chars": 172
+  },
   "courts-and-ai/8-f908c6de76.mp3": {
    "chars": 416
+  },
+  "courts-and-ai/9-019d636279.mp3": {
+   "chars": 18
   },
   "courts-and-ai/9-0eddb7c2cc.mp3": {
    "chars": 172
@@ -1068,8 +1827,20 @@
   "document-review-and-summaries/11-7f498f13c6.mp3": {
    "chars": 479
   },
+  "document-review-and-summaries/12-6b234a56ae.mp3": {
+   "chars": 373
+  },
   "document-review-and-summaries/12-d2ed6f00e8.mp3": {
    "chars": 398
+  },
+  "document-review-and-summaries/13-9f8b2793f3.mp3": {
+   "chars": 322
+  },
+  "document-review-and-summaries/14-9ddf9d5034.mp3": {
+   "chars": 400
+  },
+  "document-review-and-summaries/15-294dfc9421.mp3": {
+   "chars": 333
   },
   "document-review-and-summaries/2-4542469ba2.mp3": {
    "chars": 9
@@ -1107,8 +1878,14 @@
   "duties-when-using-ai/11-6d810eab86.mp3": {
    "chars": 339
   },
+  "duties-when-using-ai/2-4542469ba2.mp3": {
+   "chars": 9
+  },
   "duties-when-using-ai/2-afe2112c70.mp3": {
    "chars": 18
+  },
+  "duties-when-using-ai/3-101d36f534.mp3": {
+   "chars": 199
   },
   "duties-when-using-ai/3-5e920bbc9e.mp3": {
    "chars": 500
@@ -1116,8 +1893,14 @@
   "duties-when-using-ai/4-4b242a42cb.mp3": {
    "chars": 233
   },
+  "duties-when-using-ai/4-7aa744ae1d.mp3": {
+   "chars": 10
+  },
   "duties-when-using-ai/5-53993dd04e.mp3": {
    "chars": 33
+  },
+  "duties-when-using-ai/5-5e920bbc9e.mp3": {
+   "chars": 500
   },
   "duties-when-using-ai/6-d9f9383add.mp3": {
    "chars": 838

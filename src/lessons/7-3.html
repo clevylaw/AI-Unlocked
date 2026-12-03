@@ -18,6 +18,36 @@
     "correct": 1,
     "feedback": "A model only knows what was in its training data. Anything newer has to come from a web search, a connected legal database or documents you provide."
   },
+  "scenarios": [
+    {
+      "q": "Why can feedback training make a model give an answer when it should say \"I don't know\"?",
+      "opts": [
+        "Because the model runs out of memory whenever it is unsure",
+        "Because the law requires every AI model to always answer",
+        "Because its training data had no questions in it at all",
+        "People picked pleasing answers, so it learned to please"
+      ],
+      "correct": 3,
+      "feedback": "In RLHF, people pick the better of two answers. That makes answers more helpful and polite, but it can also make the model eager to please."
+    },
+    {
+      "q": "Your firm wants client data never to leave its own computers. Which kind of model can make that possible?",
+      "opts": [
+        "An open-weight model run on the firm's own computers",
+        "A closed model used through the company's free app",
+        "Any model, if you delete the chat afterward",
+        "A model with a newer knowledge cutoff"
+      ],
+      "correct": 0,
+      "feedback": "Open-weight models, such as Llama, Mistral, DeepSeek and Qwen, can run on an organization's own computers, which keeps client data inside."
+    }
+  ],
+  "checklist": [
+    "Check the model's knowledge cutoff, and get new law from a search, a legal database or your own documents.",
+    "Expect some models to answer when they should say \"I don't know.\" Ask them to flag doubts.",
+    "Remember that reasoning training helps less with legal judgment than with math and code.",
+    "Consider an open-weight model run on your own computers when data must stay inside."
+  ],
   "sources": [
     {"title": "Long Ouyang et al., *Training Language Models to Follow Instructions with Human Feedback*, 35 Advances in Neural Information Processing Systems (2022)", "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/b1efde53be364a73914f58805a001731-Abstract-Conference.html"},
     {"title": "Daya Guo et al., *DeepSeek-R1 Incentivizes Reasoning in LLMs Through Reinforcement Learning*, 645 Nature 633 (2025)", "url": "https://doi.org/10.1038/s41586-025-09422-z"}

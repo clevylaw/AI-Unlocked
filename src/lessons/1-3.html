@@ -18,7 +18,37 @@
     "correct": 3,
     "feedback": "Generative AI is built with deep learning. Deep learning is one kind of machine learning, and machine learning is one way to build AI. Each one sits inside the one before it."
   },
+  "scenarios": [
+    {
+      "q": "Why does the difference between sorting AI and generative AI matter in law?",
+      "opts": [
+        "Sorting tools can miss things. Writing tools can invent things.",
+        "Sorting tools are always accurate. Writing tools are always wrong.",
+        "Only generative AI is allowed in court proceedings in most states.",
+        "There is no practical difference between them for legal work."
+      ],
+      "correct": 0,
+      "feedback": "A tool that sorts documents can miss some. A tool that writes can produce things that are not true. Each needs a different kind of checking."
+    },
+    {
+      "q": "Which of these does deep learning power?",
+      "opts": [
+        "A spreadsheet formula that adds a column",
+        "Speech-to-text transcription of a deposition",
+        "A rule that moves Saturday deadlines to Monday",
+        "A paper filing cabinet sorted by year"
+      ],
+      "correct": 1,
+      "feedback": "Deep learning uses many layers of simple math to find complicated patterns. It runs speech-to-text transcription, translation and chatbots."
+    }
+  ],
   "tech": "A <strong>neural network</strong> is a stack of layers. Each layer multiplies its inputs by a grid of numbers and then applies a simple bend, called a non-linear function. \"Deep\" means there are many layers. Generative models learn how likely different outputs are and then pick from those chances. Language models do this one word piece at a time. Image models called <strong>diffusion models</strong> learn to undo added noise. Older e-discovery tools often used simpler machine learning methods, such as logistic regression or support vector machines, which can work well with less data.",
+  "checklist": [
+    "Know which kind of AI a tool is: one that sorts and labels, or one that writes.",
+    "With sorting tools, check what they might have missed.",
+    "With writing tools, check what they might have invented.",
+    "Remember that every AI tool today is narrow: good only at the jobs it was trained for."
+  ],
   "sources": [
     {"title": "Yann LeCun, Yoshua Bengio & Geoffrey Hinton, *Deep Learning*, 521 Nature 436 (2015)", "url": "https://doi.org/10.1038/nature14539"}
   ]

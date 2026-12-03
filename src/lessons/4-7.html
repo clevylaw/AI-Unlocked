@@ -18,16 +18,59 @@
     "correct": 2,
     "feedback": "The EU AI Act takes a risk-based approach. Some uses are banned, high-risk uses have strict duties, and lower-risk uses have lighter rules such as telling people they are talking to an AI."
   },
+  "scenarios": [
+    {
+      "q": "A U.S. company with no EU office sells an AI hiring tool to employers in France. Can the EU AI Act apply?",
+      "opts": [
+        "Yes, it can reach companies that offer AI in the EU",
+        "No, it applies only to companies based inside the EU",
+        "No, because hiring tools are not covered by the Act at all",
+        "Only if the company has more than 500 employees in Europe"
+      ],
+      "correct": 0,
+      "feedback": "The EU AI Act can apply to companies outside the EU that offer AI in the EU. Hiring is one of the high-risk uses."
+    },
+    {
+      "q": "When does Colorado's 2026 law on automated decisions start?",
+      "opts": [
+        "It took effect in 2024 and has been enforced since then",
+        "January 1, 2027",
+        "It never passed the legislature",
+        "Only after Congress approves it"
+      ],
+      "correct": 1,
+      "feedback": "Colorado's 2024 law never took effect. In May 2026, the state replaced it with a narrower law that starts on January 1, 2027."
+    },
+    {
+      "q": "What does Executive Order 14365 do to state AI laws?",
+      "opts": [
+        "It cancels all state AI laws across the country immediately",
+        "It requires every state to pass its own AI law by 2027",
+        "It sets up a task force to challenge some state laws",
+        "It has no connection to state AI laws of any kind"
+      ],
+      "correct": 2,
+      "feedback": "The order told the Justice Department to set up a task force to challenge state AI laws that conflict with federal policy. An executive order does not cancel a state law. Courts decide those challenges."
+    }
+  ],
   "tech": "The EU AI Act entered into force in August 2024 and applies in stages. Bans on certain practices came first, then rules for general-purpose AI models, then rules for high-risk systems. In July 2026, the EU adopted a package of changes called the digital omnibus on AI, Regulation (EU) 2026/1744, which took effect on July 27, 2026. It moves the high-risk deadlines to December 2, 2027, for stand-alone systems and August 2, 2028, for AI built into regulated products. Check the version in force on EUR-Lex before advising anyone. In April 2023, several U.S. federal agencies, including the FTC and the EEOC, issued a joint statement that existing laws on consumer protection and discrimination apply to AI. Agency priorities have shifted since, so check current guidance.",
+  "checklist": [
+    "Check whether the EU AI Act applies, including to companies outside the EU that offer AI there.",
+    "Check the current EU deadlines. They changed in 2026.",
+    "Check state laws where the client operates, such as Colorado, Texas and California.",
+    "Check city laws, such as NYC Local Law 144 for hiring tools.",
+    "Remember that existing laws on discrimination, consumer protection and privacy already apply.",
+    "Check official sources before advising a client. These laws change often."
+  ],
   "sources": [
     {"title": "Regulation (EU) 2024/1689 (Artificial Intelligence Act), OJ L, 12.7.2024", "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"},
     {"title": "Regulation (EU) 2026/1744 (Digital Omnibus on AI), OJ L, 24.7.2026", "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj"},
+    {"title": "Exec. Order No. 14365, *Ensuring a National Policy Framework for Artificial Intelligence*, 90 Fed. Reg. 58499 (Dec. 16, 2025)", "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-16/pdf/2025-23092.pdf"},
     {"title": "Colo. S.B. 24-205 (2024), *Consumer Protections for Artificial Intelligence*", "url": "https://leg.colorado.gov/bills/sb24-205"},
     {"title": "Colo. S.B. 26-189 (2026), *Automated Decision-Making Technology* (repealing and reenacting S.B. 24-205, effective Jan. 1, 2027)", "url": "https://leg.colorado.gov/bills/sb26-189"},
-    {"title": "N.Y.C. Local Law 144 of 2021, *Automated Employment Decision Tools* (Dep't of Consumer & Worker Prot.)", "url": "https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page"},
     {"title": "Tex. H.B. 149, 89th Leg., R.S. (2025) (Texas Responsible Artificial Intelligence Governance Act, adding Tex. Bus. & Com. Code tit. 11, subtit. D, eff. Jan. 1, 2026)", "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB00149F.htm"},
     {"title": "Cal. S.B. 53 (2025), *Transparency in Frontier Artificial Intelligence Act*, Stats. 2025, ch. 138", "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"},
-    {"title": "Exec. Order No. 14365, *Ensuring a National Policy Framework for Artificial Intelligence*, 90 Fed. Reg. 58499 (Dec. 16, 2025)", "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-16/pdf/2025-23092.pdf"}
+    {"title": "N.Y.C. Local Law 144 of 2021, *Automated Employment Decision Tools* (Dep't of Consumer & Worker Prot.)", "url": "https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page"}
   ]
 }
 -->
@@ -42,10 +85,10 @@
 <h2>The United States</h2>
 <p>The U.S. has no single law that covers all AI. Rules come from several places.</p>
 <ul>
-<li><strong>Federal policy.</strong> In December 2025, Executive Order 14365 told the Justice Department to set up a task force to challenge state AI laws that conflict with federal policy.[[8]] An executive order does not cancel a state law. Courts decide those challenges.</li>
+<li><strong>Federal policy.</strong> In December 2025, Executive Order 14365 told the Justice Department to set up a task force to challenge state AI laws that conflict with federal policy.[[3]] An executive order does not cancel a state law. Courts decide those challenges.</li>
 <li><strong>Existing laws.</strong> Laws against discrimination, unfair business practices and privacy violations already apply when AI is used.</li>
-<li><strong>States.</strong> Colorado passed a broad AI law in 2024,[[3]] but it never took effect. In May 2026, the state replaced it with a narrower law that starts on January 1, 2027.[[4]] It covers computer systems that help make big decisions about people, such as jobs, housing, loans, insurance and health care. A business that uses one must tell people. After a decision that goes against someone, it must explain the system's role, let the person correct wrong data and offer a review by a person. Texas and California have AI laws that took effect on January 1, 2026. Texas bans some harmful uses of AI, such as using it to discriminate on purpose, and requires government agencies to tell people when they are dealing with AI.[[6]] California requires the largest AI developers to publish how they manage serious risks and to report serious safety incidents.[[7]] Other states have passed narrower laws.</li>
-<li><strong>Cities.</strong> New York City's Local Law 144 requires bias audits for AI hiring tools.[[5]]</li>
+<li><strong>States.</strong> Colorado passed a broad AI law in 2024,[[4]] but it never took effect. In May 2026, the state replaced it with a narrower law that starts on January 1, 2027.[[5]] It covers computer systems that help make big decisions about people, such as jobs, housing, loans, insurance and health care. A business that uses one must tell people. After a decision that goes against someone, it must explain the system's role, let the person correct wrong data and offer a review by a person. Texas and California have AI laws that took effect on January 1, 2026. Texas bans some harmful uses of AI, such as using it to discriminate on purpose, and requires government agencies to tell people when they are dealing with AI.[[6]] California requires the largest AI developers to publish how they manage serious risks and to report serious safety incidents.[[7]] Other states have passed narrower laws.</li>
+<li><strong>Cities.</strong> New York City's Local Law 144 requires bias audits for AI hiring tools.[[8]]</li>
 <li><strong>Courts and bars.</strong> Court orders and ethics opinions govern how lawyers use AI, as earlier lessons showed.</li>
 </ul>
 <div class="callout"><p class="label">Check current law</p><p>Several of these laws changed in 2026. Treat anything in this lesson as a starting point, and check current official sources before advising a client.</p></div>

@@ -18,35 +18,76 @@
     "correct": 1,
     "feedback": "A challenge needs a basis. Start with where the file came from and who handled it, keep the original, and get expert help if the stakes justify it. Free detectors can be wrong in both directions."
   },
+  "scenarios": [
+    {
+      "q": "Your client sends a screenshot of a text message as key evidence. What should you ask for?",
+      "opts": [
+        "Nothing more, since screenshots are accepted everywhere",
+        "The original phone or file and its metadata",
+        "A second screenshot taken on another day",
+        "An AI tool's opinion on whether the text is real"
+      ],
+      "correct": 1,
+      "feedback": "A screenshot or forwarded copy is much harder to test than the original file and its metadata. Keep the original."
+    },
+    {
+      "q": "You want to show the jury an AI-sharpened version of a blurry security video. What should you do?",
+      "opts": [
+        "Show it as the original, since it is clearer",
+        "Use it only in closing argument, where rules do not apply",
+        "Say AI enhanced it and be ready to explain how it was made",
+        "Ask the other side to confirm it is real"
+      ],
+      "correct": 2,
+      "feedback": "If you offer an exhibit that AI enhanced or made, say so and be ready to explain how it was made and why it is reliable."
+    },
+    {
+      "q": "As of October 2026, what was the status of proposed Federal Rule of Evidence 707?",
+      "opts": [
+        "In effect in all federal courts since 2025",
+        "Adopted by the Supreme Court in 2026",
+        "Rejected, with no further work planned",
+        "Withdrawn for revision, and not in effect"
+      ],
+      "correct": 3,
+      "feedback": "A version was published for comment in 2025. In 2026, the committee withdrew it to work on a revised version. Neither it nor the draft deepfake rule was in effect."
+    }
+  ],
   "tech": "Detection tools look for signs of editing, such as odd lighting, sound that does not match lip movements, or missing camera data, called metadata. They can be wrong in both directions, so courts rely more on expert testimony and on proof of where a file came from and who handled it. Some cameras and apps can now attach content credentials, a signed record of how a file was made and edited. A file without them is not proof of a fake.",
+  "checklist": [
+    "Ask clients early where each photo, recording and message came from and who has had it.",
+    "Keep the original files and their metadata, not only screenshots or forwarded copies.",
+    "If you offer an exhibit that AI enhanced or made, say so and be ready to explain how it was made.",
+    "If you think the other side's evidence is fake, raise it early and consider a forensic expert.",
+    "Have a good-faith basis before you claim evidence is fake.",
+    "Check whether proposed Rules 707 and 901(c), or any state rule, have taken effect."
+  ],
   "sources": [
+    {"title": "Maura R. Grossman & Paul W. Grimm, *Judicial Approaches to Acknowledged and Unacknowledged AI-Generated Evidence*, 26 Colum. Sci. & Tech. L. Rev. (2025)", "url": "https://grossman.uwaterloo.ca/grossman-publications/judicial-approaches-2025/"},
     {"title": "Fed. R. Evid. 901, *Authenticating or Identifying Evidence* (Legal Information Institute, Cornell Law School)", "url": "https://www.law.cornell.edu/rules/fre/rule_901"},
     {"title": "Advisory Comm. on Evidence Rules, *Agenda Book* (Oct. 15, 2026), Tabs II and III (deepfakes and proposed Rule 707)", "url": "https://www.uscourts.gov/sites/default/files/document/2026-10_evidence_rules_agenda_book_9-23_final.pdf"},
-    {"title": "Maura R. Grossman & Paul W. Grimm, *Judicial Approaches to Acknowledged and Unacknowledged AI-Generated Evidence*, 26 Colum. Sci. & Tech. L. Rev. (2025)", "url": "https://grossman.uwaterloo.ca/grossman-publications/judicial-approaches-2025/"},
     {"title": "Bobby Chesney & Danielle Citron, *Deep Fakes: A Looming Challenge for Privacy, Democracy, and National Security*, 107 Calif. L. Rev. 1753 (2019)", "url": "https://www.californialawreview.org/print/deep-fakes-a-looming-challenge-for-privacy-democracy-and-national-security"}
   ]
 }
 -->
-<h2>Two kinds of AI evidence</h2>
-<p>Researchers who study this problem sort AI evidence into two kinds.[[3]]</p>
+<h2>The task</h2>
+<p>Litigators and litigation support staff now handle two kinds of AI evidence. Researchers who study this problem sort them this way.[[1]]</p>
 <dl class="kinds">
 <div><dt>Evidence everyone agrees AI made</dt><dd>For example, an AI-enhanced video, an AI analysis of business records or an AI-made recreation of an accident. The question is whether it is reliable enough to use.</dd></div>
 <div><dt>Evidence one side says is fake</dt><dd>One side offers a photo, recording or message as real. The other side says AI made it. The question is whether it is real.</dd></div>
 </dl>
-<h2>The rules today</h2>
-<p>Under Federal Rule of Evidence 901, the side offering evidence must show it is what they say it is.[[1]] For a recording, that often means a witness who knows the voice or was there. Many states have similar rules. The current rules already apply to AI evidence. Judges can ask for expert witnesses, hold a hearing before trial and keep out evidence that would mislead the jury more than it helps.</p>
-<h2>New rules under study</h2>
-<p>The federal committee that drafts the rules of evidence is studying two new rules.[[2]]</p>
+<h2>The rules</h2>
+<p>Under Federal Rule of Evidence 901, the side offering evidence must show it is what they say it is.[[2]] For a recording, that often means a witness who knows the voice or was there. Many states have similar rules. The current rules already apply to AI evidence. Judges can ask for expert witnesses, hold a hearing before trial and keep out evidence that would mislead the jury more than it helps.</p>
+<p>The federal committee that drafts the rules of evidence is studying two new rules.[[3]]</p>
 <ul>
 <li><strong>Proposed Rule 707</strong> would set a reliability test for AI-made evidence offered without an expert witness. A version was published for public comment in 2025. In 2026, the committee withdrew it to work on a revised version.</li>
 <li><strong>A draft Rule 901(c)</strong> would deal with deepfakes. First, the side challenging an item would need enough evidence that it could be a deepfake. Then the side offering it would have to show it is more likely real than not.</li>
 </ul>
 <p>As of October 2026, neither rule is in effect. Check the current federal rules and your state's rules before you rely on either.</p>
-<div class="callout"><p class="label">What to do in practice</p><ul>
-<li>Ask clients early where each photo, recording and message came from and who has had it.</li>
-<li>Keep the original files and their metadata. A screenshot or a forwarded copy is much harder to test.</li>
-<li>If you offer an exhibit that AI enhanced or made, say so and be ready to explain how it was made.</li>
-<li>If you think the other side's evidence is fake, raise it early and consider a forensic expert.</li>
-</ul></div>
-<h2>Calling real evidence fake</h2>
-<p>Deepfakes also make it easier to wave away real evidence by calling it fake. Scholars call this the "liar's dividend."[[4]] A claim that evidence is fake needs a good-faith basis, like any other claim you make to a court.</p>
+<h2>How it goes wrong</h2>
+<ul>
+<li><strong>Only a copy survives.</strong> A screenshot or a forwarded copy is much harder to test than the original file and its metadata.</li>
+<li><strong>Undisclosed enhancement.</strong> An exhibit that AI cleaned up or recreated is offered as if it were the original.</li>
+<li><strong>A late challenge.</strong> A deepfake claim raised on the eve of trial, with no expert and no record of where the file came from.</li>
+<li><strong>Calling real evidence fake.</strong> Deepfakes also make it easier to wave away real evidence by calling it fake. Scholars call this the "liar's dividend."[[4]] A claim that evidence is fake needs a good-faith basis, like any other claim you make to a court.</li>
+</ul>

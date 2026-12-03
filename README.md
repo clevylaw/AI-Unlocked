@@ -8,7 +8,7 @@ Every page is generated. Edit the files in `src/`, then run the build.
 
 | What | Where |
 |---|---|
-| Lesson text, Try-it prompt, quiz, technical note | `src/lessons/<module>-<lesson>.html` (JSON at the top, lesson body below) |
+| Lesson text, Try-it prompt, quiz, extra scenario questions (`scenarios`), "Doing it safely" checklist (`checklist`), technical note, sources | `src/lessons/<module>-<lesson>.html` (JSON at the top, lesson body below). Lessons on duties, everyday work and practice areas use the headings The task, The rules and How it goes wrong. |
 | Module names, recaps, paths, questions, glossary | `src/course.json` |
 | Page template and all page text outside lessons | `build.py` |
 | Look and layout | `assets/site.css` |

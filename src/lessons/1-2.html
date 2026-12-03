@@ -18,7 +18,37 @@
     "correct": 0,
     "feedback": "Training data is the set of examples an AI learns from. If the examples are poor or one-sided, the AI's answers will be too."
   },
+  "scenarios": [
+    {
+      "q": "A tool trained mostly on federal court opinions gives you an answer about a state-law question. What should you expect?",
+      "opts": [
+        "It will be just as reliable as it is on federal law",
+        "It will refuse to answer any question about state law",
+        "It may be weaker, given its training data",
+        "It will always say it is unsure about state-law questions"
+      ],
+      "correct": 2,
+      "feedback": "The quality and mix of training data matter. An AI that learned mostly from federal opinions may be weaker on state law."
+    },
+    {
+      "q": "How does a normal computer program differ from an AI system that learns?",
+      "opts": [
+        "A normal program learns from examples. AI follows rules that people wrote down.",
+        "There is no real difference, since both kinds learn from experience over time.",
+        "A normal program is always slower. AI is always faster and needs no examples.",
+        "A normal program follows rules people wrote. AI learns patterns from examples."
+      ],
+      "correct": 3,
+      "feedback": "A normal program follows rules someone thought of ahead of time. An AI system is given examples and works out the patterns for itself."
+    }
+  ],
   "tech": "Training tries to make a number called the <strong>loss</strong> as small as possible. The loss measures how wrong the model's guesses are. A method called <strong>gradient descent</strong> works out which way to nudge each setting to lower the loss, using a step called backpropagation. It then nudges all the settings a little, one small batch of examples at a time. Engineers keep some examples aside for testing. This shows whether the model learned the pattern or only memorized the answers, which is called <strong>overfitting</strong>. In e-discovery, the same idea appears as measuring <strong>recall</strong> (how many relevant documents were found) and <strong>precision</strong> (how many of the documents found were relevant) on a test sample.",
+  "checklist": [
+    "Ask what a tool was trained on before you rely on it for your kind of work.",
+    "Expect weaker results on law or documents unlike its training data, such as another state's law.",
+    "Watch for bias when the training examples may have been one-sided.",
+    "Check results by hand, especially early on."
+  ],
   "sources": [
     {"title": "Yann LeCun, Yoshua Bengio & Geoffrey Hinton, *Deep Learning*, 521 Nature 436 (2015)", "url": "https://doi.org/10.1038/nature14539"}
   ]

@@ -18,29 +18,75 @@
     "correct": 1,
     "feedback": "AI summaries can misstate testimony or invent page cites. Anything relied on in a filing must be checked against the transcript itself."
   },
+  "scenarios": [
+    {
+      "q": "Opposing counsel asks for the prompts and outputs your client typed into an AI tool about the dispute. What should you have done early in the case?",
+      "opts": [
+        "Told the client to delete every AI chat right away to be safe",
+        "Assumed AI chats can never be requested in discovery at all",
+        "Told the client to switch to a different AI tool for privacy",
+        "Asked where the chats are stored and if they must be kept"
+      ],
+      "correct": 3,
+      "feedback": "AI chats can be evidence. Think early about where they are stored and whether the duty to preserve covers them. Deleting them after that duty begins can lead to sanctions."
+    },
+    {
+      "q": "Your review tool set aside 60,000 documents as not relevant. The other side asks how you know it did not miss key documents. What is the best answer?",
+      "opts": [
+        "We reviewed a random sample of the set-aside documents",
+        "The vendor promised it would not miss anything",
+        "The tool reports a confidence score for every document",
+        "We trust it because courts approved it in 2012"
+      ],
+      "correct": 0,
+      "feedback": "Sampling the documents a tool set aside is how computer-assisted review is checked. Courts accept the method, but each review still has to be checked."
+    },
+    {
+      "q": "Which court requires a brief prepared with generative AI to say so on its first page?",
+      "opts": [
+        "Every federal court in the country, under a national rule",
+        "The Northern District of Texas, by local rule",
+        "No court has any rule about AI in briefs so far",
+        "Only state supreme courts, under their own rules"
+      ],
+      "correct": 1,
+      "feedback": "The Northern District of Texas requires it. Other courts and judges have their own rules, so check before every filing."
+    }
+  ],
   "tech": "Technology-assisted review is usually checked with sampling. A team reviews a random sample of the documents the tool marked as not relevant to estimate how many relevant documents were missed, and reports measures such as recall. Generative review tools that read each document and explain their call can be checked the same way. Parties often agree on the review method, the validation steps and how results will be reported in an ESI protocol, the plan for handling electronically stored information.",
+  "checklist": [
+    "Check the protective order before loading produced documents into any AI tool.",
+    "Check the local rules and the judge's standing orders on AI before every filing.",
+    "Find and read every case and quote in a filing.",
+    "Check summaries and timelines against the transcript or document, with page and line.",
+    "Check review tools by sampling what they set aside, and agree on the method with the other side where needed.",
+    "Ask early where your client's AI chats about the dispute are stored, and preserve them when required."
+  ],
   "sources": [
     {"title": "*Da Silva Moore v. Publicis Groupe*, 287 F.R.D. 182 (S.D.N.Y. 2012)", "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.375665/gov.uscourts.nysd.375665.96.0.pdf"},
+    {"title": "Maura R. Grossman & Gordon V. Cormack, *Technology-Assisted Review in E-Discovery Can Be More Effective and More Efficient Than Exhaustive Manual Review*, 17 Rich. J.L. & Tech. 11 (2011)", "url": "https://jolt.richmond.edu/jolt-archive/v17i3/article11.pdf"},
     {"title": "*Mata v. Avianca, Inc.*, 678 F. Supp. 3d 443 (S.D.N.Y. 2023) (opinion and order on sanctions)", "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0.pdf"},
-    {"title": "N.D. Tex. Loc. Civ. R. 7.2(f) (Local Civil Rules, eff. Sept. 1, 2026)", "url": "https://www.txnd.uscourts.gov/sites/default/files/documents/CIVRULES.pdf"},
-    {"title": "Maura R. Grossman & Gordon V. Cormack, *Technology-Assisted Review in E-Discovery Can Be More Effective and More Efficient Than Exhaustive Manual Review*, 17 Rich. J.L. & Tech. 11 (2011)", "url": "https://jolt.richmond.edu/jolt-archive/v17i3/article11.pdf"}
+    {"title": "N.D. Tex. Loc. Civ. R. 7.2(f) (Local Civil Rules, eff. Sept. 1, 2026)", "url": "https://www.txnd.uscourts.gov/sites/default/files/documents/CIVRULES.pdf"}
   ]
 }
 -->
-<h2>Where AI helps litigators</h2>
+<h2>The task</h2>
+<p>Litigators, the lawyers who handle lawsuits, and the paralegals and litigation support staff who work with them use AI for four main jobs.</p>
 <ul>
-<li><strong>Document review.</strong> Tools rank or sort documents by how likely they are to be relevant or privileged. Courts have accepted this kind of review since <em>Da Silva Moore</em> in 2012.[[1]]</li>
+<li><strong>Document review.</strong> Tools rank or sort documents by how likely they are to be relevant or privileged.</li>
 <li><strong>Summaries.</strong> Deposition transcripts, hearing transcripts and large email sets can be summed up quickly.</li>
 <li><strong>Timelines and chronologies.</strong> Pulling dates and events from many documents into one table.</li>
 <li><strong>Drafting.</strong> First drafts of routine motions, discovery requests and letters to opposing counsel.</li>
 </ul>
-<h2>The risks that matter most</h2>
+<h2>The rules</h2>
+<p>Courts have accepted computer-assisted document review since <em>Da Silva Moore</em> in 2012, and research has found it can do better than people reviewing every page when it is set up and checked well.[[1]][[2]] Everything filed is still the lawyer's responsibility. The sanctions in <em>Mata v. Avianca</em> came from a brief with made-up cases.[[3]]</p>
+<p>A <strong>protective order</strong> is a court order that limits how documents shared in a lawsuit may be used. Documents produced under one may only be used and shared as the order allows. Some courts also require a disclosure when a brief was prepared using generative AI, such as the Northern District of Texas's Local Civil Rule 7.2(f).[[4]]</p>
+<p>AI also shows up as evidence. Parties may ask for the prompts and outputs someone created, or for information about how a company's AI tool made a decision. Think early about where your client's AI chats are stored and whether they need to be preserved.</p>
+<h2>How it goes wrong</h2>
 <ul>
-<li><strong>Invented or misread authority.</strong> The sanctions in <em>Mata v. Avianca</em> came from a brief.[[2]] Every citation in a filing must be found and read.</li>
+<li><strong>Invented or misread authority.</strong> Every citation in a filing must be found and read.</li>
 <li><strong>Misstated testimony.</strong> A summary can put words in a witness's mouth or give the wrong page and line.</li>
 <li><strong>Missed documents.</strong> A review tool can miss relevant or privileged documents. Check its work with sampling, and agree on the method with the other side where needed.</li>
-<li><strong>Confidential and protected material.</strong> A protective order is a court order that limits how documents shared in a lawsuit may be used. Documents produced under one may only be used and shared as the order allows. Check before loading them into any AI tool.</li>
+<li><strong>Protected material in the wrong place.</strong> Loading documents into a tool the protective order does not allow.</li>
+<li><strong>Lost evidence.</strong> A client's AI chats about the dispute are deleted after the duty to preserve began.</li>
 </ul>
-<div class="callout"><p class="label">Court rules on AI</p><p>Some courts now require a disclosure when a brief was prepared using generative AI. One example is the Northern District of Texas's Local Civil Rule 7.2(f).[[3]] Check the local rules and the judge's standing orders before every filing.</p></div>
-<h2>Discovery about AI</h2>
-<p>AI also shows up as evidence. Parties may ask for the prompts and outputs someone created, or for information about how a company's AI tool made a decision. Think early about where your client's AI chats are stored and whether they need to be preserved.</p>

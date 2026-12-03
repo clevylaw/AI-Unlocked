@@ -18,7 +18,50 @@
     "correct": 2,
     "feedback": "The opinion says informed consent is needed before putting client information into a tool that may learn from it or share it, and that general boilerplate in an engagement letter is not enough."
   },
+  "scenarios": [
+    {
+      "q": "A client forwards you a long chat they had with a consumer chatbot about their dispute, written before they hired you. What should you tell them?",
+      "opts": [
+        "Those chats are privileged because they were about legal issues",
+        "Chatbot companies delete chats right away, so there is no risk",
+        "They should keep using the chatbot to plan the case themselves",
+        "Their own AI chats about the case may not be private or privileged"
+      ],
+      "correct": 3,
+      "feedback": "In United States v. Heppner, a federal judge held that a defendant's own chats with an AI tool were not privileged. Warn clients that what they type into consumer tools may not stay private."
+    },
+    {
+      "q": "What is the main difference between confidentiality and attorney-client privilege?",
+      "opts": [
+        "Confidentiality covers all client information. Privilege keeps some talks out of court.",
+        "Privilege covers all client information. Confidentiality only applies once a case is filed.",
+        "They are two names for the same rule, and courts use the names interchangeably.",
+        "Confidentiality applies to paralegals and staff. Privilege applies only to the lawyers."
+      ],
+      "correct": 0,
+      "feedback": "Confidentiality is a broad ethical duty covering everything about a client's matter. Privilege is a narrower rule of evidence that can be waived if privileged material is shared with outsiders."
+    },
+    {
+      "q": "Your firm is thinking about a new AI tool for client documents. Which question matters most before anyone uses it?",
+      "opts": [
+        "Whether it is the fastest tool on the market today",
+        "Whether it keeps, reads or trains on what we type",
+        "Whether other firms in town use it for their clients",
+        "Whether it has a free plan we can try out first"
+      ],
+      "correct": 1,
+      "feedback": "What the tool does with your information decides whether you can use it for client work at all, and whether you need the client's informed consent."
+    }
+  ],
   "tech": "When you review a vendor, ask whether inputs and outputs are used for training, how long they are kept, where they are stored, who at the vendor can access them, what security certifications the vendor holds, which other companies process the data, and how the vendor responds to subpoenas and breaches. Get the answers written into the contract. Also check whether the tool keeps data from different matters separate, so ethical walls hold.",
+  "checklist": [
+    "Use only tools your employer has approved for client information.",
+    "Read the terms on training, how long data is kept and who can see it.",
+    "Remove names and identifying details when the task does not need them.",
+    "Get the client's informed consent when the rules require it. Standard engagement letter wording is not enough.",
+    "Warn clients that their own AI chats about the case may not be private.",
+    "Keep data from different matters separate so ethical walls hold."
+  ],
   "sources": [
     {"title": "ABA Comm. on Ethics & Pro. Resp., Formal Op. 512, *Generative Artificial Intelligence Tools* (July 29, 2024)", "url": "https://www.americanbar.org/content/dam/aba/administrative/professional_responsibility/ethics-opinions/aba-formal-opinion-512.pdf"},
     {"title": "Fla. Bar Ethics Op. 24-1 (Jan. 19, 2024)", "url": "https://www.floridabar.org/etopinions/opinion-24-1/"},
@@ -26,15 +69,15 @@
   ]
 }
 -->
-<h2>Two different protections</h2>
+<h2>The task</h2>
+<p>Every time you use AI on client work, you decide what client information goes into which tool. That decision has to protect two different things.</p>
+<h2>The rules</h2>
 <p><strong>Confidentiality</strong> is a lawyer's duty to protect everything about a client's matter. <strong>Attorney-client privilege</strong> is a rule about evidence. It keeps private talks between a client and a lawyer, made to get legal advice, out of court. If you share privileged material with outsiders, you can <strong>waive</strong> the privilege, which means you lose it.</p>
-<h2>Where AI creates risk</h2>
+<p>ABA Formal Opinion 512 says lawyers should know how a tool uses what they type into it. Some tools learn from it or share it. Before you put a client's secrets into one of those, you generally need the client's <strong>informed consent</strong>, which means a clear yes after you explain the risks. Standard wording in an engagement letter is not enough.[[1]] Florida's Opinion 24-1 also says to get informed consent before sharing client secrets with an outside AI tool.[[2]] The <a href="../../resources/client-ai-disclosure/">Explaining AI use to clients</a> resource has sample wording.</p>
+<h2>How it goes wrong</h2>
 <ul>
 <li><strong>The tool keeps or learns from what you type.</strong> Then client information could end up in the company's systems. In rare cases, it could show up in other people's answers.</li>
 <li><strong>People at the company can read it.</strong> Some companies review chats for safety.</li>
 <li><strong>Someone else can demand it.</strong> Stored chats can be requested in a lawsuit or by the government.</li>
 <li><strong>Clients use AI on their own.</strong> In <em>United States v. Heppner</em> (2026), a federal judge held that a defendant's own chats with an AI tool were not privileged.[[3]] The lesson <a href="lesson:your-privacy">Privacy and your data</a> explains the case.</li>
 </ul>
-<h2>What the ABA says</h2>
-<p>ABA Formal Opinion 512 says lawyers should know how a tool uses what they type into it. Some tools learn from it or share it. Before you put a client's secrets into one of those, you generally need the client's <strong>informed consent</strong>, which means a clear yes after you explain the risks. Standard wording in an engagement letter is not enough.[[1]] Florida's Opinion 24-1 also says to get informed consent before sharing client secrets with an outside AI tool.[[2]]</p>
-<div class="callout"><p class="label">A practical checklist</p><p>Use only tools your employer has approved for client data. Read the terms about training, data storage and access. Remove names and identifying details when you can. Get informed consent when the rules require it. Warn clients that their own AI chats about the case may not be private. The <a href="../../resources/client-ai-disclosure/">Explaining AI use to clients</a> resource has sample wording.</p></div>

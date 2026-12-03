@@ -18,7 +18,39 @@
     "correct": 2,
     "feedback": "Tools connected to real legal databases are far better for finding authority. They still make mistakes, so you check every citation yourself."
   },
+  "scenarios": [
+    {
+      "q": "You need to compare two versions of a 60-page contract and explain every change. Which setup fits best?",
+      "opts": [
+        "The smallest, fastest model on a free consumer plan",
+        "Any model at all, as long as you paste one page at a time",
+        "An approved tool with a larger or thinking model",
+        "A picture-making model, since it can look at both files"
+      ],
+      "correct": 2,
+      "feedback": "Long documents and multi-step comparisons suit larger models or thinking settings with a big enough context window, in a tool approved for client work."
+    },
+    {
+      "q": "Your organization must keep client data on its own computers. Which option can make that possible?",
+      "opts": [
+        "A free consumer chatbot used in a private browser window",
+        "Turning off chat history in a public chatbot app",
+        "Asking the chatbot to forget each conversation afterward",
+        "An open model run on the organization's own computers"
+      ],
+      "correct": 3,
+      "feedback": "Some open models, such as Meta's Llama, can run on an organization's own computers, so data never leaves them."
+    }
+  ],
   "tech": "Compare models on a set of your own test questions with known answers. Public rankings help less, because many models now score near the top. Useful things to compare are quality on your task, speed, price, how much text the model can read at once, and how the company handles your data. For legal work, also compare how often the tool's citations are real and support the point. Test the tool on the kind of work you do, in your own jurisdiction, before you rely on it.",
+  "checklist": [
+    "Use the tool your employer has approved and set up for client work.",
+    "Use a legal research tool, not a general chatbot, to find legal authority.",
+    "Pick a larger model or a thinking setting for long documents and multi-step problems.",
+    "Check the context window before giving it a long contract or transcript.",
+    "Check the plan's data terms. Free consumer plans may train on what you type.",
+    "Test models on your own kind of work, not only on public rankings."
+  ],
   "sources": [
     {"title": "Neel Guha et al., *LegalBench: A Collaboratively Built Benchmark for Measuring Legal Reasoning in Large Language Models*, 36 Advances in Neural Information Processing Systems, Datasets & Benchmarks Track (2023)", "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/89e44582fd28ddfea1ea4dcb0ebbf4b0-Abstract-Datasets_and_Benchmarks.html"}
   ]

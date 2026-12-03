@@ -18,6 +18,38 @@
     "correct": 1,
     "feedback": "Ethical walls keep information about one matter away from people working on another. Testing with an account that has limited access confirms that the connection respects those limits and not just your own access."
   },
+  "scenarios": [
+    {
+      "q": "You are connecting your assistant to the firm's contract platform. Which tools should you turn on first?",
+      "opts": [
+        "Tools that edit and send documents",
+        "Read and search tools only",
+        "Every tool the server offers",
+        "Tools that delete old contracts"
+      ],
+      "correct": 1,
+      "feedback": "Start read-only. Allow search and read tools before you allow editing or sending."
+    },
+    {
+      "q": "Why read the AI provider's terms before connecting privileged material?",
+      "opts": [
+        "Because the terms decide which court will hear your case",
+        "Because MCP will not work without a signed contract first",
+        "The provider may keep or train on it, risking waiver",
+        "Because the provider's terms set the firm's billing rate"
+      ],
+      "correct": 2,
+      "feedback": "Anything the assistant reads passes through the AI provider. Sending privileged material to a provider that keeps or trains on it raises the waiver risk covered in Confidentiality and privilege."
+    }
+  ],
+  "checklist": [
+    "Get IT or security approval before connecting AI to any firm system.",
+    "Read the AI provider's terms, and any builder's, before connecting client material.",
+    "Start with read-only tools before you allow editing or sending.",
+    "Make sure the connection respects each person's access, including ethical walls.",
+    "Test with an account that has limited access.",
+    "Name someone to own and maintain any server you build."
+  ],
   "sources": [
     {"title": "Model Context Protocol, *Specification* (version 2026-07-28)", "url": "https://modelcontextprotocol.io/specification/2026-07-28"},
     {"title": "Linux Found., *Linux Foundation Announces the Formation of the Agentic AI Foundation* (Dec. 9, 2025)", "url": "https://linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation"}

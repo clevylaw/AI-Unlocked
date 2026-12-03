@@ -18,7 +18,51 @@
     "correct": 2,
     "feedback": "Your own test on your own kind of work is the best evidence. Vendor claims and popularity are a starting point, not proof."
   },
+  "scenarios": [
+    {
+      "q": "A vendor says its tool is 99 percent accurate. What should you ask for next?",
+      "opts": [
+        "A discount, since the tool is so accurate",
+        "A list of other firms that bought the tool last year",
+        "A promise that the number will not change in a later version",
+        "How it was tested, on what tasks, then run your own trial"
+      ],
+      "correct": 3,
+      "feedback": "A vendor's own number is not enough. Ask how accuracy was measured, then test the tool on your own kind of work with known answers."
+    },
+    {
+      "q": "Your trial shows the tool saves two hours per contract, but checking its output takes ninety minutes. What is the real saving?",
+      "opts": [
+        "About thirty minutes per contract",
+        "Two hours, because checking time does not count",
+        "Nothing at all, so you should stop the trial",
+        "Two hours and ninety minutes added together"
+      ],
+      "correct": 0,
+      "feedback": "Count the time spent checking as well as the time saved. Here the real saving is about thirty minutes, which may or may not justify the cost."
+    },
+    {
+      "q": "Where should a vendor's promise not to train on your data be written?",
+      "opts": [
+        "On the vendor's website, which is enough",
+        "In the contract you sign with the vendor",
+        "In a sales email from the account manager",
+        "In your firm's internal policy only"
+      ],
+      "correct": 1,
+      "feedback": "Put promises about data use and security in the contract, so they can be enforced if something goes wrong."
+    }
+  ],
   "tech": "A simple test plan has four parts. First, pick 30 to 50 tasks that look like your real work, such as research questions or contracts to review, where experienced lawyers already know the right answer. Second, run them through the tool and record every answer. Third, have lawyers grade the answers for accuracy and for errors that would cause harm. Fourth, repeat the test after major updates. Include the time spent checking when you measure time saved.",
+  "checklist": [
+    "Pick one task that takes a lot of time and has a clear right answer.",
+    "Ask the vendor about data use, security, accuracy testing, sources, access controls and cost.",
+    "Put promises about data use and security in the contract.",
+    "Run a small trial on made-up or permitted documents, and compare it with work by experienced people.",
+    "Count the time spent checking the tool's output, not only the time it saves.",
+    "Decide ahead of time what results would make you stop.",
+    "After you adopt it, write a short policy, train people and review both as things change."
+  ],
   "sources": [
     {"title": "Nat'l Inst. of Standards & Tech., *Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile*, NIST AI 600-1 (July 2024)", "url": "https://doi.org/10.6028/NIST.AI.600-1"},
     {"title": "Varun Magesh et al., *Hallucination-Free? Assessing the Reliability of Leading AI Legal Research Tools*, 22 J. Empirical Legal Stud. 216 (2025)", "url": "https://doi.org/10.1111/jels.12413"}

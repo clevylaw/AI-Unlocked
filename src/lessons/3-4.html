@@ -10,14 +10,49 @@
   "quiz": {
     "q": "An AI tool summed up a 250-page deposition. What is the best way to check it before you rely on it in a motion?",
     "opts": [
-      "Ask the same tool whether its summary is accurate",
+      "Ask the same tool whether its own summary is accurate",
       "Read the summary twice and fix anything that looks odd",
-      "Check each point you rely on against the transcript, using the page and line",
+      "Check each point you use against the transcript",
       "Run the transcript through a second AI tool and compare"
     ],
     "correct": 2,
     "feedback": "AI summaries can misstate testimony or add things the witness never said. Check every point you rely on against the transcript itself, and cite the page and line from the transcript."
   },
+  "scenarios": [
+    {
+      "q": "A review tool marked 40,000 documents not relevant. How do you check what it missed?",
+      "opts": [
+        "Review a random sample of those documents",
+        "Trust the tool, since the vendor tested it on other cases",
+        "Ask the tool how confident it was about each one",
+        "Check only the documents with the longest text"
+      ],
+      "correct": 0,
+      "feedback": "Reviewing a random sample of the set-aside documents shows roughly how many relevant ones the tool missed. That is how computer-assisted review is usually checked."
+    },
+    {
+      "q": "Documents produced under a protective order arrive. You want to load them into an AI tool. What do you check first?",
+      "opts": [
+        "Whether the other side used AI to review their own documents",
+        "Whether the order allows it and the tool is approved",
+        "Whether the tool can finish the job before the next deadline",
+        "Whether the documents are short enough for the tool to read at once"
+      ],
+      "correct": 1,
+      "feedback": "A protective order limits how produced documents may be used and shared. Check it, and use only an approved, secure tool."
+    },
+    {
+      "q": "An AI timeline built from scanned letters says a notice was sent on March 8. Why check that date by hand?",
+      "opts": [
+        "Because AI tools refuse to read dates in letters",
+        "Because timelines are never allowed in court",
+        "Because dates from scans are easy to misread",
+        "Because the client may prefer a different date"
+      ],
+      "correct": 2,
+      "feedback": "Dates, names and amounts can come out wrong, especially from scans and handwriting. One wrong date can change a deadline or a defense."
+    }
+  ],
   "tech": "Ask the tool to quote the exact words and give the page and line, or the document number, for every point. That makes checking much faster. Very long documents may not fit in the tool's context window, so many tools split them into pieces and can miss links between pieces. For review sets, check a random sample of the documents the tool marked not relevant to estimate what it missed.",
   "checklist": [
     "Use only approved tools, and check that the protective order or any confidentiality agreement allows it.",
@@ -29,9 +64,9 @@
     "Mark AI summaries as drafts until someone has checked them."
   ],
   "sources": [
-    {"title": "Fed. R. Civ. P. 26(g) (Legal Information Institute, Cornell Law School)", "url": "https://www.law.cornell.edu/rules/frcp/rule_26"},
     {"title": "*Da Silva Moore v. Publicis Groupe*, 287 F.R.D. 182 (S.D.N.Y. 2012)", "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.375665/gov.uscourts.nysd.375665.96.0.pdf"},
     {"title": "Maura R. Grossman & Gordon V. Cormack, *Technology-Assisted Review in E-Discovery Can Be More Effective and More Efficient Than Exhaustive Manual Review*, 17 Rich. J.L. & Tech. 11 (2011)", "url": "https://jolt.richmond.edu/jolt-archive/v17i3/article11.pdf"},
+    {"title": "Fed. R. Civ. P. 26(g) (Legal Information Institute, Cornell Law School)", "url": "https://www.law.cornell.edu/rules/frcp/rule_26"},
     {"title": "Joshua Maynez et al., *On Faithfulness and Factuality in Abstractive Summarization*, Proc. 58th Ann. Meeting of the Ass'n for Computational Linguistics 1906 (2020)", "url": "https://aclanthology.org/2020.acl-main.173/"}
   ]
 }
@@ -44,7 +79,7 @@
 <div><dt>Timelines</dt><dd>Pulling dates and events from many documents into one table, sometimes called a chronology.</dd></div>
 </dl>
 <h2>The rules</h2>
-<p>Courts have accepted computer-assisted document review since <em>Da Silva Moore</em> in 2012.[[2]] Research has found that it can find more relevant documents than people reviewing every page, when it is set up and checked well.[[3]] The duties stay the same. In federal court, the lawyer who signs discovery responses certifies that they were made after a reasonable inquiry.[[1]] Documents produced under a protective order may only be used as the order allows. And client information must stay confidential, whatever tool reads it.</p>
+<p>Courts have accepted computer-assisted document review since <em>Da Silva Moore</em> in 2012.[[1]] Research has found that it can find more relevant documents than people reviewing every page, when it is set up and checked well.[[2]] The duties stay the same. In federal court, the lawyer who signs discovery responses certifies that they were made after a reasonable inquiry.[[3]] Documents produced under a protective order may only be used as the order allows. And client information must stay confidential, whatever tool reads it.</p>
 <h2>How it goes wrong</h2>
 <ul>
 <li><strong>Added facts.</strong> Research on AI summaries has found that they often include statements that are not in the source.[[4]] In a deposition summary, that means words the witness never said.</li>

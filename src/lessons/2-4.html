@@ -18,25 +18,67 @@
     "correct": 2,
     "feedback": "The rule requires the disclosure on the first page under that heading, and the judge can ask which parts AI prepared. Filing a brief without the disclosure counts as certifying that no part of it was prepared using generative AI."
   },
+  "scenarios": [
+    {
+      "q": "Your judge's standing order requires a statement about AI use. Your firm usually does not mention AI in filings. What do you do?",
+      "opts": [
+        "Follow the firm's usual practice and leave it out",
+        "Follow the judge's standing order exactly",
+        "Ask opposing counsel whether they plan to include one",
+        "Mention AI only if the judge asks about it later"
+      ],
+      "correct": 1,
+      "feedback": "A judge's standing order is that judge's own rule for cases before them. It controls over a firm's habits. Check the local rules and standing orders before every filing."
+    },
+    {
+      "q": "In Lnu v. Blanche, when did the Ninth Circuit say the rules were broken?",
+      "opts": [
+        "When the lawyer first opened the AI drafting tool",
+        "When opposing counsel first spotted the made-up cases",
+        "When the lawyer signed and filed the brief",
+        "When the AI company released the model to the public"
+      ],
+      "correct": 2,
+      "feedback": "The court said the rules are broken when a lawyer signs and files a brief, not when the lawyer uses AI. The signature is what vouches for the filing."
+    },
+    {
+      "q": "The court asks about a case in your brief that nobody can find. What made things worse for the lawyers in Mata v. Avianca?",
+      "opts": [
+        "They used a chatbot instead of a paid legal research service",
+        "They filed the brief a day before it was due",
+        "They cited too many cases from courts in other states",
+        "They stood by the fake cases instead of coming clean"
+      ],
+      "correct": 3,
+      "feedback": "The fake cases were bad enough. The court stressed that the lawyers made it worse by standing by them after the court questioned them. Correct mistakes quickly."
+    }
+  ],
   "tech": "In federal court, Rule 11 of the Federal Rules of Civil Procedure says that by signing a filing, a lawyer certifies that its legal contentions are warranted by existing law or a nonfrivolous argument, after a reasonable inquiry. Model Rule 3.3 forbids knowingly making false statements of law or fact to a tribunal and requires correcting them. Many state courts have their own versions of both rules.",
+  "checklist": [
+    "Check the court's local rules, which apply to every case there.",
+    "Check the assigned judge's standing orders, which are that judge's own rules.",
+    "Follow any AI disclosure or certification rule exactly.",
+    "Find and read every case and quote in the filing yourself.",
+    "Keep a note of what AI was used for and how you checked the result.",
+    "If you find a mistake after filing, correct it with the court promptly."
+  ],
   "sources": [
-    {"title": "N.D. Tex. Loc. Civ. R. 7.2(f) (Local Civil Rules, eff. Sept. 1, 2026)", "url": "https://www.txnd.uscourts.gov/sites/default/files/documents/CIVRULES.pdf"},
     {"title": "U.S. Dist. Ct. for the N.D. Tex., Judge Brantley Starr, *Judge-Specific Requirements*", "url": "https://www.txnd.uscourts.gov/judge/judge-brantley-starr"},
+    {"title": "N.D. Tex. Loc. Civ. R. 7.2(f) (Local Civil Rules, eff. Sept. 1, 2026)", "url": "https://www.txnd.uscourts.gov/sites/default/files/documents/CIVRULES.pdf"},
     {"title": "*Mata v. Avianca, Inc.*, 678 F. Supp. 3d 443 (S.D.N.Y. 2023) (opinion and order on sanctions)", "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0.pdf"},
-    {"title": "ABA Comm. on Ethics & Pro. Resp., Formal Op. 512, *Generative Artificial Intelligence Tools* (July 29, 2024)", "url": "https://www.americanbar.org/content/dam/aba/administrative/professional_responsibility/ethics-opinions/aba-formal-opinion-512.pdf"},
     {"title": "*Fletcher v. Experian Info. Sols., Inc.*, No. 25-20086 (5th Cir. Feb. 18, 2026)", "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-20086-CV0.pdf"},
-    {"title": "*Lnu v. Blanche*, No. 24-4790 (9th Cir. June 3, 2026) (order imposing sanctions)", "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2026/06/03/24-4790.pdf"}
+    {"title": "*Lnu v. Blanche*, No. 24-4790 (9th Cir. June 3, 2026) (order imposing sanctions)", "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2026/06/03/24-4790.pdf"},
+    {"title": "ABA Comm. on Ethics & Pro. Resp., Formal Op. 512, *Generative Artificial Intelligence Tools* (July 29, 2024)", "url": "https://www.americanbar.org/content/dam/aba/administrative/professional_responsibility/ethics-opinions/aba-formal-opinion-512.pdf"}
   ]
 }
 -->
-<h2>The duty that does not change</h2>
-<p>When you sign a court filing, you vouch for it. In federal court, Rule 11 says your signature means you looked into it with care and the law supports your arguments. The ethics rules also forbid false statements of law or fact to a court. It makes no difference whether you, a colleague or an AI wrote the first draft.</p>
-<p>This is why the lawyers in <em>Mata v. Avianca</em> were sanctioned.[[3]] The fake cases were bad enough. They also failed to come clean when the court asked about them.</p>
-<p>Federal appeals courts now sanction lawyers for the same thing. In February 2026, the Fifth Circuit ordered a lawyer to pay $2,500. She had used AI to draft a reply brief, did not check it, and was not candid when the court asked.[[5]] In June 2026, the Ninth Circuit fined two lawyers $2,500 each and suspended them from practice before that court for six months. It said the rules are broken when a lawyer signs and files a brief, not when the lawyer uses AI.[[6]]</p>
-<h2>Judges' and courts' own AI rules</h2>
-<p>In May 2023, Judge Brantley Starr, a federal judge in Texas, became one of the first judges to make a rule about generative AI. Lawyers had to file a signed statement. It said either that AI drafted no part of the filing, or that a person checked the AI-drafted parts against books or trusted legal databases.[[2]]</p>
-<p>The court later made a rule for every case. Under its Local Civil Rule 7.2(f), a brief prepared with generative AI must say so on its first page, under the heading "Use of Generative Artificial Intelligence." The judge can ask which parts AI prepared. If a brief leaves out that statement, the lawyer is treated as saying no part of it was prepared with AI.[[1]] Judge Starr no longer asks for his own separate statement.[[2]]</p>
+<h2>The task</h2>
+<p>When AI helps prepare anything you file with a court, you need to meet two sets of rules. One is the duty of accuracy that applies to every filing. The other is any AI rule set by that court or that judge.</p>
+<h2>The rules</h2>
+<p>When you sign a court filing, you vouch for it. In federal court, Rule 11 says your signature means you looked into it with care and the law supports your arguments. The ethics rules also forbid false statements of law or fact to a court, and require you to correct them. It makes no difference whether you, a colleague or an AI wrote the first draft.</p>
+<p>In May 2023, Judge Brantley Starr, a federal judge in Texas, became one of the first judges to make a rule about generative AI. Lawyers had to file a signed statement. It said either that AI drafted no part of the filing, or that a person checked the AI-drafted parts against books or trusted legal databases.[[1]]</p>
+<p>The court later made a rule for every case. Under its Local Civil Rule 7.2(f), a brief prepared with generative AI must say so on its first page, under the heading "Use of Generative Artificial Intelligence." The judge can ask which parts AI prepared. If a brief leaves out that statement, the lawyer is treated as saying no part of it was prepared with AI.[[2]] Judge Starr no longer asks for his own separate statement.[[1]]</p>
 <p>Many other judges and courts have issued their own rules, and they differ. Some ask you to disclose AI use, some ask you to certify that you checked it, and a few limit it.</p>
-<div class="callout"><p class="label">Before every filing</p><p>Check the court's local rules, which apply to every case there. Then check the judge's standing orders, which are that judge's own rules. Look for anything about AI. Follow them exactly. If you used AI, keep a note of what you used it for and how you checked the result.</p></div>
-<h2>If you find a mistake after filing</h2>
-<p>Correct it quickly. The duty of candor requires lawyers to fix false statements they have made to a court. In <em>Mata v. Avianca</em>, the court stressed that the lawyers made things worse by standing by the fake cases after the court questioned them.</p>
+<h2>How it goes wrong</h2>
+<p>The lawyers in <em>Mata v. Avianca</em> were sanctioned for filing cases that did not exist.[[3]] The fake cases were bad enough. They also failed to come clean when the court asked about them.</p>
+<p>Federal appeals courts now sanction lawyers for the same thing. In February 2026, the Fifth Circuit ordered a lawyer to pay $2,500. She had used AI to draft a reply brief, did not check it, and was not candid when the court asked.[[4]] In June 2026, the Ninth Circuit fined two lawyers $2,500 each and suspended them from practice before that court for six months. It said the rules are broken when a lawyer signs and files a brief, not when the lawyer uses AI.[[5]]</p>

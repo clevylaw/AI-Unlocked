@@ -18,7 +18,37 @@
     "correct": 1,
     "feedback": "Agents take action. They search, open documents, fill in forms and send messages to reach a goal. That makes supervision more important, not less."
   },
+  "scenarios": [
+    {
+      "q": "An AI agent at your firm can read the matter files and send email. What limit matters most?",
+      "opts": [
+        "That it works only during the firm's business hours",
+        "That it always uses the newest model available",
+        "That it writes in a formal tone in every email",
+        "That a person approves what it sends outside"
+      ],
+      "correct": 3,
+      "feedback": "An agent that can send emails, file documents or move money needs firm limits. A person should approve anything that is sent, filed or paid."
+    },
+    {
+      "q": "A research agent writes a memo with links to 30 sources. What do you still need to do?",
+      "opts": [
+        "Check the sources and results yourself",
+        "Nothing, since every claim in the memo has a link",
+        "Count the links to make sure there are enough of them",
+        "Ask the agent to rate its own confidence in each claim"
+      ],
+      "correct": 0,
+      "feedback": "Your duty to supervise covers an agent's work, the same as work by a junior lawyer or a vendor. Check its sources and results."
+    }
+  ],
   "tech": "Small error rates add up over many steps. If each step works 95 percent of the time, a ten-step task works only about 60 percent of the time. Good agents check their work, retry and ask for help. For legal work, build in review points. A person approves the research plan, checks the sources and signs off before anything is filed or sent. The lesson <a href=\"lesson:agents-tools-and-testing\">Agents, tools and testing</a> shows how agents are built.",
+  "checklist": [
+    "Give an agent access only to what the task needs.",
+    "Require a person to approve anything that is sent, filed or paid.",
+    "Check its sources and results before you rely on them.",
+    "Remember that your duty to supervise covers an agent's work."
+  ],
   "sources": [
     {"title": "Shunyu Yao et al., *ReAct: Synergizing Reasoning and Acting in Language Models*, Int'l Conf. on Learning Representations (2023)", "url": "https://openreview.net/forum?id=WE_vluYUL-X"}
   ]

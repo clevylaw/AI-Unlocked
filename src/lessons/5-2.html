@@ -18,13 +18,57 @@
     "correct": 1,
     "feedback": "Review tools can miss clauses that use unusual wording. Checking a sample, including the contracts the tool cleared, shows how much you can rely on it."
   },
+  "scenarios": [
+    {
+      "q": "The buyer's data room is covered by a confidentiality agreement. You want to upload it to an AI review tool. What do you check first?",
+      "opts": [
+        "Whether the tool can read every file type in the data room",
+        "Whether the seller uses the same AI tool for its own review",
+        "Whether the agreement allows it and the tool is approved",
+        "Whether the upload will finish before the next call with the client"
+      ],
+      "correct": 2,
+      "feedback": "Deal documents are often covered by confidentiality agreements that limit who may see them. Check those terms and use only approved tools."
+    },
+    {
+      "q": "The tool says a non-compete clause is enforceable. What is missing from that answer?",
+      "opts": [
+        "A second AI tool's opinion on exactly the same clause",
+        "A plain-language summary of the clause for the business client",
+        "The clause's section number and page in the contract",
+        "A check of the governing law and facts by a lawyer"
+      ],
+      "correct": 3,
+      "feedback": "Whether a clause is enforceable depends on the governing law and the facts. AI often answers as if one rule applies everywhere."
+    },
+    {
+      "q": "Why ask the tool to quote the exact clause instead of summarizing it?",
+      "opts": [
+        "Because a quote you can find in seconds is easier to check",
+        "Because quotes are shorter than summaries",
+        "Because summaries are not allowed in due diligence reports",
+        "Because quotes are always correct"
+      ],
+      "correct": 0,
+      "feedback": "A quote with its section number can be checked against the contract in seconds. A paraphrase is harder to check and easier to get wrong."
+    }
+  ],
   "tech": "Contract review tools usually combine a language model with a clause library or playbook, which lists the firm’s preferred positions, fallback positions and terms to reject. Results are more reliable when the tool is asked to quote the exact clause and give its location, so a reviewer can check it quickly. Scanned contracts depend on text recognition, which can misread numbers. Large reviews are often checked by measuring how many known clauses the tool found in a hand-reviewed sample.",
+  "checklist": [
+    "Check the confidentiality agreement before uploading deal documents, and use only approved tools.",
+    "Ask the tool to quote each clause exactly and give its section number.",
+    "Check a sample of contracts by hand, including ones the tool cleared.",
+    "Look for side letters and amendments the tool may have missed.",
+    "Check dates, amounts and notice periods against the original.",
+    "Decide enforceability under the governing law yourself, and leave the business call to the lawyer and client."
+  ],
   "sources": [
     {"title": "Dan Hendrycks, Collin Burns, Anya Chen & Spencer Ball, *CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review*, NeurIPS Datasets & Benchmarks Track (2021)", "url": "https://datasets-benchmarks-proceedings.neurips.cc/paper/2021/hash/6ea9ab1baa0efb9e19094440c317e21b-Abstract-round1.html"}
   ]
 }
 -->
-<h2>Where AI helps in transactional work</h2>
+<h2>The task</h2>
+<p>Transactional lawyers, contract managers and paralegals use AI on large sets of contracts and on single deals.</p>
 <ul>
 <li><strong>First-pass review.</strong> Flag clauses across many contracts, such as what happens if a company is sold (change of control), transfers to someone else (assignment), exclusivity, automatic renewal and limits on liability.</li>
 <li><strong>Playbook checks.</strong> A playbook lists your organization's preferred terms and the fallback terms it will accept. Compare the other side's draft against it.</li>
@@ -32,13 +76,14 @@
 <li><strong>Due diligence.</strong> Before a deal, buyers review the other company's documents in a data room, a secure online folder. AI can sum up the documents and build a table of key terms.</li>
 <li><strong>Plain-language summaries</strong> of key terms for a business client.</li>
 </ul>
-<h2>The risks that matter most</h2>
+<h2>The rules</h2>
+<p>Deal documents are often covered by confidentiality agreements that limit who may see them. Check those terms and use only approved tools. Whether a clause is enforceable depends on the governing law and the facts, so the legal analysis stays with a lawyer who knows that law.</p>
+<p>AI can tell you a clause exists. It cannot tell you whether the client should accept it. That depends on the deal, the client's goals and the negotiating position, which is the lawyer's job.</p>
+<h2>How it goes wrong</h2>
 <ul>
-<li><strong>Missed terms.</strong> Unusual wording, side letters and amendments are easy to miss. In a 2021 test on more than 500 contracts marked up by lawyers, AI models found key clauses only modestly well.[[1]] Check a sample by hand, including documents the tool cleared.</li>
-<li><strong>Wrong law.</strong> Whether a clause is enforceable depends on the governing law and the facts. AI often answers as if one rule applies everywhere.</li>
-<li><strong>Confidentiality.</strong> Deal documents are often covered by confidentiality agreements that limit who may see them. Check those terms and use only approved tools.</li>
-<li><strong>Numbers.</strong> Dates, amounts and notice periods can be misread, especially from scans. Check them against the original.</li>
+<li><strong>Missed terms.</strong> Unusual wording, side letters and amendments are easy to miss. In a 2021 test on more than 500 contracts marked up by lawyers, AI models found key clauses only modestly well.[[1]]</li>
+<li><strong>Wrong law.</strong> AI often answers as if one rule applies everywhere.</li>
+<li><strong>Numbers.</strong> Dates, amounts and notice periods can be misread, especially from scans.</li>
+<li><strong>A broken confidentiality agreement.</strong> Uploading a data room to a tool the agreement does not allow.</li>
 </ul>
 <div class="example"><p class="label">Ask for the exact clause</p><p>Ask the tool to quote the exact clause and say where it appears, such as the section number. A quote you can find in seconds is far easier to check than a paraphrase.</p></div>
-<h2>Your judgment still decides</h2>
-<p>AI can tell you a clause exists. It cannot tell you whether the client should accept it. That depends on the deal, the client's goals and the negotiating position, which is the lawyer's job.</p>

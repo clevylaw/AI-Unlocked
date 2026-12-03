@@ -53,7 +53,7 @@ def load_course():
         for l in mm["lessons"]:
             words = lambda h: len([w for w in re.sub(r"<[^>]+>", " ", h or "").split() if re.search(r"[A-Za-z0-9]", w)])
             l["read"] = max(1, -(-(words(l["body"]) + words(l["intro"])) // 160))  # about 160 words a minute, rounded up
-            l["practice"] = (1 if l.get("quiz") else 0) + (2 if l.get("tryIt") else 0)
+            l["practice"] = (1 if l.get("quiz") else 0) + -(-len(l.get("scenarios", [])) // 2) + (2 if l.get("tryIt") else 0)
             l["time"] = l["read"] + l["practice"]
     return course
 
@@ -410,16 +410,19 @@ def lesson_page(course, l, flat, manifest):
                     f'<div class="try-prompt"><p id="try-text">{esc(t["prompt"])}</p>'
                     f'<button class="copy-btn" type="button" data-copy="#try-text">{icon("copy", "ico-sm")}<span>Copy the prompt</span></button></div>'
                     f'<p class="try-note">The <a href="{root}tools/">AI tools page</a> links to each app. Most have a free plan.</p></section>')
-    if l.get("quiz"):
-        n, q = len(blocks), l["quiz"]
-        opts = q["opts"]
+    questions = ([l["quiz"]] if l.get("quiz") else []) + list(l.get("scenarios", []))
+    for qi, q in enumerate(questions):
+        n, opts, total = len(blocks), q["opts"], len(questions)
         said = " ".join(sentence(o) for o in opts[:-1]) + f" Or, {sentence(lower_first(opts[-1]))}"
-        blocks.append({"t": f"Check what you learned. {sentence(q['q'])} The choices are: {said}"})
-        quiz_html = (f'<section class="quiz-block" data-r="{n}" data-correct="{q["correct"]}" data-shuffle aria-labelledby="quiz-h">'
-                     f'<p class="label">Check what you learned</p><h2 id="quiz-h">{esc(q["q"])}</h2><div class="quiz-options">'
-                     + "".join(f'<button class="quiz-opt" type="button" data-opt="{i}"><span class="opt-letter" aria-hidden="true">{chr(65 + i)}</span><span>{esc(o)}</span></button>' for i, o in enumerate(opts))
-                     + f'</div><p class="quiz-feedback" role="status" aria-live="polite" data-feedback="{esc(q["feedback"])}"></p>'
-                     + f'<p class="print-only quiz-answer">Answer: {esc(opts[q["correct"]])}. {esc(q["feedback"])}</p></section>')
+        head = "Check what you learned." if qi == 0 else f"Question {qi + 1} of {total}."
+        blocks.append({"t": f"{head} {sentence(q['q'])} The choices are: {said}"})
+        hid = "quiz-h" if qi == 0 else f"quiz-h{qi + 1}"
+        label = "Check what you learned" + (f" · 1 of {total}" if total > 1 and qi == 0 else "") if qi == 0 else f"Scenario · {qi + 1} of {total}"
+        quiz_html += (f'<section class="quiz-block" data-r="{n}" data-correct="{q["correct"]}" data-shuffle aria-labelledby="{hid}">'
+                      f'<p class="label">{label}</p><h2 id="{hid}">{esc(q["q"])}</h2><div class="quiz-options">'
+                      + "".join(f'<button class="quiz-opt" type="button" data-opt="{i}"><span class="opt-letter" aria-hidden="true">{chr(65 + i)}</span><span>{esc(o)}</span></button>' for i, o in enumerate(opts))
+                      + f'</div><p class="quiz-feedback" role="status" aria-live="polite" data-feedback="{esc(q["feedback"])}"></p>'
+                      + f'<p class="print-only quiz-answer">Answer: {esc(opts[q["correct"]])}. {esc(q["feedback"])}</p></section>')
     sources_html = ""
     if l.get("sources"):
         sources_html = ('<section class="sources" aria-labelledby="src-h"><h2 id="src-h">Sources</h2><ol>'
@@ -512,7 +515,7 @@ def build_pages(course):
 <section class="card" aria-labelledby="how-h"><h2 id="how-h">How it works</h2><ol class="steps-list">
 <li><strong>Answer 4 short questions</strong>We suggest the lessons that fit you, in order.</li>
 <li><strong>Read or listen to each lesson</strong>Each one takes about {avg} minutes.</li>
-<li><strong>Try it, then check yourself</strong>Try the idea in a real AI tool, then answer one question.</li>
+<li><strong>Try it, then check yourself</strong>Try the idea in a real AI tool, then work through a few real-world questions. Each lesson ends with a checklist you can print.</li>
 </ol></section>
 </div>
 <section class="section" aria-labelledby="learn-h"><h2 id="learn-h">What you'll learn</h2>
@@ -587,7 +590,7 @@ def build_pages(course):
                   if nxt else f'<a class="btn-main" href="{root3}path/">Back to your path →</a>')
         body = f'''<section aria-labelledby="recap-h"><h2 id="recap-h" class="sr-only">What you learned</h2><ul class="recap">{"".join(f"<li>{esc(r)}</li>" for r in m["recap"])}</ul></section>
 <section class="review" data-review aria-labelledby="quiz-h"><h2 id="quiz-h" style="font-size:1.5rem">Review quiz</h2>
-<p class="muted" style="margin:6px 0 4px">One question from each lesson, with the answers in a new order, then a real-world scenario. If you miss one, you get a second try.</p>{quizzes}
+<p class="muted" style="margin:6px 0 4px">The first question from each lesson, with the answers in a new order, then a real-world scenario. If you miss one, you get a second try.</p>{quizzes}
 <p class="review-score" role="status" aria-live="polite"></p></section>
 <div class="lesson-end">{action}<nav class="pager" aria-label="Lessons"><a class="prev" href="{root3}lessons/{m["lessons"][-1]["slug"]}/"><span class="pager-dir">← Last lesson</span><strong>{esc(m["lessons"][-1]["title"])}</strong></a></nav></div>'''
         out[f"modules/{m['slug']}/review/"] = page(f"modules/{m['slug']}/review/", key="lessons", title=f"Review: {m['title']}", body=body, wide=False,
@@ -668,7 +671,7 @@ def build_pages(course):
     # About
     body = f'''<div class="prose">
 <h2>What this site is</h2>
-<p>{SITE_NAME} is a free course about artificial intelligence for legal work. It is for law students, lawyers, paralegals, legal staff and legal technologists. It has {total_lessons} short lessons in {len(course["modules"])} modules, with real legal examples such as court sanctions for fake AI citations and the American Bar Association's ethics opinion on AI. Each lesson has a prompt to try in a real AI tool and one question to check what you learned. There is no account, no fee and no advertising.</p>
+<p>{SITE_NAME} is a free course about artificial intelligence for legal work. It is for law students, lawyers, paralegals, legal staff and legal technologists. It has {total_lessons} short lessons in {len(course["modules"])} modules, with real legal examples such as court sanctions for fake AI citations and the American Bar Association's ethics opinion on AI. Each lesson has a prompt to try in a real AI tool, three to five questions based on real situations and a printable checklist. Lessons on duties, everyday work and practice areas follow the same pattern: the task, the rules, how it goes wrong and how to do it safely. There is no account, no fee and no advertising.</p>
 <p>You can follow one of 4 learning paths, or read the lessons in any order. A short placement check lets you skip lessons you already know. When you finish a path, or the whole course, you can save a certificate.</p>
 <h2>How it stays up to date</h2>
 <p>Every week, the lists on the <a href="../tools/">AI tools</a> and <a href="../models/">AI models</a> pages are checked for new releases and changes. Each change has to be confirmed by the company's own announcement or by two trusted news sites. The "last checked" date on those pages shows when the last check happened. <span class="status-pill catalog-status"></span></p>

@@ -10,14 +10,49 @@
   "quiz": {
     "q": "A paralegal used an unapproved chatbot to sum up a client's medical records. Under the ethics rules, who can be responsible?",
     "opts": [
-      "Only the paralegal, because the paralegal chose the tool",
-      "No one, because the chatbot wrote the summary",
-      "The supervising lawyer, and the firm's managing lawyers if they had no reasonable AI policy",
-      "Only the company that makes the chatbot"
+      "Only the paralegal, because the paralegal chose the tool without asking",
+      "No one, because the chatbot wrote the summary and not a person",
+      "The supervising lawyer, and managing lawyers with no AI policy",
+      "Only the company that makes the chatbot, under its terms of service"
     ],
     "correct": 2,
     "feedback": "Supervising lawyers must make reasonable efforts to make sure the people they supervise follow the rules. Lawyers who manage a firm must have reasonable policies in place, including for AI."
   },
+  "scenarios": [
+    {
+      "q": "Under the NALA code, which task may a paralegal do with an AI tool?",
+      "opts": [
+        "Tell a client whether to accept a settlement offer the AI drafted",
+        "Set the fee for a new client after a short AI intake call",
+        "Draft a records summary for the lawyer to review",
+        "Sign and file a brief the AI drafted while the lawyer is away"
+      ],
+      "correct": 2,
+      "feedback": "A paralegal may do delegated, supervised work as long as the lawyer stays responsible for it. Giving legal advice, setting fees and replacing the lawyer's judgment are off limits."
+    },
+    {
+      "q": "Your firm's e-discovery vendor starts using an AI tool on your client's documents. What should the supervising lawyer do?",
+      "opts": [
+        "Nothing, since the vendor is a separate company with its own rules",
+        "Ask the client to deal with the vendor directly from now on",
+        "Stop using outside vendors for any work involving documents",
+        "Find out how it uses AI and protects client data"
+      ],
+      "correct": 3,
+      "feedback": "A lawyer's duty of supervision reaches outside vendors too. Find out how they use AI on your matters and whether it fits your duties."
+    },
+    {
+      "q": "What does ABA Formal Opinion 512 say managing lawyers must do about AI?",
+      "opts": [
+        "Set clear policies on how AI may be used, and train people",
+        "Ban AI use until the state bar approves a specific tool",
+        "Let each lawyer decide for themselves which tools to use",
+        "Buy the same AI tool that most other firms use"
+      ],
+      "correct": 0,
+      "feedback": "Managing lawyers must set clear policies on permitted AI use, and supervising lawyers must make reasonable efforts so that lawyers and staff follow them."
+    }
+  ],
   "tech": "Many firms back up their AI policy with technology. Single sign-on lets people use only the firm's approved AI accounts. Firm devices can block AI sites that are not approved. Data loss prevention tools can warn when someone pastes client information into a website. Audit logs show who used which tool on which matter. These help, but they do not replace training and a person checking the work.",
   "checklist": [
     "Write down which AI tools are approved and what information may go into each one.",
