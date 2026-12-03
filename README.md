@@ -16,9 +16,17 @@ Every page is generated. Edit the files in `src/`, then run the build.
 | AI tools and AI models lists | `catalog.json`, updated every Monday by a cloud routine that follows `docs/weekly-update.md` and checks its work with `scripts/check_catalog.py` |
 | Monthly check of the laws, rules and cases the lessons rely on | A cloud routine that follows `docs/law-check.md` and writes its findings to `docs/law-check-report.md`. It never changes lessons. |
 | Recorded read-aloud audio | `audio/` (made by `make_audio.py`) |
+| Practice lab exercises (spot the fake citation, Can I use AI for this?) | `src/practice.json` (content) and `assets/practice.js` (how they work) |
+| What changed page | `src/changes.json`. Add an entry whenever a lesson changes because the law, a rule or a case changed. |
 
 ```bash
 python3 build.py
+```
+
+Then check everything: the lessons, the tools list and every link between pages.
+
+```bash
+python3 scripts/check_site.py
 ```
 
 After changing lesson text, record the changed parts again. Only blocks whose words changed are recorded. The Speechify API key is read from `SPEECHIFY_API_KEY` or `~/.config/ai-unlocked/speechify_api_key`, never from this repository.

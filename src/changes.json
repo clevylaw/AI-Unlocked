@@ -1,0 +1,31 @@
+[
+  {"date": "2026-12-02", "title": "The course is reordered around legal work",
+   "items": [
+     "Seven modules now follow the way legal work is done: foundations, your professional duties, doing the work with AI, tools and AI law, practice areas, your career, and an optional technical module. Saved progress moved with it.",
+     "New lessons on supervising AI use on a legal team, document review and summaries, and client communication and intake. The billing lesson was rewritten.",
+     "Every lesson now ends with a printable \"Doing it safely\" checklist and has 3 to 5 questions based on real situations.",
+     "A new Practice lab has two exercises: spot the fake citation, and Can I use AI for this?"],
+   "lessons": ["supervising-ai-use", "document-review-and-summaries", "client-communication-and-intake", "billing-and-fees"]},
+  {"date": "2026-12-01", "title": "New lessons and law updates",
+   "items": [
+     "New lessons on when AI-assisted work goes wrong, AI in a solo or small practice, family, estate and immigration work, criminal and public defense, and connecting AI to your systems.",
+     "Added 2026 sanctions by the Fifth Circuit (Fletcher v. Experian) and the Ninth Circuit (Lnu v. Blanche) for AI-drafted briefs.",
+     "Updated the EU AI Act dates under Regulation (EU) 2026/1744, and added Executive Order 14365, Texas H.B. 149 and California S.B. 53.",
+     "Added Alabama Formal Opinion 2026-01, Oregon Formal Opinion 2026-208 on chatbots, the revised ABA Model Rule 1.14, and the New York State audit of NYC Local Law 144."],
+   "lessons": ["when-ai-work-goes-wrong", "ai-in-a-small-practice", "ai-in-family-estate-and-immigration", "ai-in-criminal-defense", "laws-that-regulate-ai"]},
+  {"date": "2026-11-27", "title": "Colorado, copyright and two new lessons",
+   "items": [
+     "Colorado replaced its 2024 AI law with S.B. 26-189, which starts on January 1, 2027.",
+     "The U.S. Supreme Court declined to hear Thaler v. Perlmutter (March 2026), and the Third Circuit affirmed in Thomson Reuters v. Ross (September 2026).",
+     "New lessons on deepfakes and AI evidence in court, and on AI in the courts and for people without lawyers.",
+     "News and blog sources were replaced with court documents and peer-reviewed research."],
+   "lessons": ["laws-that-regulate-ai", "copyright-and-deepfakes", "ai-evidence-in-court", "ai-in-courts-and-self-help"]},
+  {"date": "2026-11-26", "title": "Tool names",
+   "items": [
+     "Lexis+ AI was renamed Lexis+ with Protégé in February 2026. The lessons and the AI tools page use the new name."],
+   "lessons": ["legal-ai-tools"]},
+  {"date": "2026-11-25", "title": "Refocused on legal work",
+   "items": [
+     "The site, first called AI Unlocked, became AI for Legal Work, with legal examples and primary sources throughout."],
+   "lessons": []}
+]

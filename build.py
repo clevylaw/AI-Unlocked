@@ -24,7 +24,7 @@ TAGLINE = "A free course on AI for legal work, in plain English"
 VOICE_ID, VOICE_NAME, TTS_MODEL = "harper_32", "Harper", "simba-3.5"
 REDIRECTS = {"ai-in-everyday-life": "ai-in-legal-work", "using-generative-ai-responsibly": "copyright-and-deepfakes", "ai-for-writing": "ai-for-legal-writing", "ai-for-learning": "ai-for-law-school", "ai-and-jobs": "ai-and-legal-jobs", "ai-at-work": "billing-and-fees"}
 REVIEWED = "December 2026"  # shown on the home page and footer; update after each content review
-GENERATED = ["path", "certificate", "lessons", "modules", "tools", "models", "glossary", "about", "resources", "search"]
+GENERATED = ["path", "certificate", "lessons", "modules", "practice", "changes", "tools", "models", "glossary", "about", "resources", "search"]
 
 esc = lambda s: html.escape(str(s), quote=True)
 
@@ -249,7 +249,7 @@ ICONS = {
 def icon(name, cls="ico"):
     return f'<svg class="{cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{ICONS[name]}</svg>'
 
-NAV = [("path", "path/", "Your path"), ("lessons", "lessons/", "Lessons"), ("resources", "resources/", "Resources"), ("tools", "tools/", "AI tools"),
+NAV = [("path", "path/", "Your path"), ("lessons", "lessons/", "Lessons"), ("practice", "practice/", "Practice"), ("resources", "resources/", "Resources"), ("tools", "tools/", "AI tools"),
        ("models", "models/", "AI models"), ("glossary", "glossary/", "Glossary"), ("about", "about/", "About")]
 
 def meta_desc(d, limit=160):
@@ -338,7 +338,7 @@ def page(rel, *, key, title, desc, body, data=None, head_title=None, hero=None, 
       </div>
     </div>
     <ul class="footer-links" aria-label="More pages">
-      <li><a href="{root}lessons/">All lessons</a></li><li><a href="{root}glossary/">Glossary</a></li><li><a href="{root}about/">About this site</a></li><li><a href="{esc(correction_url(title, canonical))}" target="_blank" rel="noopener">Report a correction<span class="sr-only"> (opens GitHub in a new tab)</span></a></li>
+      <li><a href="{root}lessons/">All lessons</a></li><li><a href="{root}glossary/">Glossary</a></li><li><a href="{root}about/">About this site</a></li><li><a href="{root}changes/">What changed</a></li><li><a href="{esc(correction_url(title, canonical))}" target="_blank" rel="noopener">Report a correction<span class="sr-only"> (opens GitHub in a new tab)</span></a></li>
     </ul>
   </div>
 </footer>
@@ -390,7 +390,14 @@ def lesson_page(course, l, flat, manifest):
     root = "../../"
     body, texts = add_read_ids(footnote_refs(resolve_links(l["body"], root, course)), 2)
     blocks = [{"t": sentence(l["title"])}, {"t": sentence(l["intro"])}] + [{"t": t} for t in texts]
-    tech_html = try_html = quiz_html = check_html = ""
+    tech_html = try_html = quiz_html = check_html = practice_html = ""
+    PRACTICE = {"checking-ai-legal-research": ("citation-check", "Spot the fake citation"), "when-chatbots-get-it-wrong": ("citation-check", "Spot the fake citation"),
+                "courts-and-ai": ("citation-check", "Spot the fake citation"), "confidentiality-and-privilege": ("can-i-use-ai", "Can I use AI for this?"),
+                "duties-when-using-ai": ("can-i-use-ai", "Can I use AI for this?"), "supervising-ai-use": ("can-i-use-ai", "Can I use AI for this?"),
+                "your-privacy": ("can-i-use-ai", "Can I use AI for this?")}
+    if l["slug"] in PRACTICE:
+        ps, pt = PRACTICE[l["slug"]]
+        practice_html = f'<p class="practice-link">{icon("play", "ico-sm")} Practice this: <a href="{root}practice/{ps}/">{esc(pt)}</a>, an exercise in the Practice lab.</p>'
     if l.get("checklist"):
         n = len(blocks)
         blocks.append({"t": "Doing it safely. " + " ".join(sentence(clean(x)) for x in l["checklist"])})
@@ -455,11 +462,12 @@ def lesson_page(course, l, flat, manifest):
     content = f'''
 <p class="print-only print-head">{SITE_NAME} · {SITE_URL}{rel} · Content last reviewed {REVIEWED}</p>
 <header class="page-head lesson-head"><p class="eyebrow">Module {m["id"]} · Lesson {l["index"] + 1} of {len(m["lessons"])}</p><h1 id="page-title" tabindex="-1" data-r="0">{esc(l["title"])}</h1><p class="page-intro" data-r="1">{esc(l["intro"])}</p></header>
-<div class="lesson-bar"><div class="listen" id="listen" hidden></div><span class="lesson-time-note">{icon("clock", "ico-sm")} {l["read"]} min read · {l["practice"]} min practice</span></div>
+<div class="lesson-bar"><div class="listen" id="listen" hidden></div><span class="lesson-time-note">{icon("clock", "ico-sm")} {l["read"]} min read · {l["practice"]} min practice</span><span class="lesson-reviewed">Reviewed {esc(l.get("reviewed", REVIEWED))} · <a href="{root}changes/">What changed</a></span></div>
 <p class="path-strip" id="path-strip"></p>
 <script type="application/json" id="read-data">{read_json}</script>
 <article class="lesson-body">{body}</article>
 {check_html}
+{practice_html}
 {tech_html}
 {try_html}
 {quiz_html}
@@ -647,6 +655,89 @@ def build_pages(course):
         out[rel] = page(rel, key="resources", title=r["title"], body=rbody, wide=False, intro=esc(r["intro"]),
                         crumbs=[("Home", ""), ("Resources", "resources/"), (r["title"], None)], desc=r["desc"])
 
+    # Practice lab
+    pr = json.load(open(os.path.join(SRC, "practice.json"), encoding="utf-8"))
+    cc, dg = pr["citation_check"], pr["decision_guide"]
+    cards = (f'<ul class="module-toc resource-list practice-list">'
+             f'<li><a href="citation-check/"><span class="toc-text"><strong>{esc(cc["title"])}</strong><span>{esc(cc["intro"])}</span></span></a></li>'
+             f'<li><a href="can-i-use-ai/"><span class="toc-text"><strong>{esc(dg["title"])}</strong><span>{esc(dg["intro"])}</span></span></a></li></ul>'
+             '<p class="muted" style="margin-top:18px">The exercises run in your browser. Nothing you choose is sent anywhere. Everything in them is made up.</p>')
+    out["practice/"] = page("practice/", key="practice", title="Practice lab", body=cards,
+                            intro="Hands-on exercises for two skills that matter most: checking AI research and deciding when AI is safe to use.",
+                            desc=f"Hands-on exercises from {SITE_NAME}: spot the fake citation, and decide whether you can use AI for a task.")
+
+    def italic_name(c):
+        name, rest = c.split(", ", 1)
+        return f"<em>{esc(name)}</em>, {esc(rest)}"
+
+    def cite_span(m):
+        n = int(m.group(1))
+        return f'<span class="cite"><span class="cite-n">[{n}]</span> {italic_name(cc["citations"][n - 1]["cite"])}.</span>'
+
+    paras = "".join("<p>" + re.sub(r"\{(\d)\}", cite_span, esc(ptxt)) + "</p>" for ptxt in cc["brief"])
+    lib = "".join(f'<li class="lib-case{" warn" if c["warn"] else ""}" data-search="{esc((c["name"] + " " + c["cite"]).lower())}">'
+                  f'<p class="lib-name"><em>{esc(c["name"])}</em>, {esc(c["cite"])}</p>'
+                  f'<blockquote><p><span class="lib-page">At page {esc(c["page"])}:</span> "{esc(c["text"])}"</p></blockquote>'
+                  f'<p class="lib-status"><strong>Citator:</strong> {esc(c["status"])}</p></li>' for c in cc["library"])
+    opts_html = lambda name, opts, key, label: "".join(
+        f'<label class="cite-opt"><input type="radio" name="{name}" value="{esc(o[key])}"> <span>{esc(o[label])}</span></label>' for o in opts)
+    qs = "".join(f'<fieldset class="cite-q" data-n="{i}"><legend><span class="cite-n">[{i}]</span> {italic_name(c["cite"])}</legend>'
+                 f'<div class="cite-opts">{opts_html(f"cite{i}", cc["choices"], "id", "label")}</div><p class="cite-feedback" hidden></p></fieldset>'
+                 for i, c in enumerate(cc["citations"], 1))
+    data = json.dumps({"answers": [c["answer"] for c in cc["citations"]], "why": [c["why"] for c in cc["citations"]],
+                       "labels": {o["id"]: o["label"] for o in cc["choices"]}}, ensure_ascii=False).replace("</", "<\\/")
+    body = (f'<div class="callout"><p class="label">Made-up law</p><p>{esc(cc["note"])}</p></div>'
+            f'<div class="practice-two">'
+            f'<section class="brief-box" aria-labelledby="brief-h"><h2 id="brief-h">The brief</h2><p class="brief-title">{esc(cc["brief_title"])}</p>{paras}</section>'
+            f'<section class="library-box" aria-labelledby="lib-h"><h2 id="lib-h">Case library and citator</h2>'
+            f'<div class="search">{icon("search", "ico-sm")}<label class="sr-only" for="lib-search">Search the case library</label>'
+            f'<input type="search" id="lib-search" placeholder="Search by case name or citation" autocomplete="off"></div>'
+            f'<p class="muted" id="lib-count" role="status"></p><ul class="lib-list">{lib}</ul></section></div>'
+            f'<form class="cite-form" id="cite-form" novalidate><h2>Check each citation</h2>'
+            f'<p>For each citation in the brief, pick what you found in the library.</p>{qs}'
+            f'<div class="cite-actions"><button class="btn-main" type="submit">Check my answers</button> '
+            f'<button class="btn-secondary" type="button" id="cite-reset" hidden>Try again</button></div>'
+            f'<p class="cite-result" id="cite-result" role="status" aria-live="polite"></p></form>'
+            f'<p>The lesson <a href="../../lessons/checking-ai-legal-research/">Checking AI legal research</a> covers the full routine, and the '
+            f'<a href="../../resources/citation-worksheet/">citation checking worksheet</a> is a printable version for real work.</p>'
+            f'<script type="application/json" id="cite-data">{data}</script>')
+    out["practice/citation-check/"] = page("practice/citation-check/", key="practice", title=cc["title"], body=body, intro=esc(cc["intro"]),
+                                           crumbs=[("Home", ""), ("Practice", "practice/"), (cc["title"], None)], desc=cc["desc"],
+                                           scripts=("assets/practice.js",))
+    fs = "".join(f'<fieldset class="dg-q" data-id="{q["id"]}" data-when="{esc(q.get("when", ""))}"><legend>{esc(q["q"])}</legend>'
+                 f'<div class="cite-opts">{opts_html(q["id"], q["opts"], "v", "label")}</div></fieldset>' for q in dg["questions"])
+    body = (f'<div class="callout"><p class="label">General education</p><p>{esc(dg["note"])}</p></div>'
+            f'<form class="dg-form" id="dg-form" novalidate>{fs}'
+            f'<div class="cite-actions"><button class="btn-main" type="submit">See my answer</button> '
+            f'<button class="btn-secondary" type="button" id="dg-reset" hidden>Start again</button></div>'
+            f'<p class="cite-result" id="dg-missing" role="status" aria-live="polite"></p></form>'
+            f'<section class="dg-result" id="dg-result" tabindex="-1" hidden></section>'
+            f'<p class="muted">The lessons <a href="../../lessons/confidentiality-and-privilege/">Confidentiality and privilege</a>, '
+            f'<a href="../../lessons/courts-and-ai/">Courts, candor and AI rules</a> and <a href="../../lessons/supervising-ai-use/">Supervising AI use</a> '
+            f'explain the rules behind each answer.</p>')
+    out["practice/can-i-use-ai/"] = page("practice/can-i-use-ai/", key="practice", title=dg["title"], body=body, intro=esc(dg["intro"]),
+                                         crumbs=[("Home", ""), ("Practice", "practice/"), (dg["title"], None)], desc=dg["desc"],
+                                         scripts=("assets/practice.js",))
+
+    # What changed
+    changes = json.load(open(os.path.join(SRC, "changes.json"), encoding="utf-8"))
+    slug_title = {l["slug"]: l["title"] for m in course["modules"] for l in m["lessons"]}
+    def fmt_day(d):
+        y, mo, da = (int(x) for x in d.split("-"))
+        return f"{['January','February','March','April','May','June','July','August','September','October','November','December'][mo - 1]} {da}, {y}"
+    rows = ""
+    for c in changes:
+        links = ", ".join(f'<a href="../lessons/{s}/">{esc(slug_title[s])}</a>' for s in c.get("lessons", []))
+        rows += (f'<li class="change"><p class="change-date"><time datetime="{c["date"]}">{fmt_day(c["date"])}</time></p>'
+                 f'<h2>{esc(c["title"])}</h2><ul>' + "".join(f"<li>{esc(x)}</li>" for x in c["items"]) + "</ul>"
+                 + (f'<p class="change-lessons">Lessons: {links}</p>' if links else "") + "</li>")
+    body = (f'<ol class="changes">{rows}</ol>'
+            '<p class="muted">The <a href="../tools/">AI tools</a> and <a href="../models/">AI models</a> lists are checked every week, and the laws, '
+            'rules and cases the lessons rely on are checked every month. Changes that affect a lesson are listed here.</p>')
+    out["changes/"] = page("changes/", key="about", title="What changed", body=body, wide=False,
+                           intro="Changes to the lessons, newest first, including updates to the laws, rules and cases they cover.",
+                           desc=f"A dated list of changes to {SITE_NAME}, including law and court rule updates.")
+
     # Search
     entries = []
     for mm in course["modules"]:
@@ -656,6 +747,8 @@ def build_pages(course):
                             "x": plain(l["body"]) + " " + plain(l.get("tech", "")) + " " + l["quiz"]["q"] + " " + " ".join(x["title"].replace("*", "") for x in l.get("sources", []))})
     for r in resources:
         entries.append({"t": r["title"], "u": f"resources/{r['slug']}/", "k": "Resource", "d": r["intro"], "x": plain(r["body"])})
+    entries.append({"t": cc["title"], "u": "practice/citation-check/", "k": "Practice", "d": cc["intro"], "x": "fake citation hallucination citator overruled misquote exercise"})
+    entries.append({"t": dg["title"], "u": "practice/can-i-use-ai/", "k": "Practice", "d": dg["intro"], "x": "confidentiality approved tool protective order court rules decision guide"})
     for g in terms:
         entries.append({"t": g["term"], "u": f"glossary/#{gloss_id(g['term'])}", "k": "Glossary", "d": g["def"], "x": ""})
     global SEARCH_INDEX
@@ -747,7 +840,7 @@ def course_js(course):
 
 def asset_version():
     h = hashlib.sha1()
-    for f in ("assets/site.css", "assets/app.js"):
+    for f in ("assets/site.css", "assets/app.js", "assets/practice.js", "src/practice.json"):
         p = os.path.join(ROOT, f)
         if os.path.exists(p):
             h.update(open(p, "rb").read())

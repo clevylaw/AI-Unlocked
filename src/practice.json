@@ -1,0 +1,86 @@
+{
+  "citation_check": {
+    "title": "Spot the fake citation",
+    "intro": "An AI tool drafted part of a brief. Check each of its five citations against the case library, the way you would in real work.",
+    "desc": "A hands-on exercise: check five AI-drafted citations against a case library and citator, and find the made-up case, the misquote and the overruled case.",
+    "note": "Everything here is made up: the State of Westbrook, its courts, the cases and the parties. Nothing on this page is real law.",
+    "brief_title": "Draft memorandum in support of plaintiff's motion (AI-drafted)",
+    "brief": [
+      "Plaintiff Dana Harlow stored her family's records in a unit at Brightwater Storage. A roof leak that Brightwater had known about for months destroyed them. Brightwater relies on clause 9 of its rental agreement, which limits its liability to $500.",
+      "A limitation clause in a consumer storage contract is enforceable only if the clause is clear and the customer had a real chance to read it before signing. {1} Westbrook courts apply this rule strictly to consumer storage contracts. {2}",
+      "A storage company also owes its customers a duty to inspect every unit for leaks at least once a month. {3} As the court explained in Vance, \"a storage operator must be held liable for any damage caused by conditions on its property.\" {4}",
+      "Finally, clause 9 is printed in ordinary type, not bold type, so it is unenforceable for that reason alone. {5}"
+    ],
+    "citations": [
+      {"cite": "Marsh v. Delacroix Holdings, 214 Westbrook 3d 88, 95 (2019)", "answer": "ok",
+       "why": "The library has this case. The passage at page 95 says exactly what the brief says, and the citator shows it is good law."},
+      {"cite": "Penrose v. Atwater Logistics, 198 Westbrook 3d 412, 418 (2016)", "answer": "fake",
+       "why": "There is no case by that name. The citation points to Penrose v. Atwater County, a zoning case. AI tools often mix a real citation with a made-up case name, so check the name and the citation together."},
+      {"cite": "Okafor v. Linden Mutual Ins. Co., 221 Westbrook 3d 17, 24 (2021)", "answer": "wrong_point",
+       "why": "The case is real, but it is about an insurer suing in its customer's place. It says nothing about monthly leak inspections. A real case cited for a point it does not make is one of the most common AI errors."},
+      {"cite": "Vance v. Kettle Creek Co., 205 Westbrook 3d 233, 240 (2017)", "answer": "misquote",
+       "why": "The court said a storage operator \"may be held liable\" for conditions \"it knew about and failed to repair.\" The brief turned \"may\" into \"must\" and dropped the limit. Compare every quote word for word."},
+      {"cite": "Hollis v. Greer, 176 Westbrook 3d 9, 12 (2011)", "answer": "bad_law",
+       "why": "Hollis did say this, but the citator shows Marsh v. Delacroix Holdings overruled it in 2019. Always run every case through a citator before you rely on it."}
+    ],
+    "choices": [
+      {"id": "ok", "label": "Checks out"},
+      {"id": "fake", "label": "The case does not exist"},
+      {"id": "wrong_point", "label": "The case does not say that"},
+      {"id": "misquote", "label": "The quote is wrong"},
+      {"id": "bad_law", "label": "No longer good law"}
+    ],
+    "library": [
+      {"name": "Hollis v. Greer", "cite": "176 Westbrook 3d 9 (Westbrook Sup. Ct. 2011)", "page": "12",
+       "text": "A limitation clause that is not printed in bold type is unenforceable.",
+       "status": "Overruled by Marsh v. Delacroix Holdings, 214 Westbrook 3d 88 (2019).", "warn": true},
+      {"name": "Marsh v. Delacroix Holdings", "cite": "214 Westbrook 3d 88 (Westbrook Sup. Ct. 2019)", "page": "95",
+       "text": "A limitation clause in a consumer storage contract is enforceable only if the clause is clear and the customer had a real chance to read it before signing. We reject the bold-type rule of Hollis v. Greer and overrule that decision.",
+       "status": "Good law. Cited by 41 later decisions.", "warn": false},
+      {"name": "Okafor v. Linden Mutual Ins. Co.", "cite": "221 Westbrook 3d 17 (Westbrook Ct. App. 2021)", "page": "24",
+       "text": "An insurer that pays its customer's claim may sue the party that caused the loss, in the customer's place.",
+       "status": "Good law.", "warn": false},
+      {"name": "Penrose v. Atwater County", "cite": "198 Westbrook 3d 412 (Westbrook Ct. App. 2016)", "page": "418",
+       "text": "The county's zoning board did not give proper notice before it rezoned the parcel, so the rezoning is void.",
+       "status": "Good law.", "warn": false},
+      {"name": "Vance v. Kettle Creek Co.", "cite": "205 Westbrook 3d 233 (Westbrook Ct. App. 2017)", "page": "240",
+       "text": "A storage operator may be held liable for damage caused by conditions on its property that it knew about and failed to repair.",
+       "status": "Good law.", "warn": false}
+    ]
+  },
+  "decision_guide": {
+    "title": "Can I use AI for this?",
+    "intro": "Answer up to six questions about a task you have in mind. You get a yes, a not yet or a no, with the reasons and the steps to take.",
+    "desc": "An interactive guide that checks a planned use of AI against confidentiality, tool approval, court rules and review, and lists the steps to take.",
+    "note": "This guide is general education, not legal advice. Your state's rules, your court's rules and your employer's policy control.",
+    "questions": [
+      {"id": "info", "q": "What information will go into the tool?", "opts": [
+        {"v": "public", "label": "Only public or made-up information"},
+        {"v": "client", "label": "Confidential client information"},
+        {"v": "privileged", "label": "Privileged communications or work product"},
+        {"v": "restricted", "label": "Documents under a protective order, sealing order or confidentiality agreement"}]},
+      {"id": "tool", "q": "Which tool will you use?", "opts": [
+        {"v": "approved", "label": "A tool my employer approved for client information"},
+        {"v": "business", "label": "A business plan my employer has not approved"},
+        {"v": "consumer", "label": "A free or personal account"},
+        {"v": "unsure", "label": "I'm not sure"}]},
+      {"id": "retention", "q": "Does the tool keep, train on or share what you type?", "when": "info!=public", "opts": [
+        {"v": "no", "label": "No. Its contract says it does not train on or share our data."},
+        {"v": "yes", "label": "Yes, or it might"},
+        {"v": "unknown", "label": "I don't know"}]},
+      {"id": "output", "q": "Where will the result go?", "opts": [
+        {"v": "internal", "label": "Only my own notes or an internal draft"},
+        {"v": "client", "label": "To a client or a prospective client"},
+        {"v": "court", "label": "To a court or the other side"},
+        {"v": "decision", "label": "Into a decision about a person, such as hiring, credit or benefits"}]},
+      {"id": "courtrules", "q": "Have you checked the court's local rules and the judge's standing orders on AI?", "when": "output==court", "opts": [
+        {"v": "none", "label": "Yes, and no AI rule applies"},
+        {"v": "applies", "label": "Yes, and a disclosure or certification rule applies"},
+        {"v": "notyet", "label": "Not yet"}]},
+      {"id": "checker", "q": "Who will check the result before anyone relies on it?", "opts": [
+        {"v": "me", "label": "I will check every fact and authority against the sources"},
+        {"v": "other", "label": "Someone else will check it"},
+        {"v": "none", "label": "No one yet"}]}
+    ]
+  }
+}
