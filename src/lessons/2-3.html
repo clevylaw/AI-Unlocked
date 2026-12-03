@@ -1,38 +1,50 @@
 <!--
 {
-  "slug": "copyright-and-deepfakes",
-  "title": "Copyright, deepfakes and scams",
-  "intro": "Courts are still working out who owns what AI makes and what AI companies may train on. Fake voices and videos add new risks.",
+  "slug": "supervising-ai-use",
+  "title": "Supervising AI use on a legal team",
+  "intro": "Lawyers answer for how the people who work with them use AI. Paralegals and staff work under those rules and have duties of their own.",
   "tryIt": {
     "tool": "ChatGPT, Claude or Gemini",
-    "prompt": "Someone in my office got a voice message that sounds like our managing partner, asking for an urgent wire transfer to a new account. Give me a short checklist to decide whether it might be a scam using an AI copy of a voice, and the steps to take before any money moves."
+    "prompt": "I supervise two paralegals and a legal assistant at a made-up 12-person law firm. Write a one-page checklist I can use in a 20-minute training on using AI with client work. Cover approved tools, what may not go into a tool, how to check AI output, and when to ask me first. Use plain English."
   },
   "quiz": {
-    "q": "In Thaler v. Perlmutter (2025), what did the federal appeals court decide?",
+    "q": "A paralegal used an unapproved chatbot to sum up a client's medical records. Under the ethics rules, who can be responsible?",
     "opts": [
-      "AI companies may train on any work without permission",
-      "An AI system cannot be a work's author under U.S. law",
-      "A person who writes a prompt owns everything AI makes",
-      "AI-made works are protected for a shorter time"
+      "Only the paralegal, because the paralegal chose the tool",
+      "No one, because the chatbot wrote the summary",
+      "The supervising lawyer, and the firm's managing lawyers if they had no reasonable AI policy",
+      "Only the company that makes the chatbot"
     ],
-    "correct": 1,
-    "feedback": "The court held that the Copyright Act requires a human author, so an AI system cannot be listed as the author. It did not decide how much human input is enough for protection."
+    "correct": 2,
+    "feedback": "Supervising lawyers must make reasonable efforts to make sure the people they supervise follow the rules. Lawyers who manage a firm must have reasonable policies in place, including for AI."
   },
-  "tech": "In <em>Thomson Reuters v. Ross Intelligence</em>, the courts found that 2,243 Westlaw headnotes were original enough for copyright and that Ross's copying was not fair use, mainly because Ross was building a competing product for the same purpose. The Third Circuit affirmed in September 2026. The case involved a search tool that did not generate new text, so its reach to generative AI training is debated. Many other cases against AI companies are still in progress, and some have reached different results on fair use. Check the current state of the law in your jurisdiction before you advise anyone.",
+  "tech": "Many firms back up their AI policy with technology. Single sign-on lets people use only the firm's approved AI accounts. Firm devices can block AI sites that are not approved. Data loss prevention tools can warn when someone pastes client information into a website. Audit logs show who used which tool on which matter. These help, but they do not replace training and a person checking the work.",
+  "checklist": [
+    "Write down which AI tools are approved and what information may go into each one.",
+    "Train everyone who uses AI, including staff and new hires, and repeat the training when the tools change.",
+    "Decide who checks AI-assisted work before it goes to a client, a court or the other side.",
+    "Ask outside vendors, such as e-discovery and translation services, whether and how they use AI on your matters.",
+    "Paralegals and staff: use only approved tools, and ask your supervising lawyer when you are not sure.",
+    "Keep a short record of how AI was used on each matter."
+  ],
   "sources": [
-    {"title": "*Thaler v. Perlmutter*, No. 23-5233 (D.C. Cir. Mar. 18, 2025)", "url": "https://media.cadc.uscourts.gov/opinions/docs/2025/03/23-5233.pdf"},
-    {"title": "*Thomson Reuters Enter. Ctr. GmbH v. Ross Intelligence Inc.*, No. 1:20-cv-613-SB, mem. op. (D. Del. Feb. 11, 2025)", "url": "https://www.ded.uscourts.gov/sites/ded/files/opinions/20-613_5.pdf"},
-    {"title": "*Thaler v. Perlmutter*, No. 25-449 (U.S. Mar. 2, 2026) (certiorari denied)", "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-449.html"},
-    {"title": "*Thomson Reuters Enter. Ctr. GmbH v. Ross Intelligence Inc.*, No. 25-2153 (3d Cir. Sept. 29, 2026)", "url": "https://www2.ca3.uscourts.gov/opinarch/252153p.pdf"}
+    {"title": "ABA Comm. on Ethics & Pro. Resp., Formal Op. 512, *Generative Artificial Intelligence Tools* (July 29, 2024) (supervisory responsibilities under Model Rules 5.1 and 5.3)", "url": "https://www.americanbar.org/content/dam/aba/administrative/professional_responsibility/ethics-opinions/aba-formal-opinion-512.pdf"},
+    {"title": "Fla. Bar Ethics Op. 24-1 (Jan. 19, 2024) (oversight of generative AI)", "url": "https://www.floridabar.org/etopinions/opinion-24-1/"},
+    {"title": "NALA, *Code of Ethics and Professional Responsibility* (rev. 2023), Canons 1, 3, 4 and 7", "url": "https://nala.org/wp-content/uploads/2022/04/NALA-Code-of-Ethics-and-Professional-Responsibility_Final_022523.pdf"},
+    {"title": "U.S. Senate Comm. on the Judiciary, *Grassley Releases Judges' Responses Owning Up to AI Use* (Oct. 2025)", "url": "https://www.judiciary.senate.gov/press/rep/releases/grassley-releases-judges-responses-owning-up-to-ai-use-calls-for-continued-oversight-and-regulation"}
   ]
 }
 -->
-<h2>Who owns what AI makes</h2>
-<p>In the United States, copyright protects work made by people. In March 2025, a federal appeals court said so plainly in <em>Thaler v. Perlmutter</em>.[[1]] An AI system cannot be the author of a work under the Copyright Act. In March 2026, the U.S. Supreme Court declined to hear the case, so that ruling stands.[[3]] The court did not decide how much a person must add to an AI-made work for it to be protected. Other countries have their own rules.</p>
-<h2>What AI companies may train on</h2>
-<p>Many lawsuits ask whether AI companies may train their systems on other people's work without permission. One early ruling came from inside the legal world. In February 2025, a federal judge in Delaware ruled in <em>Thomson Reuters v. Ross Intelligence</em>. Ross had used Westlaw headnotes, the short case summaries Westlaw editors write, to build a competing legal research tool. The judge rejected Ross's fair use defense, which allows some uses of copyrighted work without permission.[[2]] In September 2026, the federal appeals court for that region agreed.[[4]] It noted that Ross's tool found cases but did not write new text, so the ruling may not settle cases about chatbots. Other cases are still being decided, so the law here is unsettled.</p>
-<h2>Deepfakes and scams</h2>
-<p>AI can copy someone's voice from a short recording. Law firms handle client money and wire transfers, which makes them targets. A caller might sound exactly like a partner or a client.</p>
-<div class="callout"><p class="label">Protect client money</p><p>Never move money because of a call, voice message or email alone. Confirm by calling back on a number you already have on file. Use a second person to approve any change to payment details.</p></div>
-<h2>Say when you used AI</h2>
-<p>Many courts, schools and employers now have rules about using AI and saying when you did. Check the rules that apply to you before you use it for coursework, a court filing or client work.</p>
+<h2>The task</h2>
+<p>In most legal offices, AI is used by many people, not only the lawyer who signs the work. Associates draft with it. Paralegals use it to sum up records and build timelines. Assistants use it for letters and scheduling. Outside vendors may use it for document review or translation. Someone has to set the rules and check the results.</p>
+<h2>The rules</h2>
+<p>The ethics rules make lawyers responsible for the people who help them. ABA Formal Opinion 512 applies those rules to AI. Lawyers who manage a firm must set clear policies on how AI may be used. Lawyers who supervise others must make reasonable efforts to make sure those lawyers and staff follow their professional duties. That includes training on how to use AI safely.[[1]]</p>
+<p>Florida's Opinion 24-1 says a lawyer should treat AI much like a nonlawyer assistant. The lawyer needs policies to make sure the AI's use fits the lawyer's own duties, and the lawyer stays responsible for the work.[[2]]</p>
+<p>Paralegals have duties of their own. Under the NALA code, a paralegal may do any task a lawyer properly delegates and supervises, as long as the lawyer stays responsible for the work. A paralegal must not give legal advice or replace the lawyer's legal judgment, and must protect client confidences.[[3]] Those duties apply whether the work is done by hand or with AI.</p>
+<h2>How it goes wrong</h2>
+<ul>
+<li><strong>Unapproved tools.</strong> A staff member pastes client records into a free chatbot because nobody said not to.</li>
+<li><strong>No review step.</strong> An AI draft goes out because each person assumed someone else checked it.</li>
+<li><strong>Hidden vendor use.</strong> A vendor runs your documents through an AI tool your firm never reviewed.</li>
+</ul>
+<div class="example case"><p class="case-name" data-say="Two federal judges' chambers, 2025.">Two federal judges' chambers (2025)<sup class="ref"><a href="#src-4" aria-label="Source 4">4</a></sup></p><p>In 2025, orders from two federal judges contained made-up quotes and other errors. Both judges said someone on their staff, an intern in one case and a law clerk in the other, had used AI. Both added review steps afterward. The same thing can happen in any office where AI use is not supervised.</p></div>

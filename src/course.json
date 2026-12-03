@@ -2,68 +2,18 @@
   "modules": [
     {
       "id": 1,
-      "slug": "what-is-ai",
+      "slug": "foundations",
       "icon": "bulb",
       "color": "violet",
-      "level": "Beginner",
-      "title": "What AI is",
-      "desc": "What artificial intelligence is, how it learns, and where lawyers already meet it.",
+      "level": "Start here",
+      "title": "AI foundations for legal work",
+      "desc": "What AI is, how it learns, what generative AI and chatbots do, and why they get things wrong. The base for everything else.",
       "recap": [
         "AI is software that learns patterns from examples. Nobody writes all its rules by hand.",
         "Courts have accepted some AI for years, such as technology-assisted review in e-discovery.",
-        "AI has no duties and cannot be disciplined. The lawyer stays responsible for the work."
-      ],
-      "scenario": {
-        "q": "Your firm's e-discovery vendor says it \"uses AI\" to rank documents. Which question best tells you whether you can rely on it?",
-        "opts": [
-          "Is it the newest kind of AI on the market?",
-          "How was its accuracy tested on our own documents?",
-          "Does it use the same model as the big public chatbots?",
-          "How many large firms have already bought this same tool?"
-        ],
-        "correct": 1,
-        "feedback": "What matters is how the tool learned from this matter's documents and how its results were checked. Testing on a sample is how courts and parties judge review tools."
-      }
-    },
-    {
-      "id": 2,
-      "slug": "generative-ai",
-      "icon": "sparkles",
-      "color": "magenta",
-      "level": "Beginner",
-      "title": "Generative AI",
-      "desc": "AI that drafts, sums up and makes pictures and voices. What it means for evidence, copyright and fraud.",
-      "recap": [
-        "Generative AI makes new text, pictures, sound and video. Check every draft before you use it.",
-        "AI can make fake photos, voices and videos that look real. Ask where any file came from before relying on it.",
-        "Courts are still deciding who owns AI-made work and what AI may train on.",
-        "Confirm any change to payment details by calling a number you already have on file."
-      ],
-      "scenario": {
-        "q": "A client sends you a video that appears to show the other driver admitting fault. What do you do before relying on it?",
-        "opts": [
-          "Use it, since it came to you directly from your own client",
-          "Ask a chatbot whether the video looks real or edited",
-          "Trace its source, get the original, consider an expert",
-          "Run it through a free online deepfake detection tool"
-        ],
-        "correct": 2,
-        "feedback": "AI can make realistic fake video. Where the file came from, the original file and, when the stakes are high, an expert are what count."
-      }
-    },
-    {
-      "id": 3,
-      "slug": "chatbots",
-      "icon": "chat",
-      "color": "berry",
-      "level": "Beginner",
-      "title": "Chatbots and AI models",
-      "desc": "How chatbots work, how to ask good legal questions, why they invent cases, and how to pick a tool.",
-      "recap": [
+        "Generative AI makes new text, pictures and sound. Check every draft before you use it.",
         "A language model writes by guessing the next word, so it can produce cases that sound real but are not.",
-        "Good prompts give your role, the place, the task and the format, and leave client details out.",
-        "Lawyers have been sanctioned for filing fake AI citations. Read every case you cite.",
-        "Legal research tools are better than general chatbots for finding authority, but they still make mistakes."
+        "AI has no duties and cannot be disciplined. You stay responsible for the work."
       ],
       "scenario": {
         "q": "Late at night, a chatbot gives you three cases that perfectly support a motion due in the morning. What do you do?",
@@ -78,93 +28,18 @@
       }
     },
     {
-      "id": 4,
-      "slug": "using-ai",
-      "icon": "wrench",
-      "color": "coral",
-      "level": "Practical",
-      "title": "AI in legal work",
-      "desc": "Using AI for legal writing, for law school and at a legal job, within the rules.",
-      "recap": [
-        "Let AI write a first draft, then check every fact and legal point and rewrite it in your own words.",
-        "In law school, follow your school's rules and use AI to test yourself, not to skip the reading.",
-        "At work, use only approved tools for client information, bill honestly and supervise others' AI use."
-      ],
-      "scenario": {
-        "q": "A senior associate asks you to paste a client's draft merger agreement into a free chatbot to sum it up. What do you do?",
-        "opts": [
-          "Use the firm's approved tool, or remove identifying details",
-          "Paste it in, since a senior associate asked you to",
-          "Paste it in, then delete the chat once you are done",
-          "Use your own paid personal chatbot account instead of a free one"
-        ],
-        "correct": 0,
-        "feedback": "Client documents belong only in tools approved for them. Deleting a chat afterward does not undo sharing it, and a personal account is not approved either."
-      }
-    },
-    {
-      "id": 5,
-      "slug": "safety-and-fairness",
-      "icon": "shield",
-      "color": "crimson",
-      "level": "Going further",
-      "title": "Fairness, privacy and legal jobs",
-      "desc": "Bias in AI used for bail, sentencing and hiring, what happens to what you type, and how legal jobs are changing.",
-      "recap": [
-        "AI can repeat unfair patterns. Courts and lawmakers have set limits on tools like risk scores and hiring screens.",
-        "AI chats may be saved, read or handed over. A court has held a client's own AI chats were not privileged.",
-        "Routine review and drafting are changing most. Judgment, advocacy and client care matter more."
-      ],
-      "scenario": {
-        "q": "Your client wrote notes about their case using a consumer chatbot, on their own. The other side asks for them in discovery. What is the main risk?",
-        "opts": [
-          "None, because chats about a case are privileged",
-          "Only the AI company could be asked to produce them",
-          "A court may find they are not privileged or work product",
-          "They are work product, since the client wrote them for the case"
-        ],
-        "correct": 2,
-        "feedback": "In Heppner, a federal judge held that a defendant's own AI chats were not privileged or work product. Warn clients early."
-      }
-    },
-    {
-      "id": 6,
-      "slug": "whats-next",
-      "icon": "compass",
-      "color": "plum",
-      "level": "Going further",
-      "title": "What's next in AI",
-      "desc": "AI agents that carry out tasks, AI that reads scans and transcribes speech, and how to keep up with the rules.",
-      "recap": [
-        "AI agents carry out tasks with many steps, so your duty to supervise covers their work.",
-        "AI can read scans and transcribe speech. Check recording laws and treat transcripts as drafts.",
-        "Keep up by knowing your bar's guidance, your courts' rules and your employer's policy."
-      ],
-      "scenario": {
-        "q": "An AI agent at your firm drafted a settlement offer and was about to email it to opposing counsel on its own. What safeguard was missing?",
-        "opts": [
-          "A person approving anything sent outside the firm",
-          "A more capable model that drafts with fewer errors",
-          "A longer prompt with clearer instructions about tone",
-          "A rule that the agent only works in business hours"
-        ],
-        "correct": 0,
-        "feedback": "Agents need firm limits. A person should approve anything sent outside the firm, filed or paid."
-      }
-    },
-    {
-      "id": 7,
+      "id": 2,
       "slug": "professional-duties",
       "icon": "shield",
       "color": "berry",
-      "level": "For legal professionals",
+      "level": "Core",
       "title": "Your professional duties",
-      "desc": "How the ethics rules on competence, confidentiality, privilege and candor to courts apply to AI, how to check AI research, and what to do when an error gets through.",
+      "desc": "How the ethics rules on competence, confidentiality, supervision and candor to courts apply to AI, and what to do when an AI error gets through.",
       "recap": [
         "ABA Formal Opinion 512 and state bar guidance apply the existing ethics rules to AI. Check your own state's rules.",
         "Get informed consent when required before putting client information into an AI tool, and read the tool's terms.",
+        "Lawyers must supervise how the people who work with them use AI. Paralegals and staff follow their supervising lawyer's rules.",
         "Check the court's local rules and the judge's standing orders on AI before every filing.",
-        "Find, read and check every authority yourself. Never ask the AI to check itself.",
         "If an AI error gets through, correct it, tell the client and keep notes that show how you checked the work."
       ],
       "scenario": {
@@ -180,18 +55,48 @@
       }
     },
     {
-      "id": 8,
+      "id": 3,
+      "slug": "doing-the-work",
+      "icon": "wrench",
+      "color": "coral",
+      "level": "Core",
+      "title": "Doing the work with AI",
+      "desc": "Asking good questions, legal research, drafting, document review and summaries, client communication and intake, and billing, done safely.",
+      "recap": [
+        "Good prompts give your role, the place, the task and the format, and leave client details out.",
+        "Find, read and check every authority yourself. Never ask the AI to check itself.",
+        "Let AI write a first draft, then check every fact and legal point and make it your own.",
+        "Check AI summaries and timelines against the source documents before anyone relies on them.",
+        "A person reviews anything AI drafts for a client or a prospective client before it goes out.",
+        "Bill only for time actually spent, and tell clients how AI costs are billed."
+      ],
+      "scenario": {
+        "q": "A senior associate asks you to paste a client's draft merger agreement into a free chatbot to sum it up. What do you do?",
+        "opts": [
+          "Use the firm's approved tool, or remove identifying details",
+          "Paste it in, since a senior associate asked you to",
+          "Paste it in, then delete the chat once you are done",
+          "Use your own paid personal chatbot account instead of a free one"
+        ],
+        "correct": 0,
+        "feedback": "Client documents belong only in tools approved for them. Deleting a chat afterward does not undo sharing it, and a personal account is not approved either."
+      }
+    },
+    {
+      "id": 4,
       "slug": "legal-tools-and-law",
       "icon": "compass",
       "color": "plum",
-      "level": "For legal professionals",
-      "title": "Legal AI tools and AI law",
-      "desc": "The main kinds of legal AI tools, how to choose one, the laws that regulate AI, and using AI in a solo or small practice.",
+      "level": "Core",
+      "title": "Tools, data and AI law",
+      "desc": "The main kinds of legal AI tools and models, how to choose one, what happens to your data, bias, copyright and deepfakes, and the laws that regulate AI.",
       "recap": [
         "Legal AI tools usually ground answers in real sources and often protect data better, but they still make mistakes.",
         "Choose a tool for a specific task, get data promises in the contract and test it on your own work.",
-        "The EU AI Act sorts AI by risk. U.S. rules come from existing laws, states, cities, courts and bars.",
-        "A solo lawyer or small firm has the same duties. Read the tool's data terms and write a short policy."
+        "AI chats may be saved, read or handed over. A court has held a client's own AI chats were not privileged.",
+        "AI can repeat unfair patterns. Courts and lawmakers have set limits on tools like risk scores and hiring screens.",
+        "Courts are still deciding who owns AI-made work and what AI may train on.",
+        "The EU AI Act sorts AI by risk. U.S. rules come from existing laws, states, cities, courts and bars."
       ],
       "scenario": {
         "q": "Your firm wants to buy a legal AI drafting tool. What should come first?",
@@ -206,17 +111,18 @@
       }
     },
     {
-      "id": 9,
+      "id": 5,
       "slug": "practice-areas",
       "icon": "compass",
       "color": "coral",
-      "level": "For legal professionals",
-      "title": "AI by practice area",
-      "desc": "How AI shows up in litigation, contracts and deals, in-house teams, evidence in court, the courts and legal aid, family, estate and immigration work, and criminal defense.",
+      "level": "Your practice",
+      "title": "AI by practice area and setting",
+      "desc": "How AI shows up in litigation, contracts and deals, in-house teams, solo and small practices, evidence in court, the courts and legal aid, family, estate and immigration work, and criminal defense.",
       "recap": [
         "Litigators can use AI for review, summaries and drafts, but must check every citation and quote and follow court rules on AI.",
         "Transactional lawyers can speed up contract review, but should check a sample by hand and decide the hard calls themselves.",
         "In-house teams use AI and also set the company's AI rules, including for high-risk uses such as hiring.",
+        "A solo lawyer or small firm has the same duties. Read the tool's data terms and write a short policy.",
         "AI evidence must still be shown to be real and reliable. Keep original files, and challenge suspected fakes with a basis.",
         "Courts are writing their own AI rules, and people without lawyers use AI too. Check every case and rule an AI gives against official sources.",
         "Family, estate and immigration work involves very personal information. Check translations, signing rules and capacity yourself.",
@@ -235,13 +141,40 @@
       }
     },
     {
-      "id": 10,
+      "id": 6,
+      "slug": "career-and-future",
+      "icon": "sparkles",
+      "color": "magenta",
+      "level": "Going further",
+      "title": "Your career and what's next",
+      "desc": "How legal jobs are changing, AI agents, AI that reads scans and transcribes speech, keeping up with the rules, and AI in law school.",
+      "recap": [
+        "Routine review and drafting are changing most. Judgment, advocacy and client care matter more.",
+        "AI agents carry out tasks with many steps, so your duty to supervise covers their work.",
+        "AI can read scans and transcribe speech. Check recording laws and treat transcripts as drafts.",
+        "Keep up by knowing your bar's guidance, your courts' rules and your employer's policy.",
+        "In law school, follow your school's rules and use AI to test yourself, not to skip the reading."
+      ],
+      "scenario": {
+        "q": "An AI agent at your firm drafted a settlement offer and was about to email it to opposing counsel on its own. What safeguard was missing?",
+        "opts": [
+          "A person approving anything sent outside the firm",
+          "A more capable model that drafts with fewer errors",
+          "A longer prompt with clearer instructions about tone",
+          "A rule that the agent only works in business hours"
+        ],
+        "correct": 0,
+        "feedback": "Agents need firm limits. A person should approve anything sent outside the firm, filed or paid."
+      }
+    },
+    {
+      "id": 7,
       "slug": "how-ai-works-inside",
       "icon": "code",
       "color": "violet",
-      "level": "Technical",
+      "level": "Technical (optional)",
       "title": "How AI works inside",
-      "desc": "An extra module for technical readers and legal technologists. Covers tokens, training, how legal AI tools are built, agents and testing, and connecting AI to your firm's systems.",
+      "desc": "An optional module for technical readers and legal technologists. Covers how AI makes pictures and video, tokens, training, how legal AI tools are built, agents and testing, and connecting AI to your firm's systems.",
       "recap": [
         "Models read and write tokens, only see what fits in the context window, and pick each token by chance.",
         "Training gives a model knowledge up to a cutoff date. Feedback training makes it helpful, and sometimes too eager to answer.",
@@ -333,20 +266,20 @@
         "1-1",
         "1-2",
         "1-3",
-        "2-1",
-        "2-3",
+        "1-4",
+        "4-6",
+        "1-5",
         "3-1",
-        "3-2",
-        "3-3",
-        "3-4",
-        "4-1",
+        "1-6",
         "4-3",
-        "5-2",
-        "7-1",
-        "7-2",
-        "7-3",
-        "7-4",
-        "8-1"
+        "3-3",
+        "3-6",
+        "4-4",
+        "2-1",
+        "2-2",
+        "2-4",
+        "3-2",
+        "4-1"
       ]
     },
     "everyday": {
@@ -354,20 +287,20 @@
       "summary": "For law students. Using AI to study within your school's rules, avoiding fake citations, and the duties you will have in practice.",
       "steps": [
         "1-3",
+        "1-5",
         "3-1",
-        "3-2",
+        "1-6",
+        "6-5",
         "3-3",
-        "4-2",
-        "4-1",
-        "2-3",
-        "5-1",
-        "5-2",
-        "7-1",
-        "7-3",
-        "7-4",
-        "5-3",
-        "9-5",
-        "6-3"
+        "4-6",
+        "4-5",
+        "4-4",
+        "2-1",
+        "2-4",
+        "3-2",
+        "6-1",
+        "5-6",
+        "6-4"
       ]
     },
     "work": {
@@ -375,30 +308,33 @@
       "summary": "For lawyers, paralegals and legal staff. Your duties, client confidentiality, courts' AI rules, checking research, your practice area and choosing tools.",
       "steps": [
         "1-3",
+        "1-5",
         "3-1",
+        "1-6",
+        "2-1",
+        "2-2",
+        "2-3",
+        "2-4",
         "3-2",
+        "2-5",
         "3-3",
-        "7-1",
-        "7-2",
-        "7-3",
-        "7-4",
-        "7-5",
-        "4-1",
-        "4-3",
+        "3-4",
+        "3-5",
+        "3-6",
+        "4-4",
+        "5-1",
+        "5-5",
         "5-2",
-        "9-1",
-        "9-4",
-        "9-2",
-        "9-3",
-        "9-5",
-        "9-6",
-        "9-7",
-        "8-1",
-        "8-2",
-        "8-4",
-        "6-1",
-        "10-5",
-        "8-3"
+        "5-3",
+        "5-6",
+        "5-7",
+        "5-8",
+        "4-1",
+        "4-2",
+        "5-4",
+        "6-2",
+        "7-6",
+        "4-7"
       ]
     },
     "builder": {
@@ -406,22 +342,22 @@
       "summary": "For legal technologists and technical learners. How models and legal AI tools are built, tested and chosen, and the laws that regulate AI.",
       "steps": [
         "1-3",
-        "3-1",
-        "10-1",
-        "10-2",
-        "3-4",
-        "3-2",
-        "10-3",
-        "8-1",
-        "8-2",
-        "9-3",
-        "6-1",
-        "10-4",
-        "10-5",
-        "3-3",
+        "1-5",
         "7-2",
-        "8-3",
-        "5-1"
+        "7-3",
+        "4-3",
+        "3-1",
+        "7-4",
+        "4-1",
+        "4-2",
+        "5-3",
+        "6-2",
+        "7-5",
+        "7-6",
+        "1-6",
+        "2-2",
+        "4-7",
+        "4-5"
       ]
     }
   },
@@ -757,74 +693,137 @@
       "guide-to-ai-adoption-by-law-firms",
       "ai-for-lawyers"
     ],
-    "3-3": [
+    "1-6": [
       "managing-ai-hallucinations"
     ],
-    "4-1": [
-      "ai-for-lawyers"
-    ],
-    "4-3": [
-      "ai-client-value",
-      "guide-to-ai-adoption-by-law-firms"
-    ],
-    "5-3": [
-      "ai-and-human-judgement"
-    ],
-    "6-1": [
-      "ai-agents-for-lawyers",
-      "ai-agents-and-data-handling"
-    ],
-    "6-3": [
-      "a-guide-to-legal-tech-resources"
-    ],
-    "7-1": [
+    "2-1": [
       "ai-governance-guide",
       "addressing-ai-concerns"
     ],
-    "7-2": [
+    "2-2": [
       "contracting-with-ai-vendors"
     ],
-    "7-3": [
+    "2-3": [
+      "ai-governance-guide",
+      "guide-to-ai-adoption-by-law-firms"
+    ],
+    "2-4": [
       "ai-in-the-courtroom"
     ],
-    "7-4": [
+    "2-5": [
       "managing-ai-hallucinations"
     ],
-    "7-5": [
+    "3-2": [
       "managing-ai-hallucinations"
     ],
-    "8-1": [
+    "3-3": [
+      "ai-for-lawyers"
+    ],
+    "3-4": [
+      "ai-in-litigation-practice"
+    ],
+    "3-5": [
+      "ai-client-value",
+      "ai-agents-and-data-handling"
+    ],
+    "3-6": [
+      "ai-client-value",
+      "guide-to-ai-adoption-by-law-firms"
+    ],
+    "4-1": [
       "a-guide-to-legal-tech-resources",
       "ai-for-lawyers"
     ],
-    "8-2": [
+    "4-2": [
       "contracting-with-ai-vendors",
       "a-guide-to-ai-implementation"
     ],
-    "8-3": [
+    "4-7": [
       "ai-governance-guide"
     ],
-    "8-4": [
-      "guide-to-ai-adoption-by-law-firms",
-      "contracting-with-ai-vendors"
-    ],
-    "9-1": [
+    "5-1": [
       "ai-in-litigation-practice",
       "ai-in-the-courtroom"
     ],
-    "9-3": [
+    "5-3": [
       "ai-governance-guide",
       "contracting-with-ai-vendors"
     ],
-    "9-4": [
+    "5-4": [
+      "guide-to-ai-adoption-by-law-firms",
+      "contracting-with-ai-vendors"
+    ],
+    "5-5": [
       "ai-in-the-courtroom",
       "ai-in-litigation-practice"
     ],
-    "10-4": [
+    "6-1": [
+      "ai-and-human-judgement"
+    ],
+    "6-2": [
+      "ai-agents-for-lawyers",
+      "ai-agents-and-data-handling"
+    ],
+    "6-4": [
+      "a-guide-to-legal-tech-resources"
+    ],
+    "7-5": [
       "ai-agents-for-lawyers"
     ],
-    "10-5": [
+    "7-6": [
       "ai-agents-and-data-handling"
     ]
+  },
+  "layout_history": {
+    "2": {
+      "1-1": "ai-in-legal-work",
+      "1-2": "how-ai-learns",
+      "1-3": "types-of-ai",
+      "2-1": "what-generative-ai-makes",
+      "3-1": "how-chatbots-work",
+      "3-3": "when-chatbots-get-it-wrong",
+      "7-1": "duties-when-using-ai",
+      "7-2": "confidentiality-and-privilege",
+      "7-3": "courts-and-ai",
+      "7-5": "when-ai-work-goes-wrong",
+      "3-2": "asking-good-questions",
+      "7-4": "checking-ai-legal-research",
+      "4-1": "ai-for-legal-writing",
+      "4-3": "billing-and-fees",
+      "8-1": "legal-ai-tools",
+      "8-2": "choosing-a-legal-ai-tool",
+      "3-4": "choosing-an-ai-model",
+      "5-2": "your-privacy",
+      "5-1": "when-ai-is-unfair",
+      "2-3": "copyright-and-deepfakes",
+      "8-3": "laws-that-regulate-ai",
+      "9-1": "ai-in-litigation",
+      "9-2": "ai-in-contracts-and-deals",
+      "9-3": "ai-in-house",
+      "8-4": "ai-in-a-small-practice",
+      "9-4": "ai-evidence-in-court",
+      "9-5": "ai-in-courts-and-self-help",
+      "9-6": "ai-in-family-estate-and-immigration",
+      "9-7": "ai-in-criminal-defense",
+      "5-3": "ai-and-legal-jobs",
+      "6-1": "ai-agents",
+      "6-2": "ai-that-sees-and-hears",
+      "6-3": "keeping-up",
+      "4-2": "ai-for-law-school",
+      "2-2": "how-ai-makes-pictures",
+      "10-1": "tokens-and-context",
+      "10-2": "how-models-are-trained",
+      "10-3": "building-with-ai",
+      "10-4": "agents-tools-and-testing",
+      "10-5": "mcp-servers"
+    }
+  },
+  "module_redirects": {
+    "what-is-ai": "foundations",
+    "generative-ai": "foundations",
+    "chatbots": "foundations",
+    "using-ai": "doing-the-work",
+    "safety-and-fairness": "legal-tools-and-law",
+    "whats-next": "career-and-future"
   }
 }

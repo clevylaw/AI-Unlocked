@@ -1,41 +1,44 @@
 <!--
 {
-  "slug": "ai-for-law-school",
-  "title": "AI for law school and study",
-  "intro": "You can use AI to quiz yourself and explain rules at any hour. Used well, it helps you learn the law instead of skipping the learning.",
+  "slug": "choosing-a-legal-ai-tool",
+  "title": "Choosing a legal AI tool",
+  "intro": "Before a firm, court or legal department adopts an AI tool, asking the right questions and running a small trial show whether it fits.",
   "tryIt": {
     "tool": "ChatGPT, Claude or Gemini",
-    "prompt": "Quiz me on the elements of negligence. Ask me 5 short questions, one at a time, using made-up fact patterns. Wait for my answer each time, then tell me if I'm right and why."
+    "prompt": "Help me plan a four-week trial of a legal AI drafting tool at a small law firm. Include who should take part, what made-up or approved test documents to use, how to measure accuracy and time saved, and what would make us decide not to buy it."
   },
   "quiz": {
-    "q": "What does \"teach it back\" mean?",
+    "q": "What is the best way to judge whether a legal AI tool is accurate enough for your work?",
     "opts": [
-      "Having the AI write your outline, then studying it",
-      "Explaining a rule yourself and asking the AI to find gaps",
-      "Reading AI case summaries in place of the cases",
-      "Asking the AI to explain the same rule to you twice"
+      "Read the vendor's published accuracy figures",
+      "Count how many large firms already use it",
+      "Test it on your own tasks with known answers",
+      "Ask the tool to rate its own accuracy"
     ],
-    "correct": 1,
-    "feedback": "When you explain a rule yourself, you find out what you don't understand yet. The AI then points out the gaps, and you check them against your casebook."
+    "correct": 2,
+    "feedback": "Your own test on your own kind of work is the best evidence. Vendor claims and popularity are a starting point, not proof."
   },
-  "tech": "Study tools that answer from your own files cut your uploads into short passages. They turn each passage into numbers that capture its meaning, called <strong>embeddings</strong>. When you ask a question, they find the closest passages and answer from them, with links back to the source. That is why they make up less about your material. Research supports two study methods most strongly. One is <strong>retrieval practice</strong>, which means being quizzed instead of rereading. The other is <strong>spaced repetition</strong>, which means reviewing at growing gaps of time.",
+  "tech": "A simple test plan has four parts. First, pick 30 to 50 tasks that look like your real work, such as research questions or contracts to review, where experienced lawyers already know the right answer. Second, run them through the tool and record every answer. Third, have lawyers grade the answers for accuracy and for errors that would cause harm. Fourth, repeat the test after major updates. Include the time spent checking when you measure time saved.",
   "sources": [
-    {"title": "John Dunlosky et al., *Improving Students' Learning With Effective Learning Techniques*, 14 Psychol. Sci. Pub. Int. 4 (2013)", "url": "https://doi.org/10.1177/1529100612453266"},
-    {"title": "Google, *NotebookLM Is Now Gemini Notebook* (July 16, 2026)", "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/"}
+    {"title": "Nat'l Inst. of Standards & Tech., *Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile*, NIST AI 600-1 (July 2024)", "url": "https://doi.org/10.6028/NIST.AI.600-1"},
+    {"title": "Varun Magesh et al., *Hallucination-Free? Assessing the Reliability of Leading AI Legal Research Tools*, 22 J. Empirical Legal Stud. 216 (2025)", "url": "https://doi.org/10.1111/jels.12413"}
   ]
 }
 -->
-<h2>Check your school's rules first</h2>
-<p>Law schools and professors set their own rules on AI. Some allow it for study but ban it on exams and graded writing. Some require you to say when you used it. Breaking these rules can be an honor code violation, which can follow you into the bar's character and fitness review. Read your school's policy and each syllabus.</p>
-<h2>Good ways to study with AI</h2>
+<h2>Start with the problem</h2>
+<p>Pick one task that takes a lot of time and has a clear right answer, such as first-pass contract review or summing up deposition transcripts. A tool bought without a specific task is hard to test and easy to leave unused.</p>
+<h2>Questions to ask the vendor</h2>
 <ul>
-<li><strong>Explain a rule at your level.</strong> Say what you already know and what confuses you.</li>
-<li><strong>Teach it back.</strong> Explain a rule in your own words, then ask the AI to point out mistakes and gaps.</li>
-<li><strong>Practice with hypotheticals.</strong> Ask for short made-up fact patterns and test yourself.</li>
-<li><strong>Turn your own notes into flash cards</strong> or a quiz.</li>
+<li><strong>Data.</strong> Do you train on our data? How long do you keep it? Where is it stored, and who can see it?</li>
+<li><strong>Security.</strong> What security checks and certifications do you have? What happens if there is a data breach?</li>
+<li><strong>Accuracy.</strong> How do you test accuracy? On what kinds of tasks? How often are citations wrong?</li>
+<li><strong>Sources.</strong> Where does the legal content come from, and how current is it?</li>
+<li><strong>Control.</strong> Can we limit who sees which matters? Can we export or delete our data?</li>
+<li><strong>Cost.</strong> How is it priced, and how will we explain any costs to clients?</li>
 </ul>
-<div class="example"><p class="label">Sample study prompt</p><p>"I'm a first-year student. I understand that a contract needs an offer and acceptance, but I'm confused about the mailbox rule. Explain it with one everyday example. Then ask me two questions to check I understand."</p></div>
-<h2>Where it can mislead you</h2>
-<p>AI can state a rule from the wrong state, mix up the majority and minority rules, or summarize a case wrongly. A case summary is not the case. Read the assigned cases and check AI explanations against your casebook, your professor's materials or a trusted study aid.</p>
-<h2>Study tools made for your own files</h2>
-<p>Some tools answer questions using only the documents you upload, such as your class notes. One example is Google's Gemini Notebook, which was called NotebookLM until July 2026. Only upload material you are allowed to share.</p>
+<div class="callout"><p class="label">Get it in writing</p><p>Put promises about data use and security in the contract. Involve whoever handles your IT security and your ethics or risk questions. The <em>Contracting with AI Vendors</em> guide under Further reading has sample clauses.</p></div>
+<h2>Run a small trial</h2>
+<p>Test the tool with a small group, using made-up documents or documents you are allowed to use. Compare its results with work by experienced people. Count the time spent checking its output as well as the time it saves. Decide ahead of time what would make you stop.</p>
+<p>Two outside sources help. The National Institute of Standards and Technology, a U.S. agency, publishes a free guide to the risks of generative AI and ways to manage them.[[1]] Independent testing has found that leading legal research tools still give false or misleading answers 17 to 33 percent of the time, so a vendor's own numbers are not enough.[[2]]</p>
+<h2>After you adopt it</h2>
+<p>Write a short policy on what the tool may and may not be used for. Train people on how to check its work. Review the policy as the tool and the rules change.</p>

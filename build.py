@@ -22,7 +22,7 @@ SITE_URL = "https://clevylaw.github.io/AI-Unlocked/"
 BASE_PATH = "/AI-Unlocked/"          # used only by 404.html, which can be served at any depth
 TAGLINE = "A free course on AI for legal work, in plain English"
 VOICE_ID, VOICE_NAME, TTS_MODEL = "harper_32", "Harper", "simba-3.5"
-REDIRECTS = {"ai-in-everyday-life": "ai-in-legal-work", "using-generative-ai-responsibly": "copyright-and-deepfakes", "ai-for-writing": "ai-for-legal-writing", "ai-for-learning": "ai-for-law-school", "ai-and-jobs": "ai-and-legal-jobs"}
+REDIRECTS = {"ai-in-everyday-life": "ai-in-legal-work", "using-generative-ai-responsibly": "copyright-and-deepfakes", "ai-for-writing": "ai-for-legal-writing", "ai-for-learning": "ai-for-law-school", "ai-and-jobs": "ai-and-legal-jobs", "ai-at-work": "billing-and-fees"}
 REVIEWED = "December 2026"  # shown on the home page and footer; update after each content review
 GENERATED = ["path", "certificate", "lessons", "modules", "tools", "models", "glossary", "about", "resources", "search"]
 
@@ -390,7 +390,13 @@ def lesson_page(course, l, flat, manifest):
     root = "../../"
     body, texts = add_read_ids(footnote_refs(resolve_links(l["body"], root, course)), 2)
     blocks = [{"t": sentence(l["title"])}, {"t": sentence(l["intro"])}] + [{"t": t} for t in texts]
-    tech_html = try_html = quiz_html = ""
+    tech_html = try_html = quiz_html = check_html = ""
+    if l.get("checklist"):
+        n = len(blocks)
+        blocks.append({"t": "Doing it safely. " + " ".join(sentence(clean(x)) for x in l["checklist"])})
+        check_html = (f'<section class="checklist" data-r="{n}" aria-labelledby="chk-h"><h2 id="chk-h">Doing it safely</h2>'
+                      f'<p class="checklist-note">A checklist you can print or copy.</p><ul>'
+                      + "".join(f'<li>{esc(x)}</li>' for x in l["checklist"]) + '</ul></section>')
     if l.get("tech"):
         n = len(blocks)
         blocks.append({"t": "A note for technical readers. " + clean(re.sub(r"<[^>]+>", "", html.unescape(l["tech"]))), "tech": 1})
@@ -450,6 +456,7 @@ def lesson_page(course, l, flat, manifest):
 <p class="path-strip" id="path-strip"></p>
 <script type="application/json" id="read-data">{read_json}</script>
 <article class="lesson-body">{body}</article>
+{check_html}
 {tech_html}
 {try_html}
 {quiz_html}
@@ -542,7 +549,7 @@ def build_pages(course):
     body = (f'<div class="actions" id="lessons-action" style="margin-bottom:28px"></div>'
             f'<div class="modules-grid">{"".join(module_card(m, root) for m in course["modules"])}</div>')
     out["lessons/"] = page("lessons/", key="lessons", title="Lessons", body=body,
-                           intro=f"{total_lessons} lessons in {len(course['modules'])} modules. Modules 1 to 6 build on each other. Module 7 is for technical readers. Modules 8 to 10 cover professional duties, legal tools, AI law and practice areas.",
+                           intro=f"{total_lessons} lessons in {len(course['modules'])} modules. Start with the foundations, then your duties and the everyday work. Module 5 covers practice areas and settings. Module 7 is optional, for technical readers.",
                            desc=f"All {total_lessons} lessons of {SITE_NAME}, a free course on AI for legal work, in plain English.")
 
     # Modules and reviews
@@ -730,7 +737,7 @@ def course_js(course):
         "modules": [{"id": m["id"], "slug": m["slug"], "title": m["title"], "color": m["color"], "level": m["level"],
                      "lessons": [{"slug": l["slug"], "title": l["title"], "time": l["time"], "quiz": l["quiz"]} for l in m["lessons"]], "scenario": m.get("scenario")}
                     for m in course["modules"]],
-        "paths": course["paths"], "questions": course["questions"],
+        "paths": course["paths"], "questions": course["questions"], "history": course.get("layout_history", {}),
     }
     data = _smart_data(data)
     return "window.COURSE = " + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n"
@@ -762,6 +769,15 @@ def main():
 <meta name="robots" content="noindex"><link rel="canonical" href="{SITE_URL}lessons/{new}/">
 <meta http-equiv="refresh" content="0; url=../{new}/"><script>location.replace("../{new}/" + location.hash)</script></head>
 <body><p>This lesson has moved to <a href="../{new}/">a new address</a>.</p></body></html>
+''')
+    # Module addresses that changed when the course was reordered around legal work (December 2026).
+    for old, new in course.get("module_redirects", {}).items():
+        for sub, depth in (("", "../"), ("review/", "../../")):
+            write(f"modules/{old}/{sub}index.html", f'''<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>This module has moved</title>
+<meta name="robots" content="noindex"><link rel="canonical" href="{SITE_URL}modules/{new}/{sub}">
+<meta http-equiv="refresh" content="0; url={depth}{new}/{sub}"><script>location.replace("{depth}{new}/{sub}" + location.hash)</script></head>
+<body><p>This module has moved to <a href="{depth}{new}/{sub}">a new address</a>.</p></body></html>
 ''')
     sitemap = "".join(f"<url><loc>{SITE_URL}{'' if rel == '' else rel}</loc></url>\n" for rel in sorted(pages) if rel not in ("404", "certificate/", "search/"))
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + sitemap + "</urlset>\n")

@@ -1,40 +1,39 @@
 <!--
 {
-  "slug": "ai-for-legal-writing",
-  "title": "AI for legal writing",
-  "intro": "AI can help you write faster and more clearly. The legal judgment, and the responsibility, stay with you.",
+  "slug": "legal-ai-tools",
+  "title": "Legal AI tools",
+  "intro": "Many AI tools are built for legal work. They fall into a few groups, and each has its own strengths and risks.",
   "tryIt": {
     "tool": "ChatGPT, Claude or Gemini",
-    "prompt": "Rewrite this paragraph so a client with no legal training can understand it, in under 100 words: \"The court's denial of defendant's motion for summary judgment means the matter will proceed to trial, absent settlement, as genuine disputes of material fact remain regarding the parties' respective obligations under the agreement.\""
+    "prompt": "I work in [your type of legal work, such as a small family law practice or a corporate legal department]. Which kinds of legal AI tools might help with my work, and what is one risk to check for each kind? Don't recommend specific products. Describe the kinds of tools instead."
   },
   "quiz": {
-    "q": "What is the safest way to use AI for a client letter?",
+    "q": "How do legal research AI tools usually differ from general chatbots?",
     "opts": [
-      "A paid chatbot account, sending the draft once it reads well",
-      "An approved tool, made-up names and your own fact check",
-      "Any tool, as long as you delete the chat afterward",
-      "Any tool, then ask the AI to confirm the letter is correct"
+      "They are trained only on court opinions",
+      "They search real legal sources and link to them",
+      "They check every answer with a citator before replying",
+      "They do not use language models at all"
     ],
     "correct": 1,
-    "feedback": "Keep client details out of tools that are not approved, and treat the draft as a starting point. You check the facts and the law, and you sign it."
+    "feedback": "Legal research tools ground their answers in a database of real legal sources and link to them. That makes them much more useful for research, though they still make mistakes."
   },
-  "tech": "To get the same style across many documents, put your style guide and a few approved examples in the system prompt. Ask for a fixed structure, such as headings for facts, issue, rule and next steps. A lower <strong>temperature</strong> setting makes the wording more consistent from one try to the next. Some firms keep a library of approved clauses and have the system look up and reuse them, which is usually more reliable than retraining a model, called <strong>fine-tuning</strong>.",
+  "tech": "Most legal AI products combine a general language model, licensed from a large AI company or run privately, with the vendor's own data and workflows. Examples are a database of cases, a library of clauses, or a document review platform. The vendor's value is often in the data, the checking steps and the security, as much as in the model. That is why it is worth asking which model a product uses and what the vendor adds.",
   "sources": [
-    {"title": "Jonathan H. Choi, Amy B. Monahan & Daniel Schwarcz, *Lawyering in the Age of Artificial Intelligence*, 109 Minn. L. Rev. 147 (2024)", "url": "https://scholarship.law.umn.edu/minnlrev/vol109/iss1/3"}
+    {"title": "Varun Magesh et al., *Hallucination-Free? Assessing the Reliability of Leading AI Legal Research Tools*, 22 J. Empirical Legal Stud. 216 (2025)", "url": "https://doi.org/10.1111/jels.12413"}
   ]
 }
 -->
-<h2>Where AI helps</h2>
-<p>AI is good at writing a first draft that you can then fix. It is also good at shortening, reordering and changing the tone of text you already wrote.</p>
-<p>In one study, law students using GPT-4 finished drafting tasks much faster. The quality of their work improved only slightly and unevenly.[[1]]</p>
-<ul>
-<li><strong>Plain-language versions.</strong> Turn a dense paragraph into something a client can follow.</li>
-<li><strong>First drafts of routine letters.</strong> Cover notes for engagement letters (the letters that set out the terms of hiring a lawyer), scheduling emails and status updates.</li>
-<li><strong>Editing.</strong> Ask it to "cut this by a third," "fix the grammar" or "make the headings parallel."</li>
-<li><strong>Checklists and outlines.</strong> Turn your notes into an outline for a memo or a list of documents to request.</li>
-</ul>
-<div class="example"><p class="label">Sample writing prompt</p><p>"Write a short email to a client explaining that the hearing has moved from March 3 to March 17 and that they do not need to do anything yet. Use a warm, plain tone and no legal jargon. Use the name Jordan." Then you replace the made-up name and check every date before sending.</p></div>
-<h2>Where it can hurt you</h2>
-<p>AI drafts can state the law wrongly, leave out a key fact or invent a quote. They can also sound confident about things you never said. For anything that goes to a client, an opposing party or a court, you must check every fact, date and legal point.</p>
-<h2>Keep your own voice</h2>
-<p>AI drafts tend to be generic, as if they could be about any case. Rewrite the draft in your own words. Add the facts and reasons that only you know. Cut anything you would not say yourself.</p>
+<h2>The main kinds of legal AI tools</h2>
+<dl class="kinds">
+<div><dt>Research</dt><dd>AI features inside legal research services, such as Lexis+ with Protégé (called Lexis+ AI until February 2026) and Westlaw's AI tools. You ask a question in plain English and get an answer with links to cases and statutes.</dd></div>
+<div><dt>Drafting and contracts</dt><dd>Tools that draft clauses, compare contract versions or flag risky terms. Some work inside Microsoft Word.</dd></div>
+<div><dt>Document review</dt><dd>E-discovery tools that rank and sort the documents in a lawsuit. Newer tools can also sum up large sets of documents and answer questions about them.</dd></div>
+<div><dt>Legal assistants</dt><dd>AI tools built for law firms and legal departments that do many jobs in one place, such as research, drafting and document review.</dd></div>
+<div><dt>Practice management</dt><dd>AI features in the software firms use to track time, send bills, take in new clients and stay in touch with them.</dd></div>
+</dl>
+<p>The <a href="page:tools">AI tools page</a> lists some well-known tools in each group, with links. It is a starting point, not a recommendation.</p>
+<h2>What they do better than general chatbots</h2>
+<p>Legal tools are usually connected to real, current legal sources. They often come with contracts that protect client data, and they are built around legal tasks. For client work, this makes them a better fit than a free consumer chatbot.</p>
+<h2>What they still get wrong</h2>
+<p>They can still give wrong answers. The Stanford study found that leading legal research tools gave false or misleading answers between 17 and 33 percent of the time.[[1]] Some answers cited real cases for points those cases do not make. A link to a real case is a good start, not proof. Everything in the lesson <a href="lesson:checking-ai-legal-research">Checking AI legal research</a> still applies.</p>

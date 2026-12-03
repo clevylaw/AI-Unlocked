@@ -1,40 +1,34 @@
 <!--
 {
-  "slug": "confidentiality-and-privilege",
-  "title": "Confidentiality and privilege",
-  "intro": "Lawyers have a duty to protect information about a client's matter. AI tools raise new questions about where that information goes.",
+  "slug": "tokens-and-context",
+  "title": "Tokens, context and chance",
+  "intro": "Three basic ideas explain most of how a language model behaves, including some mistakes that matter in legal work.",
   "tryIt": {
     "tool": "ChatGPT, Claude or Gemini",
-    "prompt": "I'm reviewing an AI vendor's terms for a law firm. Make a list of 10 plain-language questions to ask about how the vendor stores, uses and shares the information we type in. Include questions about training on our data, how long data is kept, who can see it and what happens if they get a subpoena."
+    "prompt": "How many times does the letter s appear in \"Mississippi\"? Then explain, using the idea of tokens, why language models used to find questions like this hard, and what that means for checking citations and numbers."
   },
   "quiz": {
-    "q": "Under ABA Formal Opinion 512, what is usually needed before putting confidential client information into an AI tool that may learn from it?",
+    "q": "Why might a chatbot \"forget\" a fact from early in a long conversation about a case?",
     "opts": [
-      "Nothing, if the tool is well known and widely used",
-      "A line in the standard engagement letter",
-      "The client's informed consent",
-      "A note in the file that the tool was used"
+      "It judged that the early fact was no longer important",
+      "The conversation grew past its context window",
+      "Its safety rules hide older messages from it",
+      "It reads only the last message you typed"
     ],
-    "correct": 2,
-    "feedback": "The opinion says informed consent is needed before putting client information into a tool that may learn from it or share it, and that general boilerplate in an engagement letter is not enough."
+    "correct": 1,
+    "feedback": "Everything the model considers must fit in its context window. When a conversation grows too long, apps drop or shorten the older parts."
   },
-  "tech": "When you review a vendor, ask whether inputs and outputs are used for training, how long they are kept, where they are stored, who at the vendor can access them, what security certifications the vendor holds, which other companies process the data, and how the vendor responds to subpoenas and breaches. Get the answers written into the contract. Also check whether the tool keeps data from different matters separate, so ethical walls hold.",
   "sources": [
-    {"title": "ABA Comm. on Ethics & Pro. Resp., Formal Op. 512, *Generative Artificial Intelligence Tools* (July 29, 2024)", "url": "https://www.americanbar.org/content/dam/aba/administrative/professional_responsibility/ethics-opinions/aba-formal-opinion-512.pdf"},
-    {"title": "Fla. Bar Ethics Op. 24-1 (Jan. 19, 2024)", "url": "https://www.floridabar.org/etopinions/opinion-24-1/"},
-    {"title": "*United States v. Heppner*, No. 25-cr-503 (JSR), ECF No. 27 (S.D.N.Y. Feb. 17, 2026) (scanned opinion)", "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.652138/gov.uscourts.nysd.652138.27.0.pdf"}
+    {"title": "Rico Sennrich, Barry Haddow & Alexandra Birch, *Neural Machine Translation of Rare Words with Subword Units*, Proc. 54th Ann. Meeting of the Ass'n for Computational Linguistics 1715 (2016)", "url": "https://aclanthology.org/P16-1162/"}
   ]
 }
 -->
-<h2>Two different protections</h2>
-<p><strong>Confidentiality</strong> is a lawyer's duty to protect everything about a client's matter. <strong>Attorney-client privilege</strong> is a rule about evidence. It keeps private talks between a client and a lawyer, made to get legal advice, out of court. If you share privileged material with outsiders, you can <strong>waive</strong> the privilege, which means you lose it.</p>
-<h2>Where AI creates risk</h2>
-<ul>
-<li><strong>The tool keeps or learns from what you type.</strong> Then client information could end up in the company's systems. In rare cases, it could show up in other people's answers.</li>
-<li><strong>People at the company can read it.</strong> Some companies review chats for safety.</li>
-<li><strong>Someone else can demand it.</strong> Stored chats can be requested in a lawsuit or by the government.</li>
-<li><strong>Clients use AI on their own.</strong> In <em>United States v. Heppner</em> (2026), a federal judge held that a defendant's own chats with an AI tool were not privileged.[[3]] The lesson <a href="lesson:your-privacy">Privacy and your data</a> explains the case.</li>
-</ul>
-<h2>What the ABA says</h2>
-<p>ABA Formal Opinion 512 says lawyers should know how a tool uses what they type into it. Some tools learn from it or share it. Before you put a client's secrets into one of those, you generally need the client's <strong>informed consent</strong>, which means a clear yes after you explain the risks. Standard wording in an engagement letter is not enough.[[1]] Florida's Opinion 24-1 also says to get informed consent before sharing client secrets with an outside AI tool.[[2]]</p>
-<div class="callout"><p class="label">A practical checklist</p><p>Use only tools your employer has approved for client data. Read the terms about training, data storage and access. Remove names and identifying details when you can. Get informed consent when the rules require it. Warn clients that their own AI chats about the case may not be private. The <a href="../../resources/client-ai-disclosure/">Explaining AI use to clients</a> resource has sample wording.</p></div>
+<h2>Tokens, not words</h2>
+<p>Models do not read single letters or whole words. Text is split into <strong>tokens</strong>. A common word is usually one token. A rarer word, such as a party's name or a Latin phrase, is split into several pieces. In English, 1,000 tokens is about 750 words.</p>
+<pre class="code" data-say="For example, the words res ipsa loquitur might be split into several tokens, such as res, ips, a, and loquitur."><code>"res ipsa loquitur"  →  ["res", " ips", "a", " loqu", "itur"]   (a made-up example)</code></pre>
+<p>This explains a well-known weakness. A model sees chunks, while you see letters and digits. It can miscount letters or slip on a digit in a long number, such as a docket number or a dollar amount. Always check numbers, dates and citations against the source.</p>
+<h2>The context window</h2>
+<p>A model can only consider a limited amount of text at once. That text includes your instructions, the whole conversation, any documents and the answer it is writing. All of it must fit in the model's <strong>context window</strong>, which is measured in tokens. Current models hold from about a hundred thousand to more than a million tokens, which can be several long contracts. When a conversation grows too long, apps drop or shorten the older parts. That is why a long chat can "forget" a fact from the start.</p>
+<h2>Chance and temperature</h2>
+<p>At each step, the model gives every possible next token a chance of being picked. Then one token is chosen. A setting called <strong>temperature</strong> controls how adventurous that choice is. Near zero, the model almost always takes the most likely token, so its answers stay much the same. Higher settings give more variety. That is why asking the same question twice can give two different answers.</p>
+<div class="callout"><p class="label">What this means for cost</p><p>AI services for programmers, called <strong>APIs</strong>, charge by the million tokens. Tokens you send and tokens the model writes have separate prices. Sending a 300-page contract with every question gets expensive, which is one reason legal tools search for the relevant parts first.</p></div>

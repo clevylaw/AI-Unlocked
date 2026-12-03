@@ -1,35 +1,42 @@
 <!--
 {
-  "slug": "ai-that-sees-and-hears",
-  "title": "AI that sees and hears",
-  "intro": "Today's AI can read scanned pages, photos and handwriting, and it can turn speech into text. That helps with evidence and with recording rules.",
+  "slug": "ai-agents",
+  "title": "AI agents",
+  "intro": "AI is starting to carry out tasks for you, as well as answer questions. AI that does tasks is called an AI agent.",
   "tryIt": {
-    "tool": "The ChatGPT, Gemini or Claude app on your phone",
-    "prompt": "Take a photo of a printed page that has nothing private on it, such as a public notice or a page from a library book. Ask: \"Type out this text exactly, then list anything you could not read clearly.\" Compare its version with the page."
+    "tool": "A chatbot with a research mode, such as ChatGPT, Gemini or Claude",
+    "prompt": "Research the rules that U.S. federal courts have issued about lawyers using generative AI in filings. List five examples with the court, the date and a link to each source. Mark any you could not confirm. (Then open each link and check it yourself.)"
   },
   "quiz": {
-    "q": "Before you use AI to record and transcribe a call with a client, what should you check?",
+    "q": "What is the main difference between a chatbot and an AI agent?",
     "opts": [
-      "Whether the transcript will be accurate enough to use",
-      "Recording law, everyone's consent and tool approval",
-      "Whether the call is short enough for the tool's limits",
-      "Whether the client wants a copy of the transcript"
+      "Agents use a bigger model, so they make fewer errors",
+      "Agents use tools and take steps to finish a task",
+      "Agents remember every past conversation with you",
+      "Agents work only inside legal research services"
     ],
     "correct": 1,
-    "feedback": "Some places require everyone on a call to agree before it is recorded. The tool also receives confidential information, so it must be approved for that use."
+    "feedback": "Agents take action. They search, open documents, fill in forms and send messages to reach a goal. That makes supervision more important, not less."
   },
-  "tech": "Pictures are cut into small squares, and each square becomes a token, so pictures and text can go through the same model. Speech-to-text models turn sound into text and can label who is speaking, though they make more mistakes with accents, cross-talk and legal terms. Reading text from scans is called <strong>optical character recognition</strong>, or OCR. Modern AI does it better than older tools, but it can still misread numbers, which matters in contracts and financial records.",
+  "tech": "Small error rates add up over many steps. If each step works 95 percent of the time, a ten-step task works only about 60 percent of the time. Good agents check their work, retry and ask for help. For legal work, build in review points. A person approves the research plan, checks the sources and signs off before anything is filed or sent. The lesson <a href=\"lesson:agents-tools-and-testing\">Agents, tools and testing</a> shows how agents are built.",
   "sources": [
-    {"title": "Alexey Dosovitskiy et al., *An Image Is Worth 16x16 Words: Transformers for Image Recognition at Scale*, Int'l Conf. on Learning Representations (2021)", "url": "https://openreview.net/forum?id=YicbFdNTTy"}
+    {"title": "Shunyu Yao et al., *ReAct: Synergizing Reasoning and Acting in Language Models*, Int'l Conf. on Learning Representations (2023)", "url": "https://openreview.net/forum?id=WE_vluYUL-X"}
   ]
 }
 -->
-<h2>Multimodal AI</h2>
-<p><strong>Multimodal</strong> means working with several kinds of information at once, such as text, pictures and sound. Most of the leading AI models are now multimodal.</p>
-<h2>Reading documents</h2>
-<p>AI can read scanned pages, photos of documents and some handwriting. It can turn a box of scanned records into searchable text or pull dates and amounts into a table. It can misread numbers and names, so check anything important against the original page.</p>
-<h2>Turning speech into text</h2>
-<p>AI can transcribe meetings, interviews and voicemails and then sum them up. Before you record anyone, check the law. In some U.S. states, everyone on a call must agree to it being recorded. Recording tools also receive confidential information, so they must be approved for that use.</p>
-<div class="callout"><p class="label">Not a court reporter</p><p>An AI transcript is a working draft. It can mishear legal terms, names and numbers. Do not treat it as an official record of a deposition or hearing.</p></div>
-<h2>Talking out loud</h2>
-<p>Voice modes in ChatGPT, Gemini and other apps let you talk with the AI out loud and get an answer in about a second. That can help you rehearse an opening statement or practice explaining a point to a client. Keep confidential details out of these conversations unless the tool is approved for them.</p>
+<h2>More than chat</h2>
+<p>A chatbot answers you. An <strong>AI agent</strong> takes action. You give it a goal. It breaks the goal into steps and uses tools, such as a web browser, a document system or email. It may check its own work, and it keeps going until it decides the task is done.</p>
+<div class="example"><p class="label">Legal examples</p><p>"Review these 200 supplier contracts, find every clause about ending the contract early, and put them in a table with the notice period." Or: "Research how courts in this state have treated electronic signatures on wills, and draft a short memo with sources." An agent can attempt each of these with little help.</p></div>
+<h2>Agents you can use today</h2>
+<ul>
+<li><strong>Research agents.</strong> The "deep research" modes in ChatGPT, Gemini and Claude read dozens of sources and write a report with links. Legal research services are adding similar features.</li>
+<li><strong>Agents that use a computer.</strong> Some assistants can operate a web browser. They click, type and fill in forms.</li>
+<li><strong>Document agents.</strong> Some legal tools can work through a whole set of documents and fill in a review table.</li>
+</ul>
+<h2>Stay in charge</h2>
+<p>An agent that can send emails, file documents or move money needs firm limits. Your duty to supervise covers the work it does, in the same way it covers work by a junior lawyer or a vendor.</p>
+<ul>
+<li>Give it access only to what the task needs.</li>
+<li>Require a person to approve anything that is sent, filed or paid.</li>
+<li>Check its sources and results before you rely on them.</li>
+</ul>

@@ -7,7 +7,7 @@
      ailearn_certname_v1   "Name on the certificate"
      ailearn_rate          read-aloud speed
      ailearn_voice_v1      read-aloud voice ("recorded" or a device voice name)  (new)
-     ailearn_layout_v1     module numbering the saved progress uses (2 since December 2026) */
+     ailearn_layout_v1     module numbering the saved progress uses (3 since December 2026) */
 (function () {
   "use strict";
   const C = window.COURSE, MODULES = C.modules, PATHS = C.paths, QUESTIONS = C.questions;
@@ -27,15 +27,26 @@
   // ---------- Saved state (this browser only) ----------
   const load = (k, d) => { try { const v = JSON.parse(localStorage.getItem(k)); return v ?? d; } catch (e) { return d; } };
   const store = (k, v) => { try { v === null ? localStorage.removeItem(k) : localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
-  // Layout 2 (December 2026) moved the technical module from 7 to 10 and shifted modules 8 to 10 down by one.
-  const LAYOUT = 2, MOVED = { 7: 10, 8: 7, 9: 8, 10: 9 };
+  // Layout 2 (early December 2026) moved the technical module from 7 to 10 and shifted modules 8 to 10 down by one.
+  // Layout 3 (December 2026) reordered the course around legal work. Old positions are mapped through each lesson's slug.
+  const LAYOUT = 3, MOVED = { 7: 10, 8: 7, 9: 8, 10: 9 };
   const toLayout2 = p => Object.fromEntries(Object.entries(p || {}).map(([k, v]) => {
     const [mid, i] = k.split("_"); return [`${MOVED[mid] || mid}_${i}`, v];
   }));
+  const SLUG_KEY = Object.fromEntries(MODULES.flatMap(m => m.lessons.map((l, i) => [l.slug, `${m.id}_${i}`])));
+  const toLayout3 = p => {
+    const out = {}, h = (C.history || {})["2"] || {};
+    Object.entries(p || {}).forEach(([k, v]) => {
+      const [mid, i] = k.split("_"), nk = SLUG_KEY[h[`${mid}-${+i + 1}`]];
+      if (nk && (v === true || !out[nk])) out[nk] = v;
+    });
+    return out;
+  };
+  const migrate = (p, from) => from >= LAYOUT ? (p || {}) : toLayout3(from >= 2 ? p : toLayout2(p));
   let progress = load("ailearn_progress_v2", {});
   if (!progress || typeof progress !== "object" || Array.isArray(progress)) progress = {};
   if (load("ailearn_layout_v1", 1) < LAYOUT) {
-    progress = toLayout2(progress);
+    progress = migrate(progress, load("ailearn_layout_v1", 1));
     store("ailearn_progress_v2", progress); store("ailearn_layout_v1", LAYOUT);
   }
   let myPath = load("ailearn_path_v1", null);
@@ -121,7 +132,7 @@
       if (!d || typeof d !== "object") { say("That doesn't look like a progress code. Copy the whole code and try again.", false); return; }
       let added = 0;
       const valid = new Set(MODULES.flatMap(m => m.lessons.map((l, i) => key(m.id, i))));
-      Object.entries(d.v === LAYOUT ? d.p || {} : toLayout2(d.p)).forEach(([k, v]) => {
+      Object.entries(migrate(d.p, d.v || 1)).forEach(([k, v]) => {
         if (!valid.has(k) || (v !== true && v !== "known")) return;
         if (!progress[k]) added++;
         if (progress[k] !== true) progress[k] = v;

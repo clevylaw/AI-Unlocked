@@ -1,47 +1,43 @@
 <!--
 {
-  "slug": "asking-good-questions",
-  "title": "Asking good legal questions",
-  "intro": "The way you ask changes the answer you get. A clear, detailed prompt gets a much more useful reply.",
+  "slug": "checking-ai-legal-research",
+  "title": "Checking AI legal research",
+  "intro": "AI can speed up research, but every case, quote and statute it gives you must be checked. A short routine you follow every time catches most errors.",
   "tryIt": {
     "tool": "ChatGPT, Claude or Gemini",
-    "prompt": "I'm a first-year law student. Explain the difference between a motion to dismiss and a motion for summary judgment in U.S. federal court. Use a simple made-up example about a slip-and-fall case. Keep it under 250 words, and tell me which rules I should read to check your answer."
+    "prompt": "Explain the rule on whether a landlord can be liable for injuries caused by a tenant's dog in [your state], and cite three cases. (Then use the checklist in this lesson on each case: find it, read it, check it's still good law and confirm it says what the AI claimed. Note how many pass.)"
   },
   "quiz": {
-    "q": "Which prompt is most likely to get a useful answer about whether non-competes are enforceable in Texas?",
+    "q": "An AI tool gives you a case with a real-looking citation. What is the first thing to do?",
     "opts": [
-      "A short question with no state or role, so it isn't biased",
-      "Your role, the state, the task and a request to flag doubts",
-      "The client's full contract and name, so it has every fact",
-      "A request to answer confidently and leave out caveats"
+      "Copy the citation into your brief and note it for later",
+      "Ask the AI to confirm that the case is real",
+      "Find and read the case in a trusted source",
+      "Check that the citation is in the right format"
     ],
-    "correct": 1,
-    "feedback": "A useful prompt gives your role, the place, the task and the format, and asks the AI to flag doubts. Pasting in a client's contract and name shares confidential information with a chatbot, which you should not do."
+    "correct": 2,
+    "feedback": "Asking the AI does not confirm anything, because it can be wrong about its own answer. Only the case itself, from a trusted source, can show that it exists and says what you need."
   },
-  "tech": "Behind the chat window, your message is joined to the earlier conversation and to hidden instructions from the company, called the <strong>system prompt</strong>. Methods that help with legal tasks include giving a clear role and task, showing an example of the output you want (called <strong>few-shot</strong> prompting), asking the model to list its assumptions, asking for a fixed format, and splitting a big job, such as a research memo, into smaller steps. Asking the model to cite sources does not make the sources real. You still have to check each one.",
+  "tech": "Errors in AI legal research fall into a few types. The authority may not exist. It may exist but say something different. It may be real but no longer good law. It may be from the wrong jurisdiction or court level. A quote or page number may be wrong. A good review process checks for each type. For a high-stakes filing, a second person can check citations independently. Keep a short record of the checks, which helps if a court or client asks how AI was used.",
   "sources": [
-    {"title": "Tom B. Brown et al., *Language Models Are Few-Shot Learners*, 33 Advances in Neural Information Processing Systems 1877 (2020)", "url": "https://proceedings.neurips.cc/paper/2020/hash/1457c0d6bfcb4967418bfb8ac142f64a-Abstract.html"},
-    {"title": "Jason Wei et al., *Chain-of-Thought Prompting Elicits Reasoning in Large Language Models*, 35 Advances in Neural Information Processing Systems (2022)", "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/9d5609613524ecf4f15af0f7b31abca4-Abstract-Conference.html"}
+    {"title": "Varun Magesh et al., *Hallucination-Free? Assessing the Reliability of Leading AI Legal Research Tools*, 22 J. Empirical Legal Stud. 216 (2025)", "url": "https://doi.org/10.1111/jels.12413"},
+    {"title": "*Park v. Kim*, 91 F.4th 610 (2d Cir. 2024)", "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ca2-22-02057/pdf/USCOURTS-ca2-22-02057-0.pdf"},
+    {"title": "*Mata v. Avianca, Inc.*, 678 F. Supp. 3d 443 (S.D.N.Y. 2023) (opinion and order on sanctions)", "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0.pdf"}
   ]
 }
 -->
-<h2>Your words matter</h2>
-<p>The message you type is called a <strong>prompt</strong>. A prompt with no context gets a general answer. Adding your role, jurisdiction and task gets one you can use.</p>
-<div class="compare">
-<div class="compare-col weak"><p class="compare-label">Vague prompt</p><p class="compare-prompt">"Tell me about landlord-tenant law."</p><p class="compare-label">Usual answer</p><p>A general overview that fits no state in particular and no real problem.</p></div>
-<div class="compare-col strong"><p class="compare-label">Specific prompt</p><p class="compare-prompt">"I'm a paralegal in Illinois. Make a checklist of the facts to collect from a tenant who says the landlord kept the security deposit. Put it in a table, and list the statute I should read to confirm the rules."</p><p class="compare-label">Usual answer</p><p>A practical checklist you can use, plus a pointer to the law you must check yourself.</p></div>
-</div>
-<h2>What to put in a good prompt</h2>
-<ul>
-<li><strong>Who you are.</strong> Say your role, such as student, paralegal or associate, and what you already know.</li>
-<li><strong>Where.</strong> Name the country, state or court. Law differs from place to place.</li>
-<li><strong>The task.</strong> Say exactly what you want, such as a checklist, an outline or a plain-language summary.</li>
-<li><strong>The shape of the answer.</strong> Ask for a table, bullet points or a set length.</li>
-<li><strong>Honesty.</strong> Ask it to say what it is unsure about and which sources you should check.</li>
-</ul>
-<div class="callout"><p class="label">Leave client details out</p><p>Describe the problem with made-up names and only the facts the AI needs. Do not paste in client names, private documents or anything covered by your duty of confidentiality, unless your employer has approved the tool for that use. The lesson <a href="lesson:confidentiality-and-privilege">Confidentiality and privilege</a> explains why.</p></div>
-<h2>Keep the conversation going</h2>
-<p>Your first prompt does not need to be perfect. Reply with things like "make it shorter," "write it for a client with no legal training" or "what facts would change your answer?" Chatbots remember the conversation, so improving the answer bit by bit is normal.</p>
-<h2>What chatbots do well and less well</h2>
-<p>Chatbots are good at explaining ideas, making outlines and checklists, and rewriting text for a different reader. They are also good at summing up a long document you give them.</p>
-<p>They are weak at exact legal sources. They can invent cases and quotes, mix up states and miss recent changes in the law.</p>
+<h2>Why a routine matters</h2>
+<p>AI mistakes in legal research can look exactly like real research. A made-up case has a plausible name, a real-looking citation and a convincing summary. A real case can be cited for something it never said. The Stanford study of legal research tools found both kinds of errors.[[1]] A routine you follow every time is the most dependable way to catch them.</p>
+<h2>A checking routine</h2>
+<ol class="steps">
+<li><strong>Find it.</strong> Pull every case, statute and rule from a trusted legal database or an official court or government website. If you cannot find it, do not use it.</li>
+<li><strong>Read it.</strong> Read the full passage you rely on. A summary is not enough. Make sure it supports your point.</li>
+<li><strong>Check it is still good law.</strong> Run it through a citator such as Shepard's or KeyCite. Check that statutes and rules are the current versions.</li>
+<li><strong>Check the details.</strong> Compare every quote, page number, court and date with the original.</li>
+<li><strong>Check where it applies.</strong> Make sure your court must follow the authority, or at least is likely to find it persuasive.</li>
+</ol>
+<div class="callout"><p class="label">Do not ask the AI to check itself</p><p>Asking "Is this case real?" proves nothing. The AI can confirm a fake case as confidently as it invented it. Use sources outside the AI.</p></div>
+<h2>Good uses of AI in research</h2>
+<p>AI is useful for getting oriented in an unfamiliar area, suggesting search terms, listing issues to consider and summing up a case you have already found and read. Treat its suggestions as leads to follow, never as authority.</p>
+<h2>Supervising research by others</h2>
+<p>If a junior lawyer, paralegal or student researcher used AI, ask how they checked the results. Your signature on the filing makes the research yours.</p>

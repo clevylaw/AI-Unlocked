@@ -1,46 +1,40 @@
 <!--
 {
-  "slug": "when-chatbots-get-it-wrong",
-  "title": "When chatbots get it wrong",
-  "intro": "Chatbots can invent cases, quotes and facts and still sound sure of themselves. Courts have fined and disciplined lawyers for trusting them.",
+  "slug": "ai-for-legal-writing",
+  "title": "AI for legal writing",
+  "intro": "AI can help you write faster and more clearly. The legal judgment, and the responsibility, stay with you.",
   "tryIt": {
     "tool": "ChatGPT, Claude or Gemini",
-    "prompt": "Give me three real U.S. court cases about a landlord's duty to keep common areas safe, with citations. Then, for each case, tell me honestly how confident you are that it exists and says what you claim. (Afterward, look up each case yourself in a legal database or on a court website.)"
+    "prompt": "Rewrite this paragraph so a client with no legal training can understand it, in under 100 words: \"The court's denial of defendant's motion for summary judgment means the matter will proceed to trial, absent settlement, as genuine disputes of material fact remain regarding the parties' respective obligations under the agreement.\""
   },
   "quiz": {
-    "q": "What did the court do in Mata v. Avianca (2023)?",
+    "q": "What is the safest way to use AI for a client letter?",
     "opts": [
-      "It dismissed the case but imposed no sanctions",
-      "It sanctioned the lawyers for citing fake cases",
-      "It banned the lawyers' firm from using AI tools",
-      "It referred ChatGPT's maker to federal regulators"
+      "A paid chatbot account, sending the draft once it reads well",
+      "An approved tool, made-up names and your own fact check",
+      "Any tool, as long as you delete the chat afterward",
+      "Any tool, then ask the AI to confirm the letter is correct"
     ],
     "correct": 1,
-    "feedback": "The court fined the lawyers and their firm $5,000. They had cited cases that did not exist and then failed to come clean when the court asked about them."
+    "feedback": "Keep client details out of tools that are not approved, and treat the draft as a starting point. You check the facts and the law, and you sign it."
   },
-  "tech": "Hallucinations happen because training rewards text that sounds likely, and sounding likely is different from being true. Legal research tools reduce this by first searching a database of real cases and then asking the model to answer from what it found. This is called retrieval-augmented generation, or RAG. It helps, but it does not solve the problem. The Stanford study found that the legal tools it tested gave false or misleading answers between 17 and 33 percent of the time, including answers that cited real cases for points those cases do not make.",
+  "tech": "To get the same style across many documents, put your style guide and a few approved examples in the system prompt. Ask for a fixed structure, such as headings for facts, issue, rule and next steps. A lower <strong>temperature</strong> setting makes the wording more consistent from one try to the next. Some firms keep a library of approved clauses and have the system look up and reuse them, which is usually more reliable than retraining a model, called <strong>fine-tuning</strong>.",
   "sources": [
-    {"title": "*Mata v. Avianca, Inc.*, 678 F. Supp. 3d 443 (S.D.N.Y. 2023) (opinion and order on sanctions)", "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0.pdf"},
-    {"title": "*Park v. Kim*, 91 F.4th 610 (2d Cir. 2024)", "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ca2-22-02057/pdf/USCOURTS-ca2-22-02057-0.pdf"},
-    {"title": "*United States v. Cohen*, No. 18-cr-602 (JMF), opinion and order (S.D.N.Y. Mar. 20, 2024)", "url": "https://transcripts.nysd.uscourts.gov/sites/default/files/2024-03/18cr602%20Cohen%20Opinion.pdf"},
-    {"title": "Varun Magesh et al., *Hallucination-Free? Assessing the Reliability of Leading AI Legal Research Tools*, 22 J. Empirical Legal Stud. 216 (2025)", "url": "https://doi.org/10.1111/jels.12413"},
-    {"title": "Patrick Lewis et al., *Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks*, 33 Advances in Neural Information Processing Systems 9459 (2020)", "url": "https://proceedings.neurips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html"}
+    {"title": "Jonathan H. Choi, Amy B. Monahan & Daniel Schwarcz, *Lawyering in the Age of Artificial Intelligence*, 109 Minn. L. Rev. 147 (2024)", "url": "https://scholarship.law.umn.edu/minnlrev/vol109/iss1/3"}
   ]
 }
 -->
-<h2>What a "hallucination" is</h2>
-<p>When an AI states something false as if it were a fact, people call it a <strong>hallucination</strong>. It might invent a case, put a real case in the wrong court or make up a quote. This happens because the AI writes the words that sound most likely, and sometimes the most likely-sounding words are wrong.</p>
-<h2>Real cases where it went wrong</h2>
-<div class="example case"><p class="case-name" data-say="Mata versus Avianca, a federal case in New York, 2023."><em>Mata v. Avianca, Inc.</em>, 678 F. Supp. 3d 443 (S.D.N.Y. 2023)<sup class="ref"><a href="#src-1" aria-label="Source 1">1</a></sup></p><p>Lawyers filed a brief in federal court that cited cases ChatGPT had made up. When the court could not find the cases, the lawyers did not come clean right away. In June 2023 the judge fined the lawyers and their firm $5,000.</p></div>
-<div class="example case"><p class="case-name" data-say="Park versus Kim, a federal appeals case, 2024."><em>Park v. Kim</em>, 91 F.4th 610 (2d Cir. 2024)<sup class="ref"><a href="#src-2" aria-label="Source 2">2</a></sup></p><p>A lawyer cited a state court decision that did not exist. She said she had used ChatGPT to find it and did not check it. The federal appeals court referred her for possible discipline. It said lawyers must read the authorities they rely on to confirm they exist and support the point.</p></div>
-<div class="example case"><p class="case-name" data-say="United States versus Cohen, a federal case in New York, 2024."><em>United States v. Cohen</em>, No. 18-cr-602 (S.D.N.Y. 2024)<sup class="ref"><a href="#src-3" aria-label="Source 3">3</a></sup></p><p>Michael Cohen, a former lawyer, gave his own lawyer case citations he had found with Google's Bard chatbot. He thought it was a kind of search engine. The cases were fake and ended up in a court filing. The judge did not impose sanctions but called the lawyer's conduct negligent.</p></div>
-<h2>Legal research tools make mistakes too</h2>
-<p>Tools built for lawyers search real legal databases before they answer, so they invent less. They still make mistakes. A Stanford study tested leading legal research tools in 2024 and was published in a law journal in 2025. It found that they gave false or misleading answers between 17 and 33 percent of the time.[[4]]</p>
-<h2>How to protect yourself</h2>
+<h2>Where AI helps</h2>
+<p>AI is good at writing a first draft that you can then fix. It is also good at shortening, reordering and changing the tone of text you already wrote.</p>
+<p>In one study, law students using GPT-4 finished drafting tasks much faster. The quality of their work improved only slightly and unevenly.[[1]]</p>
 <ul>
-<li><strong>Read every case you cite.</strong> Pull it from a trusted legal database or the court's website, and make sure it says what you claim.</li>
-<li><strong>Check that it is still good law,</strong> meaning no later court has overturned or weakened it. Use a citator service such as Shepard's or KeyCite.</li>
-<li><strong>Check every quote and page number</strong> against the original.</li>
-<li><strong>Use AI for first drafts and ideas.</strong> Then fill in the law yourself, from sources you have read.</li>
+<li><strong>Plain-language versions.</strong> Turn a dense paragraph into something a client can follow.</li>
+<li><strong>First drafts of routine letters.</strong> Cover notes for engagement letters (the letters that set out the terms of hiring a lawyer), scheduling emails and status updates.</li>
+<li><strong>Editing.</strong> Ask it to "cut this by a third," "fix the grammar" or "make the headings parallel."</li>
+<li><strong>Checklists and outlines.</strong> Turn your notes into an outline for a memo or a list of documents to request.</li>
 </ul>
-<div class="callout"><p class="label">How to treat AI research</p><p>Treat each case, quote and citation as a lead to check, not as research you can rely on. Some leads will help. Check every one before you use it.</p></div>
+<div class="example"><p class="label">Sample writing prompt</p><p>"Write a short email to a client explaining that the hearing has moved from March 3 to March 17 and that they do not need to do anything yet. Use a warm, plain tone and no legal jargon. Use the name Jordan." Then you replace the made-up name and check every date before sending.</p></div>
+<h2>Where it can hurt you</h2>
+<p>AI drafts can state the law wrongly, leave out a key fact or invent a quote. They can also sound confident about things you never said. For anything that goes to a client, an opposing party or a court, you must check every fact, date and legal point.</p>
+<h2>Keep your own voice</h2>
+<p>AI drafts tend to be generic, as if they could be about any case. Rewrite the draft in your own words. Add the facts and reasons that only you know. Cut anything you would not say yourself.</p>

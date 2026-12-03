@@ -1,46 +1,54 @@
 <!--
 {
-  "slug": "choosing-an-ai-model",
-  "title": "Choosing an AI model",
-  "intro": "General chatbots and legal research tools each offer several models. They differ in size, speed, cost and how they handle your data.",
+  "slug": "document-review-and-summaries",
+  "title": "Document review, summaries and timelines",
+  "intro": "AI can sort large sets of documents, sum up long transcripts and build timelines in minutes. Treat each result as a draft that a person checks against the source.",
   "tryIt": {
-    "tool": "Any two of ChatGPT, Claude and Gemini",
-    "prompt": "A contract says payment is due \"within 30 days after delivery.\" Delivery happened on January 30. On what date is payment due, and what questions would you ask before relying on that date? Explain how you worked it out. (Ask two different models, or one model with thinking turned on and then off, and compare.)"
+    "tool": "ChatGPT, Claude or Gemini",
+    "prompt": "Use these made-up emails. March 3: Dana tells Lee the shipment will be late. March 9: Lee asks for a discount. March 10: Dana says no discount, but offers free shipping. March 21: Lee says the goods arrived damaged. Build a timeline table with the date, what happened, who said it, and the exact words from the email that support each entry. If something is not in the emails, say so instead of guessing."
   },
   "quiz": {
-    "q": "Which tool fits best if you need current case law with real citations?",
+    "q": "An AI tool summed up a 250-page deposition. What is the best way to check it before you rely on it in a motion?",
     "opts": [
-      "The largest general chatbot, with web search turned on",
-      "A small, fast model with no connection to legal sources",
-      "A legal research tool, with you checking each citation",
-      "A thinking model with a very long context window"
+      "Ask the same tool whether its summary is accurate",
+      "Read the summary twice and fix anything that looks odd",
+      "Check each point you rely on against the transcript, using the page and line",
+      "Run the transcript through a second AI tool and compare"
     ],
     "correct": 2,
-    "feedback": "Tools connected to real legal databases are far better for finding authority. They still make mistakes, so you check every citation yourself."
+    "feedback": "AI summaries can misstate testimony or add things the witness never said. Check every point you rely on against the transcript itself, and cite the page and line from the transcript."
   },
-  "tech": "Compare models on a set of your own test questions with known answers. Public rankings help less, because many models now score near the top. Useful things to compare are quality on your task, speed, price, how much text the model can read at once, and how the company handles your data. For legal work, also compare how often the tool's citations are real and support the point. Test the tool on the kind of work you do, in your own jurisdiction, before you rely on it.",
+  "tech": "Ask the tool to quote the exact words and give the page and line, or the document number, for every point. That makes checking much faster. Very long documents may not fit in the tool's context window, so many tools split them into pieces and can miss links between pieces. For review sets, check a random sample of the documents the tool marked not relevant to estimate what it missed.",
+  "checklist": [
+    "Use only approved tools, and check that the protective order or any confidentiality agreement allows it.",
+    "Ask for exact quotes with page and line, or document numbers, for each point.",
+    "Check every point you will rely on against the source document.",
+    "Check dates, names and amounts by hand, especially from scanned documents.",
+    "Sample the documents the tool set aside, not only the ones it flagged.",
+    "Have a person make the final call on privilege.",
+    "Mark AI summaries as drafts until someone has checked them."
+  ],
   "sources": [
-    {"title": "Neel Guha et al., *LegalBench: A Collaboratively Built Benchmark for Measuring Legal Reasoning in Large Language Models*, 36 Advances in Neural Information Processing Systems, Datasets & Benchmarks Track (2023)", "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/89e44582fd28ddfea1ea4dcb0ebbf4b0-Abstract-Datasets_and_Benchmarks.html"}
+    {"title": "Fed. R. Civ. P. 26(g) (Legal Information Institute, Cornell Law School)", "url": "https://www.law.cornell.edu/rules/frcp/rule_26"},
+    {"title": "*Da Silva Moore v. Publicis Groupe*, 287 F.R.D. 182 (S.D.N.Y. 2012)", "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.375665/gov.uscourts.nysd.375665.96.0.pdf"},
+    {"title": "Maura R. Grossman & Gordon V. Cormack, *Technology-Assisted Review in E-Discovery Can Be More Effective and More Efficient Than Exhaustive Manual Review*, 17 Rich. J.L. & Tech. 11 (2011)", "url": "https://jolt.richmond.edu/jolt-archive/v17i3/article11.pdf"},
+    {"title": "Joshua Maynez et al., *On Faithfulness and Factuality in Abstractive Summarization*, Proc. 58th Ann. Meeting of the Ass'n for Computational Linguistics 1906 (2020)", "url": "https://aclanthology.org/2020.acl-main.173/"}
   ]
 }
 -->
-<h2>The app and the model</h2>
-<p>The <strong>app</strong> is what you use, such as ChatGPT, Claude, Gemini or a legal research service. The <strong>model</strong> is the AI system inside the app that does the work. Most apps let you switch between several models. Companies release new ones every few months, which is why the names keep changing.</p>
-<h2>General chatbots and legal tools</h2>
+<h2>The task</h2>
+<p>Three jobs take up much of the time in legal work, and AI now helps with all of them.</p>
 <dl class="kinds">
-<div><dt>General chatbots</dt><dd>ChatGPT, Claude, Gemini and Copilot. Good for explaining ideas, outlining, rewriting and summing up documents you give them. Unreliable for finding legal authority on their own.</dd></div>
-<div><dt>Legal research tools</dt><dd>AI features inside services such as Lexis+ with Protégé and Westlaw, and other legal AI products. They search real legal databases before answering and link to sources. They still make mistakes.</dd></div>
-<div><dt>Practice tools</dt><dd>Tools for contract review, e-discovery and drafting. They are built for one kind of legal task. The lesson <a href="lesson:legal-ai-tools">Legal AI tools</a> covers them.</dd></div>
+<div><dt>Review</dt><dd>Sorting documents by whether they are relevant, privileged or important, often in a lawsuit or a deal.</dd></div>
+<div><dt>Summaries</dt><dd>Summing up depositions, hearing transcripts, contracts, medical records and long email chains.</dd></div>
+<div><dt>Timelines</dt><dd>Pulling dates and events from many documents into one table, sometimes called a chronology.</dd></div>
 </dl>
-<h2>Large, medium and small models</h2>
-<p>Most companies offer models in different sizes. Large models handle long documents and hard problems best. They are slower and cost more. Small models are fast and cheap, and they are fine for quick rewrites. In Anthropic's Claude family, Haiku is small, Sonnet is medium and Opus is large. Words like "mini," "flash" or "lite" in a name usually mean a smaller, faster model.</p>
-<h2>Thinking models</h2>
-<p>Some models take extra time to work through a problem step by step before they answer. Some apps call this a "thinking" or "reasoning" setting. These models are slower and usually better at multi-step problems, such as working out a deadline or comparing two contract versions.</p>
-<h2>Other ways tools differ</h2>
+<h2>The rules</h2>
+<p>Courts have accepted computer-assisted document review since <em>Da Silva Moore</em> in 2012.[[2]] Research has found that it can find more relevant documents than people reviewing every page, when it is set up and checked well.[[3]] The duties stay the same. In federal court, the lawyer who signs discovery responses certifies that they were made after a reasonable inquiry.[[1]] Documents produced under a protective order may only be used as the order allows. And client information must stay confidential, whatever tool reads it.</p>
+<h2>How it goes wrong</h2>
 <ul>
-<li><strong>How they score on legal tests.</strong> Researchers have built public tests of legal reasoning. LegalBench has 162 tasks written by legal professionals.[[1]] Scores on public tests help, but tests on your own kind of work tell you more.</li>
-<li><strong>How much they can read at once.</strong> This is called the <strong>context window</strong>. A bigger one can handle a long contract or a deposition transcript.</li>
-<li><strong>How they treat your data.</strong> Business and enterprise plans often promise not to train on your data. Free consumer plans may not. This matters for client confidentiality.</li>
-<li><strong>Open models.</strong> Some models, such as Meta's Llama, can run on your organization's own computers, so data never leaves them.</li>
+<li><strong>Added facts.</strong> Research on AI summaries has found that they often include statements that are not in the source.[[4]] In a deposition summary, that means words the witness never said.</li>
+<li><strong>Wrong citations.</strong> A summary can give the wrong page and line, or the wrong document number.</li>
+<li><strong>Misread details.</strong> Dates, amounts and names can come out wrong, especially from scans and handwriting.</li>
+<li><strong>Missed documents.</strong> A review tool can pass over a key document or a privileged one. Nobody notices unless someone checks what it set aside.</li>
 </ul>
-<div class="callout"><p class="label">Which tool to use for client work</p><p>For work involving clients, the right tool is usually the one your employer has approved and set up. The <a href="page:tools">AI tools page</a> lists common general and legal tools.</p></div>

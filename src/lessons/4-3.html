@@ -1,41 +1,46 @@
 <!--
 {
-  "slug": "ai-at-work",
-  "title": "AI at your legal job",
-  "intro": "Firms, courts and legal departments now use AI for routine tasks. Your employer's rules decide which tools you may use and how.",
+  "slug": "choosing-an-ai-model",
+  "title": "Choosing an AI model",
+  "intro": "General chatbots and legal research tools each offer several models. They differ in size, speed, cost and how they handle your data.",
   "tryIt": {
-    "tool": "ChatGPT, Claude, Gemini or Copilot",
-    "prompt": "Use these made-up notes from a client intake call. The client was rear-ended on May 2, went to urgent care May 3, missed four days of work, insurance company called May 9 offering $1,500. Turn these notes into a timeline table and a list of documents I should ask the client for."
+    "tool": "Any two of ChatGPT, Claude and Gemini",
+    "prompt": "A contract says payment is due \"within 30 days after delivery.\" Delivery happened on January 30. On what date is payment due, and what questions would you ask before relying on that date? Explain how you worked it out. (Ask two different models, or one model with thinking turned on and then off, and compare.)"
   },
   "quiz": {
-    "q": "What should you check before you use an AI tool on client work?",
+    "q": "Which tool fits best if you need current case law with real citations?",
     "opts": [
-      "Whether other lawyers at the firm already use it",
-      "Whether its answers sound accurate on a test question",
-      "Your employer's policy and whether it is approved",
-      "Whether the vendor's website says the tool is secure"
+      "The largest general chatbot, with web search turned on",
+      "A small, fast model with no connection to legal sources",
+      "A legal research tool, with you checking each citation",
+      "A thinking model with a very long context window"
     ],
     "correct": 2,
-    "feedback": "Your employer's policy says which tools are approved and what information may go into them. Using an unapproved tool with client information can break your duty of confidentiality."
+    "feedback": "Tools connected to real legal databases are far better for finding authority. They still make mistakes, so you check every citation yourself."
   },
-  "tech": "Enterprise AI plans usually add protections such as a promise not to train on your data, short or zero data retention, single sign-on, audit logs and admin controls. If your organization connects AI to its document system, the connection should respect existing access rights, so the AI only shows each person the matters they are allowed to see. Ethical walls between matters must still work. Keep a record of how AI was used on a matter, in case a client or court asks.",
+  "tech": "Compare models on a set of your own test questions with known answers. Public rankings help less, because many models now score near the top. Useful things to compare are quality on your task, speed, price, how much text the model can read at once, and how the company handles your data. For legal work, also compare how often the tool's citations are real and support the point. Test the tool on the kind of work you do, in your own jurisdiction, before you rely on it.",
   "sources": [
-    {"title": "ABA Comm. on Ethics & Pro. Resp., Formal Op. 512, *Generative Artificial Intelligence Tools* (July 29, 2024)", "url": "https://www.americanbar.org/content/dam/aba/administrative/professional_responsibility/ethics-opinions/aba-formal-opinion-512.pdf"}
+    {"title": "Neel Guha et al., *LegalBench: A Collaboratively Built Benchmark for Measuring Legal Reasoning in Large Language Models*, 36 Advances in Neural Information Processing Systems, Datasets & Benchmarks Track (2023)", "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/89e44582fd28ddfea1ea4dcb0ebbf4b0-Abstract-Datasets_and_Benchmarks.html"}
   ]
 }
 -->
-<h2>Common uses in legal work</h2>
+<h2>The app and the model</h2>
+<p>The <strong>app</strong> is what you use, such as ChatGPT, Claude, Gemini or a legal research service. The <strong>model</strong> is the AI system inside the app that does the work. Most apps let you switch between several models. Companies release new ones every few months, which is why the names keep changing.</p>
+<h2>General chatbots and legal tools</h2>
+<dl class="kinds">
+<div><dt>General chatbots</dt><dd>ChatGPT, Claude, Gemini and Copilot. Good for explaining ideas, outlining, rewriting and summing up documents you give them. Unreliable for finding legal authority on their own.</dd></div>
+<div><dt>Legal research tools</dt><dd>AI features inside services such as Lexis+ with Protégé and Westlaw, and other legal AI products. They search real legal databases before answering and link to sources. They still make mistakes.</dd></div>
+<div><dt>Practice tools</dt><dd>Tools for contract review, e-discovery and drafting. They are built for one kind of legal task. The lesson <a href="lesson:legal-ai-tools">Legal AI tools</a> covers them.</dd></div>
+</dl>
+<h2>Large, medium and small models</h2>
+<p>Most companies offer models in different sizes. Large models handle long documents and hard problems best. They are slower and cost more. Small models are fast and cheap, and they are fine for quick rewrites. In Anthropic's Claude family, Haiku is small, Sonnet is medium and Opus is large. Words like "mini," "flash" or "lite" in a name usually mean a smaller, faster model.</p>
+<h2>Thinking models</h2>
+<p>Some models take extra time to work through a problem step by step before they answer. Some apps call this a "thinking" or "reasoning" setting. These models are slower and usually better at multi-step problems, such as working out a deadline or comparing two contract versions.</p>
+<h2>Other ways tools differ</h2>
 <ul>
-<li><strong>Summaries.</strong> Turn a long deposition, contract or email chain into the main points, then check them against the source.</li>
-<li><strong>Timelines.</strong> Pull dates and events from documents into a table.</li>
-<li><strong>First-pass review.</strong> Flag clauses in a stack of contracts, such as terms that apply if a company is sold or that renew a contract automatically.</li>
-<li><strong>Drafting from templates.</strong> Fill in routine documents from your firm's approved forms.</li>
-<li><strong>Getting ready for meetings.</strong> List questions to ask a client or witness.</li>
+<li><strong>How they score on legal tests.</strong> Researchers have built public tests of legal reasoning. LegalBench has 162 tasks written by legal professionals.[[1]] Scores on public tests help, but tests on your own kind of work tell you more.</li>
+<li><strong>How much they can read at once.</strong> This is called the <strong>context window</strong>. A bigger one can handle a long contract or a deposition transcript.</li>
+<li><strong>How they treat your data.</strong> Business and enterprise plans often promise not to train on your data. Free consumer plans may not. This matters for client confidentiality.</li>
+<li><strong>Open models.</strong> Some models, such as Meta's Llama, can run on your organization's own computers, so data never leaves them.</li>
 </ul>
-<div class="callout"><p class="label">Use only approved tools</p><p>Use only the AI tools your employer has approved for client work. Never put client names, privileged documents or confidential facts into a public chatbot. If you are not sure whether a tool is approved, ask before you use it.</p></div>
-<h2>Billing and honesty</h2>
-<p>AI can make some tasks much faster. ABA Formal Opinion 512, issued in July 2024,[[1]] says lawyers who bill by the hour may only bill for the time they actually spent. Lawyers should not charge clients for time spent learning a general AI tool. Firms should tell clients how AI costs will be billed.</p>
-<h2>Supervising others</h2>
-<p>Partners and supervising lawyers must make sure the people they supervise use AI properly. That includes associates, paralegals, staff and outside vendors. That means clear policies, training and checking the work.</p>
-<h2>Work AI changes less</h2>
-<p>AI handles more of the routine drafting and review. Judgment, client counseling, negotiation, advocacy and deep knowledge of an area of law are changing least.</p>
+<div class="callout"><p class="label">Which tool to use for client work</p><p>For work involving clients, the right tool is usually the one your employer has approved and set up. The <a href="page:tools">AI tools page</a> lists common general and legal tools.</p></div>

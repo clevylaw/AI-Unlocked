@@ -1,0 +1,51 @@
+<!--
+{
+  "slug": "client-communication-and-intake",
+  "title": "Client communication and intake",
+  "intro": "AI can draft client emails, explain legal steps in plain English and collect facts from people who want to hire you. Your duties to clients, and to people who might become clients, still apply.",
+  "tryIt": {
+    "tool": "ChatGPT, Claude or Gemini",
+    "prompt": "Rewrite this made-up client update in plain English for a client with no legal background. Keep every date and fact exactly the same, and don't add any advice. \"Defendant's MSJ was filed on 4/2. Our opposition is due 4/23. A hearing is calendared for 5/14. We anticipate the court will rule thereafter.\" Then list anything I should check before sending it."
+  },
+  "quiz": {
+    "q": "Your firm adds an AI chatbot to its website to take in new clients. What does Florida's ethics opinion require it to do?",
+    "opts": [
+      "Give each visitor a short opinion on whether they have a case",
+      "Say that it is an AI program, not a lawyer or an employee of the firm",
+      "Promise a reply from a lawyer within one hour",
+      "Collect every detail of the person's problem before anything else"
+    ],
+    "correct": 1,
+    "feedback": "Florida's Opinion 24-1 says chatbots that talk with clients or others must include a disclaimer that the chatbot is an AI program, not a lawyer or employee of the firm. It should collect facts, not give legal advice."
+  },
+  "tech": "A website intake bot is usually built to answer only from pages the firm approves, using the search-then-answer method covered in the lesson <a href=\"lesson:building-with-ai\">Building with AI</a>. Store its transcripts as securely as other client information, and send the names it collects through your conflicts check. Test it with hard questions, such as \"Will I win?\" or \"What should I do?\", to make sure it does not give advice or make promises.",
+  "checklist": [
+    "Have a person read every AI-drafted message to a client before it is sent.",
+    "Check that dates, deadlines, names and amounts match the file.",
+    "Tell clients about AI use when it matters to them, such as when they ask, when it affects the fee or when their information goes into a tool.",
+    "Label any chatbot clearly as an AI program, not a lawyer or staff member.",
+    "Set intake bots to collect facts only, and ask only what you need to check for conflicts at first.",
+    "Never let a bot give legal advice, predict results or promise anything.",
+    "Read intake transcripts regularly and correct any wrong statements quickly.",
+    "Send urgent matters, such as a court date tomorrow, straight to a person."
+  ],
+  "sources": [
+    {"title": "ABA Comm. on Ethics & Pro. Resp., Formal Op. 512, *Generative Artificial Intelligence Tools* (July 29, 2024) (communication under Model Rule 1.4)", "url": "https://www.americanbar.org/content/dam/aba/administrative/professional_responsibility/ethics-opinions/aba-formal-opinion-512.pdf"},
+    {"title": "Fla. Bar Ethics Op. 24-1 (Jan. 19, 2024) (chatbots and client intake)", "url": "https://www.floridabar.org/etopinions/opinion-24-1/"},
+    {"title": "Or. State Bar, Formal Op. 2026-208, *Chatbots and AI Agent Communications* (2026)", "url": "https://www.osbar.org/_docs/ethics/2026-208.pdf"}
+  ]
+}
+-->
+<h2>The task</h2>
+<p>AI can help with much of the writing that keeps clients informed. It can draft status updates, explain a court process in plain English and turn a long letter into a short one. Many firms also use AI on their websites to answer questions and take in new clients, a process called <strong>intake</strong>.</p>
+<h2>The rules</h2>
+<p><strong>Keeping clients informed.</strong> The duty to communicate covers AI use. Tell clients about it when it matters to them, such as when they ask, when it affects the fee or when their information goes into a tool.[[1]] Anything sent to a client is the lawyer's statement, whoever or whatever drafted it.</p>
+<p><strong>Chatbots and intake.</strong> Florida's Opinion 24-1 warns that a website chatbot can create a relationship with a prospective client, or even a client, without the lawyer knowing. It says chatbots must say they are AI programs, not lawyers or employees of the firm. They must also follow the rules on lawyer advertising.[[2]] It points to the older rules for nonlawyers who do intake. They say who they are, ask only for facts and send legal questions to the lawyer.</p>
+<p>Oregon's 2026 opinion says lawyers may use chatbots, with limits. People who share information with a chatbot may be prospective clients, with protections for their information and for conflicts. The lawyer must supervise any vendor that runs the chatbot. The chatbot must not mislead people or give legal advice. The opinion also says lawyers should review its conversations so mistakes can be corrected quickly.[[3]]</p>
+<h2>How it goes wrong</h2>
+<ul>
+<li><strong>A wrong date in a client email.</strong> The client misses a hearing or a deadline because the AI got one detail wrong.</li>
+<li><strong>A bot that gives advice.</strong> A visitor asks what to do, and the bot tells them, or promises a good result.</li>
+<li><strong>Too much information too soon.</strong> A visitor tells the bot every detail of a dispute before anyone checks for conflicts. That can create problems for the firm's current clients.</li>
+<li><strong>Missed urgency.</strong> Someone with a hearing tomorrow gets a polite automatic reply and nothing else.</li>
+</ul>

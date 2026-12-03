@@ -1,37 +1,47 @@
 <!--
 {
-  "slug": "how-chatbots-work",
-  "title": "How chatbots work",
-  "intro": "ChatGPT, Claude and Gemini run on large language models. A language model writes by guessing the next word, again and again.",
+  "slug": "asking-good-questions",
+  "title": "Asking good legal questions",
+  "intro": "The way you ask changes the answer you get. A clear, detailed prompt gets a much more useful reply.",
   "tryIt": {
     "tool": "ChatGPT, Claude or Gemini",
-    "prompt": "Finish this sentence in five different ways. Start with the most expected ending and end with the most surprising one: \"The court granted the motion because...\""
+    "prompt": "I'm a first-year law student. Explain the difference between a motion to dismiss and a motion for summary judgment in U.S. federal court. Use a simple made-up example about a slip-and-fall case. Keep it under 250 words, and tell me which rules I should read to check your answer."
   },
   "quiz": {
-    "q": "What does a language model do, at the most basic level?",
+    "q": "Which prompt is most likely to get a useful answer about whether non-competes are enforceable in Texas?",
     "opts": [
-      "It looks up answers in a database of court opinions",
-      "It predicts the next piece of text, again and again",
-      "It copies the closest matching sentence from the web",
-      "It applies grammar rules a programmer wrote for it"
+      "A short question with no state or role, so it isn't biased",
+      "Your role, the state, the task and a request to flag doubts",
+      "The client's full contract and name, so it has every fact",
+      "A request to answer confidently and leave out caveats"
     ],
     "correct": 1,
-    "feedback": "A language model guesses the next word, or part of a word, adds it, and repeats. Unless it is connected to a database, it is not looking anything up."
+    "feedback": "A useful prompt gives your role, the place, the task and the format, and asks the AI to flag doubts. Pasting in a client's contract and name shares confidential information with a chatbot, which you should not do."
   },
-  "tech": "Chat models are a kind of <strong>Transformer</strong>. Each layer uses a step called <strong>self-attention</strong> to let every word piece look at the others, then passes the result through a small network. The last layer gives a probability for every possible next piece. A model's list of pieces, its vocabulary, usually holds about 100,000 to 200,000 of them. The model writes one piece at a time. Legal research tools add a search step before the model writes, which is covered in the lesson <a href=\"lesson:building-with-ai\">Building with AI</a>.",
+  "tech": "Behind the chat window, your message is joined to the earlier conversation and to hidden instructions from the company, called the <strong>system prompt</strong>. Methods that help with legal tasks include giving a clear role and task, showing an example of the output you want (called <strong>few-shot</strong> prompting), asking the model to list its assumptions, asking for a fixed format, and splitting a big job, such as a research memo, into smaller steps. Asking the model to cite sources does not make the sources real. You still have to check each one.",
   "sources": [
-    {"title": "Ashish Vaswani et al., *Attention Is All You Need*, 30 Advances in Neural Information Processing Systems (2017)", "url": "https://proceedings.neurips.cc/paper_files/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html"}
+    {"title": "Tom B. Brown et al., *Language Models Are Few-Shot Learners*, 33 Advances in Neural Information Processing Systems 1877 (2020)", "url": "https://proceedings.neurips.cc/paper/2020/hash/1457c0d6bfcb4967418bfb8ac142f64a-Abstract.html"},
+    {"title": "Jason Wei et al., *Chain-of-Thought Prompting Elicits Reasoning in Large Language Models*, 35 Advances in Neural Information Processing Systems (2022)", "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/9d5609613524ecf4f15af0f7b31abca4-Abstract-Conference.html"}
   ]
 }
 -->
-<h2>Guessing the next word</h2>
-<p>A language model does one main job. It looks at some text and guesses which word comes next. Then it adds that word and guesses again. In training, it practices this billions of times on a huge amount of writing. After all that practice, it gets good at writing text that reads well.</p>
-<p>You can try it below. The bars show how likely the model thinks each next word is.</p>
-<div data-demo="nextword" data-say="The page has a small demo here. Click a word to add it to the sentence, and see what the model guesses next."></div>
-<div class="callout"><p class="label">Why this matters for lawyers</p><p>A chatbot writes what <em>sounds</em> likely. A case name that sounds right, with a citation in the right format, is exactly the kind of thing it can produce, whether or not the case exists. The lesson <a href="lesson:when-chatbots-get-it-wrong">When chatbots get it wrong</a> shows what happened when lawyers forgot this.</p></div>
-<h2>What "large" means</h2>
-<p>A model stores what it learned as billions of numbers that training adjusts. These numbers are called <strong>parameters</strong>. The biggest models have hundreds of billions of them or more. Within one company's lineup, larger models usually handle hard tasks better, and they cost more to run. A newer small model can beat an older large one.</p>
-<h2>What they learn from</h2>
-<p>Language models learn from books, websites, computer code and other writing, which can include court opinions and statutes that are online. That is why a chatbot can explain a legal idea well. It does not mean it knows the current law where you practice.</p>
-<h2>How much they understand</h2>
-<p>Researchers still argue about how much these models understand. Usually the text is helpful, and sometimes it is wrong in ways that are hard to spot. Your own judgment still decides what goes to a client or a court.</p>
+<h2>Your words matter</h2>
+<p>The message you type is called a <strong>prompt</strong>. A prompt with no context gets a general answer. Adding your role, jurisdiction and task gets one you can use.</p>
+<div class="compare">
+<div class="compare-col weak"><p class="compare-label">Vague prompt</p><p class="compare-prompt">"Tell me about landlord-tenant law."</p><p class="compare-label">Usual answer</p><p>A general overview that fits no state in particular and no real problem.</p></div>
+<div class="compare-col strong"><p class="compare-label">Specific prompt</p><p class="compare-prompt">"I'm a paralegal in Illinois. Make a checklist of the facts to collect from a tenant who says the landlord kept the security deposit. Put it in a table, and list the statute I should read to confirm the rules."</p><p class="compare-label">Usual answer</p><p>A practical checklist you can use, plus a pointer to the law you must check yourself.</p></div>
+</div>
+<h2>What to put in a good prompt</h2>
+<ul>
+<li><strong>Who you are.</strong> Say your role, such as student, paralegal or associate, and what you already know.</li>
+<li><strong>Where.</strong> Name the country, state or court. Law differs from place to place.</li>
+<li><strong>The task.</strong> Say exactly what you want, such as a checklist, an outline or a plain-language summary.</li>
+<li><strong>The shape of the answer.</strong> Ask for a table, bullet points or a set length.</li>
+<li><strong>Honesty.</strong> Ask it to say what it is unsure about and which sources you should check.</li>
+</ul>
+<div class="callout"><p class="label">Leave client details out</p><p>Describe the problem with made-up names and only the facts the AI needs. Do not paste in client names, private documents or anything covered by your duty of confidentiality, unless your employer has approved the tool for that use. The lesson <a href="lesson:confidentiality-and-privilege">Confidentiality and privilege</a> explains why.</p></div>
+<h2>Keep the conversation going</h2>
+<p>Your first prompt does not need to be perfect. Reply with things like "make it shorter," "write it for a client with no legal training" or "what facts would change your answer?" Chatbots remember the conversation, so improving the answer bit by bit is normal.</p>
+<h2>What chatbots do well and less well</h2>
+<p>Chatbots are good at explaining ideas, making outlines and checklists, and rewriting text for a different reader. They are also good at summing up a long document you give them.</p>
+<p>They are weak at exact legal sources. They can invent cases and quotes, mix up states and miss recent changes in the law.</p>
