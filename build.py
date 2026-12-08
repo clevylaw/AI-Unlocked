@@ -434,7 +434,7 @@ def lesson_page(course, l, flat, manifest):
     if l.get("sources"):
         sources_html = ('<section class="sources" aria-labelledby="src-h"><h2 id="src-h">Sources</h2><ol>'
                         + "".join(f'<li id="src-{i}">{cite_html(x["title"])}. <a href="{esc(x["url"])}" target="_blank" rel="noopener">Open source<span class="sr-only"> {i} (opens in a new tab)</span></a></li>' for i, x in enumerate(l["sources"], 1))
-                        + '</ol><p class="muted">Links go to other websites. Some may need a subscription. Check the original documents before relying on them.</p></section>')
+                        + f'</ol><p class="muted">Links go to other websites, and some need a subscription. <a href="{root}about/how-verified/">How these sources were checked</a>.</p></section>')
     further_html = ""
     picks = course.get("further_reading", {}).get(l["ref"], [])
     if picks:
@@ -462,7 +462,7 @@ def lesson_page(course, l, flat, manifest):
     content = f'''
 <p class="print-only print-head">{SITE_NAME} · {SITE_URL}{rel} · Content last reviewed {REVIEWED}</p>
 <header class="page-head lesson-head"><p class="eyebrow">Module {m["id"]} · Lesson {l["index"] + 1} of {len(m["lessons"])}</p><h1 id="page-title" tabindex="-1" data-r="0">{esc(l["title"])}</h1><p class="page-intro" data-r="1">{esc(l["intro"])}</p></header>
-<div class="lesson-bar"><div class="listen" id="listen" hidden></div><span class="lesson-time-note">{icon("clock", "ico-sm")} {l["read"]} min read · {l["practice"]} min practice</span><span class="lesson-reviewed">Reviewed {esc(l.get("reviewed", REVIEWED))} · <a href="{root}changes/">What changed</a></span></div>
+<div class="lesson-bar"><div class="listen" id="listen" hidden></div><span class="lesson-time-note">{icon("clock", "ico-sm")} {l["read"]} min read · {l["practice"]} min practice</span><span class="lesson-reviewed">Reviewed {esc(l.get("reviewed", REVIEWED))} · <a href="{root}about/how-verified/">How it was checked</a> · <a href="{root}changes/">What changed</a></span></div>
 <p class="path-strip" id="path-strip"></p>
 <script type="application/json" id="read-data">{read_json}</script>
 <article class="lesson-body">{body}</article>
@@ -538,6 +538,7 @@ def build_pages(course):
 <li>Regulation (EU) 2024/1689, the Artificial Intelligence Act</li>
 <li>Varun Magesh et al., <em>Hallucination-Free? Assessing the Reliability of Leading AI Legal Research Tools</em>, 22 J. Empirical Legal Stud. 216 (2025)</li>
 </ul>
+<p><a href="about/how-verified/">How these sources were found and checked</a></p>
 <p class="muted">Content last reviewed {REVIEWED}. General education, not legal advice.</p></section>'''
     out[""] = page("", key="home", title=SITE_NAME, hero=hero, body=body,
                    desc=f"{TAGLINE}. {total_lessons} short lessons with real legal examples, covering ethics duties, confidentiality, fake citations and legal AI tools. Free, with no account.")
@@ -719,6 +720,16 @@ def build_pages(course):
                                          crumbs=[("Home", ""), ("Practice", "practice/"), (dg["title"], None)], desc=dg["desc"],
                                          scripts=("assets/practice.js",))
 
+    # How this course was checked
+    hv = open(os.path.join(SRC, "how-verified.html"), encoding="utf-8").read()
+    hm = re.match(r"\s*<!--(.*?)-->(.*)", hv, re.S)
+    hmeta = json.loads(hm.group(1))
+    au = course["author"]
+    hbody = (f'<div class="prose">{hm.group(2).strip()}'
+             f'<p class="muted">{esc(au["name"])}, author of this course. Last reviewed {REVIEWED}.</p></div>')
+    out["about/how-verified/"] = page("about/how-verified/", key="about", title=hmeta["title"], body=hbody, wide=False, intro=esc(hmeta["intro"]),
+                                      crumbs=[("Home", ""), ("About", "about/"), (hmeta["title"], None)], desc=hmeta["desc"])
+
     # What changed
     changes = json.load(open(os.path.join(SRC, "changes.json"), encoding="utf-8"))
     slug_title = {l["slug"]: l["title"] for m in course["modules"] for l in m["lessons"]}
@@ -733,7 +744,7 @@ def build_pages(course):
                  + (f'<p class="change-lessons">Lessons: {links}</p>' if links else "") + "</li>")
     body = (f'<ol class="changes">{rows}</ol>'
             '<p class="muted">The <a href="../tools/">AI tools</a> and <a href="../models/">AI models</a> lists are checked every week, and the laws, '
-            'rules and cases the lessons rely on are checked every month. Changes that affect a lesson are listed here.</p>')
+            'rules and cases the lessons rely on are checked every month. Changes that affect a lesson are listed here. <a href="../about/how-verified/">How the course is checked</a>.</p>')
     out["changes/"] = page("changes/", key="about", title="What changed", body=body, wide=False,
                            intro="Changes to the lessons, newest first, including updates to the laws, rules and cases they cover.",
                            desc=f"A dated list of changes to {SITE_NAME}, including law and court rule updates.")
@@ -747,6 +758,7 @@ def build_pages(course):
                             "x": plain(l["body"]) + " " + plain(l.get("tech", "")) + " " + l["quiz"]["q"] + " " + " ".join(x["title"].replace("*", "") for x in l.get("sources", []))})
     for r in resources:
         entries.append({"t": r["title"], "u": f"resources/{r['slug']}/", "k": "Resource", "d": r["intro"], "x": plain(r["body"])})
+    entries.append({"t": hmeta["title"], "u": "about/how-verified/", "k": "Page", "d": hmeta["intro"], "x": plain(hm.group(2))})
     entries.append({"t": cc["title"], "u": "practice/citation-check/", "k": "Practice", "d": cc["intro"], "x": "fake citation hallucination citator overruled misquote exercise"})
     entries.append({"t": dg["title"], "u": "practice/can-i-use-ai/", "k": "Practice", "d": dg["intro"], "x": "confidentiality approved tool protective order court rules decision guide"})
     for g in terms:
@@ -792,7 +804,7 @@ def build_pages(course):
 <h2>Corrections</h2>
 <p>If you spot a mistake or an out-of-date rule, use <strong>Report a correction</strong> at the end of any lesson or at the bottom of any page. It opens a short form on GitHub, which needs a free GitHub account. Please include a source if you have one.</p>
 <h2>Sources</h2>
-<p>Lessons that describe court cases, ethics opinions, laws or studies end with a list of sources. Some sources need a subscription. Check the original documents before relying on them.</p>
+<p>Every lesson ends with a list of sources: court decisions, laws and rules, ethics opinions and peer-reviewed research. <a href="how-verified/">How this course was checked</a> explains how each source was found and checked, and how AI was used to build the course.</p>
 </div>'''
     out["about/"] = page("about/", key="about", title="About this site", body=body, wide=False,
                          intro=f"What {SITE_NAME} is, how it stays up to date, and what happens to your progress.",

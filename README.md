@@ -17,6 +17,7 @@ Every page is generated. Edit the files in `src/`, then run the build.
 | Monthly check of the laws, rules and cases the lessons rely on | A cloud routine that follows `docs/law-check.md` and writes its findings to `docs/law-check-report.md`. It never changes lessons. |
 | Recorded read-aloud audio | `audio/` (made by `make_audio.py`) |
 | Practice lab exercises (spot the fake citation, Can I use AI for this?) | `src/practice.json` (content) and `assets/practice.js` (how they work) |
+| How this course was checked page | `src/how-verified.html` |
 | What changed page | `src/changes.json`. Add an entry whenever a lesson changes because the law, a rule or a case changed. |
 
 ```bash
