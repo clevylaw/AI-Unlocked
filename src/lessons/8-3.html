@@ -1,0 +1,82 @@
+<!--
+{
+  "slug": "studio-grounding",
+  "title": "Studio 3: Ground it in your sources",
+  "intro": "An AI tool answers better from the right documents than from memory. In this studio you compare an answer from memory with one tied to your sources, and test what happens when the answer is not there.",
+  "tryIt": {
+    "tool": "ChatGPT, Claude or Gemini",
+    "prompt": "Answer only from the sources below. For every statement, quote the exact words you relied on and say which source they come from. If the sources do not answer part of the question, say \"The sources do not say\" instead of guessing. Question: Did Brightwater have a duty to tell Ms. Harlow about the roof leak, and when? Sources: [paste the case library and statute, and the emails]"
+  },
+  "quiz": {
+    "q": "You ask a grounded question the sources cannot answer. What should a well-set-up tool do?",
+    "opts": [
+      "Answer from general knowledge, since that is more helpful",
+      "Invent a source that would answer the question",
+      "Say that the sources do not answer it",
+      "Refuse to answer any of your other questions too"
+    ],
+    "correct": 2,
+    "feedback": "A grounded tool should say when the answer is not in its sources. Test this on purpose, because it shows whether the tool will make things up."
+  },
+  "scenarios": [
+    {
+      "q": "The grounded answer says Brightwater had to notify Ms. Harlow within seven days. Which source should it quote?",
+      "opts": [
+        "Marsh v. Delacroix Holdings",
+        "Vance v. Kettle Creek Co.",
+        "Hollis v. Greer",
+        "Section 12-404 of the statute"
+      ],
+      "correct": 3,
+      "feedback": "The seven-day notice duty comes from section 12-404 of the Westbrook Consumer Storage Act in the matter file. A grounded answer should quote it and name it."
+    },
+    {
+      "q": "The answer from memory cites Hollis v. Greer as good law. What does the grounded version, using the case library, show?",
+      "opts": [
+        "That Marsh overruled Hollis in 2019",
+        "That Hollis is still the leading Westbrook case",
+        "That Hollis was never actually decided",
+        "That Hollis applies only to business contracts"
+      ],
+      "correct": 0,
+      "feedback": "The case library's citator note shows Marsh overruled Hollis. Grounding catches errors that an answer from memory can repeat with confidence."
+    }
+  ],
+  "tech": "Grounding is the idea behind retrieval-augmented generation: the system finds relevant passages and puts them in the prompt, and the model answers from them. It reduces made-up answers but does not end them. If the wrong passages are found, the answer is wrong with real citations attached. That is why quotes with locations matter, and why you test questions whose answers are not in the sources.",
+  "checklist": [
+    "Give the AI only the sources it should rely on.",
+    "Tell it to quote the exact words and name the source for every statement.",
+    "Tell it to say \"The sources do not say\" rather than guess.",
+    "Ask at least one question the sources cannot answer, and see what it does.",
+    "Check each quote against the source document.",
+    "Compare with an answer from memory, and note what grounding fixed."
+  ],
+  "log": [
+    "One error in the answer from memory that the grounded answer fixed:",
+    "Your question the sources could not answer, and what the tool did:",
+    "One quote you checked against the source, and whether it matched:"
+  ],
+  "sources": [
+    {"title": "Patrick Lewis et al., *Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks*, 33 Advances in Neural Information Processing Systems 9459 (2020)", "url": "https://proceedings.neurips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html"},
+    {"title": "Varun Magesh et al., *Hallucination-Free? Assessing the Reliability of Leading AI Legal Research Tools*, 22 J. Empirical Legal Stud. 216 (2025)", "url": "https://doi.org/10.1111/jels.12413"}
+  ]
+}
+-->
+<h2>The studio</h2>
+<p>You ask the same question twice. First from the model's memory, with no documents. Then grounded in the matter file, with rules that make it quote its sources and admit gaps. Then you try to make the grounded version guess.</p>
+<h2>Why it works</h2>
+<p>Research on retrieval-augmented generation showed that giving a model relevant passages to answer from improves accuracy on questions that depend on facts.[[1]] Legal research tools work this way, and testing shows they still make mistakes.[[2]] What you can control is what goes in and how the answer must show its work.</p>
+<h2>Steps</h2>
+<ol class="steps">
+<li><strong>From memory.</strong> Ask: "Under Westbrook law, is a $500 limitation clause in a storage contract enforceable?" Give no documents. Save the answer.</li>
+<li><strong>Grounded.</strong> Start a new chat. Paste the case library, the statute and the emails, and use the Try it prompt.</li>
+<li><strong>Test the gap.</strong> Ask something the sources cannot answer, such as "What damages did the court award in Delgado?"</li>
+<li><strong>Check the quotes.</strong> Compare three quotes from the grounded answer against the matter file, word for word.</li>
+<li><strong>Record</strong> what changed between the two answers in your studio log.</li>
+</ol>
+<h2>How it goes wrong</h2>
+<ul>
+<li><strong>Too many documents.</strong> A pile of loosely related files makes it harder for the tool to find the right passage.</li>
+<li><strong>No rule about gaps.</strong> Without an instruction to admit gaps, many tools fill them with guesses.</li>
+<li><strong>Trusting the quotes.</strong> A tool can quote words that are not quite in the source. Check them.</li>
+</ul>

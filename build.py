@@ -53,7 +53,7 @@ def load_course():
         for l in mm["lessons"]:
             words = lambda h: len([w for w in re.sub(r"<[^>]+>", " ", h or "").split() if re.search(r"[A-Za-z0-9]", w)])
             l["read"] = max(1, -(-(words(l["body"]) + words(l["intro"])) // 160))  # about 160 words a minute, rounded up
-            l["practice"] = (1 if l.get("quiz") else 0) + -(-len(l.get("scenarios", [])) // 2) + (2 if l.get("tryIt") else 0)
+            l["practice"] = (1 if l.get("quiz") else 0) + -(-len(l.get("scenarios", [])) // 2) + (2 if l.get("tryIt") else 0) + (20 if l.get("log") else 0)
             l["time"] = l["read"] + l["practice"]
     return course
 
@@ -390,7 +390,15 @@ def lesson_page(course, l, flat, manifest):
     root = "../../"
     body, texts = add_read_ids(footnote_refs(resolve_links(l["body"], root, course)), 2)
     blocks = [{"t": sentence(l["title"])}, {"t": sentence(l["intro"])}] + [{"t": t} for t in texts]
-    tech_html = try_html = quiz_html = check_html = practice_html = ""
+    tech_html = try_html = quiz_html = check_html = practice_html = log_html = ""
+    if l.get("log"):
+        fields = "".join(f'<div class="log-field"><label for="log-{l["slug"]}-{i}">{esc(q)}</label>'
+                         f'<textarea id="log-{l["slug"]}-{i}" rows="4" data-log-i="{i}"></textarea></div>' for i, q in enumerate(l["log"]))
+        log_html = (f'<section class="studio-log" data-studio="{esc(l["slug"])}" data-studio-title="{esc(l["title"])}" aria-labelledby="log-h">'
+                    f'<h2 id="log-h">Your studio log</h2><p class="checklist-note">Saved only in this browser as you type. '
+                    f'Download all your studio notes as one file to keep them or share them with a supervisor.</p>{fields}'
+                    f'<div class="cite-actions"><button class="btn-secondary" type="button" data-log-download>Download my studio log</button></div>'
+                    f'<p class="cite-result" role="status" aria-live="polite" data-log-status></p></section>')
     PRACTICE = {"checking-ai-legal-research": ("citation-check", "Spot the fake citation"), "when-chatbots-get-it-wrong": ("citation-check", "Spot the fake citation"),
                 "courts-and-ai": ("citation-check", "Spot the fake citation"), "confidentiality-and-privilege": ("can-i-use-ai", "Can I use AI for this?"),
                 "duties-when-using-ai": ("can-i-use-ai", "Can I use AI for this?"), "supervising-ai-use": ("can-i-use-ai", "Can I use AI for this?"),
@@ -467,6 +475,7 @@ def lesson_page(course, l, flat, manifest):
 <script type="application/json" id="read-data">{read_json}</script>
 <article class="lesson-body">{body}</article>
 {check_html}
+{log_html}
 {practice_html}
 {tech_html}
 {try_html}
@@ -561,7 +570,7 @@ def build_pages(course):
     body = (f'<div class="actions" id="lessons-action" style="margin-bottom:28px"></div>'
             f'<div class="modules-grid">{"".join(module_card(m, root) for m in course["modules"])}</div>')
     out["lessons/"] = page("lessons/", key="lessons", title="Lessons", body=body,
-                           intro=f"{total_lessons} lessons in {len(course['modules'])} modules. Start with the foundations, then your duties and the everyday work. Module 5 covers practice areas and settings. Module 7 is optional, for technical readers.",
+                           intro=f"{total_lessons} lessons in {len(course['modules'])} modules. Start with the foundations, then your duties and the everyday work. Module 5 covers practice areas and settings. Module 7 is optional, for technical readers. Module 8 is an advanced studio for people who already use AI at work.",
                            desc=f"All {total_lessons} lessons of {SITE_NAME}, a free course on AI for legal work, in plain English.")
 
     # Modules and reviews
@@ -661,7 +670,8 @@ def build_pages(course):
     cc, dg = pr["citation_check"], pr["decision_guide"]
     cards = (f'<ul class="module-toc resource-list practice-list">'
              f'<li><a href="citation-check/"><span class="toc-text"><strong>{esc(cc["title"])}</strong><span>{esc(cc["intro"])}</span></span></a></li>'
-             f'<li><a href="can-i-use-ai/"><span class="toc-text"><strong>{esc(dg["title"])}</strong><span>{esc(dg["intro"])}</span></span></a></li></ul>'
+             f'<li><a href="can-i-use-ai/"><span class="toc-text"><strong>{esc(dg["title"])}</strong><span>{esc(dg["intro"])}</span></span></a></li>'
+             f'<li><a href="matter-file/"><span class="toc-text"><strong>Studio matter file</strong><span>The made-up case file used in the advanced AI studio lessons in module 8.</span></span></a></li></ul>'
              '<p class="muted" style="margin-top:18px">The exercises run in your browser. Nothing you choose is sent anywhere. Everything in them is made up.</p>')
     out["practice/"] = page("practice/", key="practice", title="Practice lab", body=cards,
                             intro="Hands-on exercises for two skills that matter most: checking AI research and deciding when AI is safe to use.",
@@ -719,6 +729,14 @@ def build_pages(course):
     out["practice/can-i-use-ai/"] = page("practice/can-i-use-ai/", key="practice", title=dg["title"], body=body, intro=esc(dg["intro"]),
                                          crumbs=[("Home", ""), ("Practice", "practice/"), (dg["title"], None)], desc=dg["desc"],
                                          scripts=("assets/practice.js",))
+
+    mf = open(os.path.join(SRC, "matter-file.html"), encoding="utf-8").read()
+    mm_ = re.match(r"\s*<!--(.*?)-->(.*)", mf, re.S)
+    mmeta = json.loads(mm_.group(1))
+    mbody = f'<div class="prose matter">{mm_.group(2).strip()}</div><p>Studios that use this file: ' + ", ".join(
+        f'<a href="../../lessons/{l["slug"]}/">{esc(l["title"])}</a>' for m in course["modules"] if m["slug"] == "ai-studio" for l in m["lessons"]) + ".</p>"
+    out["practice/matter-file/"] = page("practice/matter-file/", key="practice", title=mmeta["title"], body=mbody, wide=False, intro=esc(mmeta["intro"]),
+                                        crumbs=[("Home", ""), ("Practice", "practice/"), ("Studio matter file", None)], desc=mmeta["desc"])
 
     # How this course was checked
     hv = open(os.path.join(SRC, "how-verified.html"), encoding="utf-8").read()

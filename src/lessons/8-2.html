@@ -1,0 +1,95 @@
+<!--
+{
+  "slug": "studio-cross-check",
+  "title": "Studio 2: Make the models argue",
+  "intro": "One model's answer is a draft. In this studio, one model drafts, a second checks the draft against your sources and a third argues the other side. You decide.",
+  "tryIt": {
+    "tool": "A second AI tool, different from the one that wrote the draft",
+    "prompt": "You are auditing a draft legal memo for a made-up practice matter. Here are the only sources you may rely on: [paste the case library and statute]. Here is the draft: [paste the draft]. Make a table with one row for each legal statement in the draft. Columns: the statement, the source it relies on, the exact supporting words from that source, and whether the source supports it fully, partly or not at all."
+  },
+  "quiz": {
+    "q": "Two AI tools give the same answer about clause 9. What does their agreement prove?",
+    "opts": [
+      "That the answer is correct, since two separate tools agreed",
+      "Nothing by itself. Check it against the sources.",
+      "That both tools must have read the sources correctly",
+      "That a Westbrook court would reach the same result"
+    ],
+    "correct": 1,
+    "feedback": "Models can share the same blind spots and the same mistakes. Agreement is a signal to look at, not proof. The sources decide."
+  },
+  "scenarios": [
+    {
+      "q": "In the cross-check, what is the auditor model's job?",
+      "opts": [
+        "Rewrite the draft so it sounds more persuasive to the court",
+        "Write a completely new memo from scratch in its own words",
+        "Check each statement against the allowed sources",
+        "Decide which side should win the case and say why"
+      ],
+      "correct": 2,
+      "feedback": "The auditor checks each statement against the sources and shows the supporting words. That makes the draft's weak spots easy to find."
+    },
+    {
+      "q": "Why use made-up files for this studio, rather than a real client's documents?",
+      "opts": [
+        "Because real client files are usually too long for AI tools",
+        "Because made-up files always produce better answers from AI",
+        "Because the ethics rules ban using more than one AI tool",
+        "Each extra tool is another company seeing the data"
+      ],
+      "correct": 3,
+      "feedback": "Every tool you add is another company handling the information. For real matters, use tools approved for client data, such as a firm platform that offers several models under one contract."
+    },
+    {
+      "q": "The devil's-advocate model says Brightwater will argue Ms. Harlow could have scrolled back to read clause 9. What do you do with that?",
+      "opts": [
+        "Check it against the sources and testimony, and answer it",
+        "Ignore it, since the deposition already settles the whole issue",
+        "Ask the drafting model whether the argument is any good",
+        "Drop the claim, since any counterargument means it will fail"
+      ],
+      "correct": 0,
+      "feedback": "A good counterargument is a gift. Check it against Delgado and the deposition, then decide how the memo should answer it."
+    }
+  ],
+  "tech": "In research on multiagent debate, several language model instances proposed answers and critiqued each other over several rounds. It improved reasoning and reduced false statements on the tasks tested. Different models make different mistakes, so using different products for the drafter and the auditor usually catches more than asking one model to check itself. Keep the sources identical for every model, so differences come from reasoning, not from what each model was shown.",
+  "checklist": [
+    "Use only made-up or approved material, and count each tool as another company seeing it.",
+    "Give every model the same framing and the same sources.",
+    "Have one model draft, a second audit against the sources and a third argue the other side.",
+    "Make the auditor quote the supporting words for each statement.",
+    "Treat agreement between models as a signal, not proof.",
+    "Check every authority yourself before anything goes to the partner."
+  ],
+  "log": [
+    "Which tools did you use for drafter, auditor and devil's advocate?",
+    "Which statements did the auditor mark as not supported, and was it right?",
+    "The strongest counterargument, and how your memo answers it:"
+  ],
+  "sources": [
+    {"title": "Yilun Du et al., *Improving Factuality and Reasoning in Language Models through Multiagent Debate*, 235 Proc. Mach. Learning Rsch. 11733 (2024)", "url": "https://proceedings.mlr.press/v235/du24e.html"},
+    {"title": "Varun Magesh et al., *Hallucination-Free? Assessing the Reliability of Leading AI Legal Research Tools*, 22 J. Empirical Legal Stud. 216 (2025)", "url": "https://doi.org/10.1111/jels.12413"},
+    {"title": "ABA Comm. on Ethics & Pro. Resp., Formal Op. 512, *Generative Artificial Intelligence Tools* (July 29, 2024)", "url": "https://www.americanbar.org/content/dam/aba/administrative/professional_responsibility/ethics-opinions/aba-formal-opinion-512.pdf"}
+  ]
+}
+-->
+<h2>The studio</h2>
+<p>You take your framing from Studio 1 and run it through three roles, ideally in three different AI tools. One drafts. One audits the draft against the sources. One argues for Brightwater. Then you reconcile them, the way a careful lawyer weighs a junior's memo and the other side's brief.</p>
+<h2>Why it works</h2>
+<p>Researchers found that when several AI models propose answers and critique each other, reasoning improves and false statements drop on the tasks they tested.[[1]] Legal tools still give false or misleading answers in testing, even when they link to real cases,[[2]] so a structured check is worth the extra minutes.</p>
+<p>The rules do not change with the number of tools. You stay responsible for the work, and each tool is another place client information could go.[[3]] That is why this studio uses a made-up file.</p>
+<h2>Steps</h2>
+<ol class="steps">
+<li><strong>Draft.</strong> In tool A, paste your framing and the case library. Ask for a short memo answering the partner's three questions.</li>
+<li><strong>Audit.</strong> In tool B, paste the same sources and the draft, using the Try it prompt. Ask for a table that checks each legal statement against the sources.</li>
+<li><strong>Argue.</strong> In tool C, ask: "You represent Brightwater. Using only these sources and facts, make the strongest case that clause 9 is enforceable and that Brightwater was not negligent."</li>
+<li><strong>Reconcile.</strong> List where the three disagree. Decide each point yourself, from the sources.</li>
+<li><strong>Verify.</strong> Check every case and quote in the final memo against the matter file, as you would against a real database.</li>
+</ol>
+<h2>How it goes wrong</h2>
+<ul>
+<li><strong>Different inputs.</strong> Each model got a different version of the facts, so their differences mean nothing.</li>
+<li><strong>Agreement as proof.</strong> Two models repeat the same mistake, and nobody checks the source.</li>
+<li><strong>Letting a model decide.</strong> The reconciling step is yours. A model can list the disagreements, but it should not settle them.</li>
+</ul>

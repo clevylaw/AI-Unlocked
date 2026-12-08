@@ -192,6 +192,34 @@
         "correct": 3,
         "feedback": "Looking up real sources first helps, but the Stanford study found leading legal tools still gave false or misleading answers 17 to 33 percent of the time."
       }
+    },
+    {
+      "id": 8,
+      "slug": "ai-studio",
+      "icon": "sparkles",
+      "color": "berry",
+      "level": "Advanced",
+      "title": "AI studio (advanced)",
+      "desc": "Hands-on studios on one made-up matter: frame before you prompt, make several AI models check each other, ground answers in your sources, build and test a playbook bot, use AI as a coach and work as a team.",
+      "recap": [
+        "Try the problem yourself and frame the question, the place and the sources before you prompt.",
+        "Have one model draft, a second audit against the sources and a third argue the other side. You decide.",
+        "Ground answers in the right sources, require quotes and test what the tool does when the answer is not there.",
+        "Turn a playbook into saved instructions, test them on known answers and name an owner.",
+        "Use AI to question you, not answer for you, so the skill stays with you.",
+        "Work by matter in a shared space with roles, reviews and one person who signs off."
+      ],
+      "scenario": {
+        "q": "Three AI tools agree that clause 9 is unenforceable. The deadline is close. What is still required before the memo goes to the partner?",
+        "opts": [
+          "Nothing, since three tools agreed with each other",
+          "Check each authority and quote against the sources yourself",
+          "Ask a fourth tool to confirm the other three",
+          "Add a footnote saying several AI tools agreed"
+        ],
+        "correct": 1,
+        "feedback": "Agreement between models is a signal, not proof. Every authority and quote still has to be checked against the sources by the person responsible."
+      }
     }
   ],
   "questions": [
@@ -358,6 +386,25 @@
         "2-2",
         "4-7",
         "4-5"
+      ]
+    },
+    "advanced": {
+      "name": "Advanced practice",
+      "summary": "For people who already use AI at work. A refresher on your duties and on checking research, then seven hands-on studios on one made-up matter: framing, cross-checking several models, grounding, building and testing a bot, coaching and teamwork.",
+      "steps": [
+        "2-1",
+        "2-2",
+        "2-3",
+        "3-2",
+        "7-4",
+        "7-5",
+        "8-1",
+        "8-2",
+        "8-3",
+        "8-4",
+        "8-5",
+        "8-6",
+        "8-7"
       ]
     }
   },

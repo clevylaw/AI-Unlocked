@@ -7,7 +7,8 @@
      ailearn_certname_v1   "Name on the certificate"
      ailearn_rate          read-aloud speed
      ailearn_voice_v1      read-aloud voice ("recorded" or a device voice name)  (new)
-     ailearn_layout_v1     module numbering the saved progress uses (3 since December 2026) */
+     ailearn_layout_v1     module numbering the saved progress uses (3 since December 2026)
+     ailearn_studio_v1     AI studio notes { slug: { title, items: [ { q, a } ] } } (new) */
 (function () {
   "use strict";
   const C = window.COURSE, MODULES = C.modules, PATHS = C.paths, QUESTIONS = C.questions;
@@ -119,7 +120,7 @@
     };
     $("#move-copy").addEventListener("click", async () => {
       const out = $("#move-out");
-      out.value = toCode({ v: LAYOUT, p: progress, path: myPath, certs, name: certName, rate: load("ailearn_rate", null), voice: load("ailearn_voice_v1", null) });
+      out.value = toCode({ v: LAYOUT, p: progress, path: myPath, certs, name: certName, rate: load("ailearn_rate", null), voice: load("ailearn_voice_v1", null), studio: load("ailearn_studio_v1", {}) });
       out.hidden = false; out.focus(); out.select();
       let copied = false;
       try { await navigator.clipboard.writeText(out.value); copied = true; } catch (e) {}
@@ -143,9 +144,47 @@
       if (!certName && typeof d.name === "string") certName = d.name.slice(0, 80);
       if (typeof d.rate === "number") store("ailearn_rate", d.rate);
       if (d.voice === null || typeof d.voice === "string") store("ailearn_voice_v1", d.voice);
+      if (d.studio && typeof d.studio === "object" && !Array.isArray(d.studio)) {
+        const mine = load("ailearn_studio_v1", {}) || {};
+        Object.entries(d.studio).forEach(([k, v]) => { if (!mine[k] && v && Array.isArray(v.items)) mine[k] = v; });
+        store("ailearn_studio_v1", mine);
+      }
       save();
       say(`Done. Added ${added} lesson${added === 1 ? "" : "s"} to this browser. You now have ${Object.keys(progress).length} finished and ${certs.length} certificate${certs.length === 1 ? "" : "s"}.`, true);
       $("#move-in").value = "";
+    });
+  }
+
+  // ---------- AI studio log (studio lessons) ----------
+  const studioBox = $(".studio-log");
+  let studio = load("ailearn_studio_v1", {});
+  if (!studio || typeof studio !== "object" || Array.isArray(studio)) studio = {};
+  if (studioBox) {
+    const slug = studioBox.dataset.studio, title = studioBox.dataset.studioTitle;
+    const areas = $$("textarea[data-log-i]", studioBox);
+    const saved = (studio[slug] && studio[slug].items) || [];
+    areas.forEach((ta, i) => { if (saved[i] && saved[i].a) ta.value = saved[i].a; });
+    let timer = null;
+    const keep = () => {
+      studio[slug] = { title, items: areas.map(ta => ({ q: $(`label[for="${ta.id}"]`).textContent, a: ta.value })) };
+      store("ailearn_studio_v1", studio);
+    };
+    studioBox.addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(keep, 300); });
+    $("[data-log-download]", studioBox).addEventListener("click", () => {
+      keep();
+      const order = MODULES.flatMap(m => m.lessons.map(l => l.slug));
+      const slugs = Object.keys(studio).sort((a, b) => order.indexOf(a) - order.indexOf(b));
+      const lines = ["AI for Legal Work: my AI studio log", `Saved ${new Date().toLocaleDateString()}`, "Practice matter: Harlow v. Brightwater Storage (made up)", ""];
+      slugs.forEach(s => {
+        const e = studio[s]; if (!e || !e.items.some(x => x.a.trim())) return;
+        lines.push("== " + e.title + " ==");
+        e.items.forEach(x => { lines.push(x.q); lines.push(x.a.trim() || "(not answered)"); lines.push(""); });
+      });
+      const blob = new Blob([lines.join("\n")], { type: "text/plain" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob); a.download = "AI for Legal Work - studio log.txt"; a.hidden = true;
+      document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+      $("[data-log-status]", studioBox).textContent = "Saved. Look in your Downloads folder.";
     });
   }
 

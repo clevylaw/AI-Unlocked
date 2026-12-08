@@ -1,0 +1,83 @@
+<!--
+{
+  "slug": "studio-playbook-bot",
+  "title": "Studio 4: Build a bot for your playbook",
+  "intro": "Expertise that lives in one person's head is lost when they are busy or leave. In this studio you turn a firm playbook into reusable instructions, then test them before anyone relies on them.",
+  "tryIt": {
+    "tool": "A tool that saves custom instructions, such as a ChatGPT project, a Claude project or a Gemini Gem",
+    "prompt": "You review limitation-of-liability clauses for a made-up firm. Apply only the playbook below. For each clause I give you, answer \"acceptable,\" \"negotiate,\" \"must change\" or \"partner approval needed,\" quote the words that decide it and name the rule you applied. If the playbook does not cover something, say so. Playbook: [paste the firm playbook from the matter file]"
+  },
+  "quiz": {
+    "q": "Before colleagues use your playbook bot, what should you have?",
+    "opts": [
+      "A catchy name that colleagues will easily remember",
+      "Approval from the company that made the AI model",
+      "A written promise from the bot that it follows the playbook",
+      "Test clauses with known answers, and the results"
+    ],
+    "correct": 3,
+    "feedback": "An evaluation set, test cases with known right answers, shows whether the bot follows the playbook. Run it again whenever the playbook, the instructions or the model changes."
+  },
+  "scenarios": [
+    {
+      "q": "Your bot marks Test C as acceptable. The expected answer is \"must change.\" What should you do?",
+      "opts": [
+        "Change the expected answer so it matches what the bot said",
+        "Fix the instructions, then rerun every test",
+        "Delete Test C from the evaluation set and carry on",
+        "Let colleagues use the bot and warn them about Test C"
+      ],
+      "correct": 1,
+      "feedback": "A failed test is the point of testing. Find why it missed the confidentiality carve-out, fix the instructions, then rerun all the tests, because a fix for one case can break another."
+    },
+    {
+      "q": "The firm updates Rule 4 of the playbook. What else has to happen?",
+      "opts": [
+        "The owner updates the bot, reruns the tests and signs off",
+        "Nothing, since the bot will notice the change on its own",
+        "Users should ignore Rule 4 until the end of the year",
+        "Build a brand-new bot from scratch for every rule change"
+      ],
+      "correct": 0,
+      "feedback": "A bot needs an owner. When the playbook changes, the owner updates the instructions, reruns the evaluation set and records the result."
+    }
+  ],
+  "tech": "Custom instructions work like a saved system prompt. Including one or two worked examples of a clause and its correct marking, called few-shot prompting, usually makes the output more consistent. Researchers built a public set of more than 500 contracts, marked up by lawyers, to test clause-finding, and found models did only moderately well. That is why your own small test set, built from your playbook, matters more than general claims.",
+  "checklist": [
+    "Write the playbook rules into the instructions in plain words.",
+    "Require the bot to quote the deciding words and name the rule it applied.",
+    "Tell it to say when the playbook does not cover something.",
+    "Build a test set of clauses with known answers before anyone uses it.",
+    "Record which tests pass, fix the instructions and rerun every test after each change.",
+    "Name an owner who reruns the tests when the playbook or the model changes."
+  ],
+  "log": [
+    "Your bot's instructions, in short:",
+    "Test results: which of tests A to E passed the first time, and which failed?",
+    "What you changed, and the results after rerunning every test:"
+  ],
+  "sources": [
+    {"title": "Tom B. Brown et al., *Language Models Are Few-Shot Learners*, 33 Advances in Neural Information Processing Systems 1877 (2020)", "url": "https://proceedings.neurips.cc/paper/2020/hash/1457c0d6bfcb4967418bfb8ac142f64a-Abstract.html"},
+    {"title": "Dan Hendrycks, Collin Burns, Anya Chen & Spencer Ball, *CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review*, Proc. NeurIPS Datasets and Benchmarks Track (2021)", "url": "https://datasets-benchmarks-proceedings.neurips.cc/paper/2021/hash/6ea9ab1baa0efb9e19094440c317e21b-Abstract-round1.html"}
+  ]
+}
+-->
+<h2>The studio</h2>
+<p>You build a reusable reviewer from the Calder Row playbook in the matter file, then test it on five clauses whose right answers you already know. Most AI chat tools let you save instructions, such as projects, custom assistants or Gems. Any of them works for this studio.</p>
+<h2>Why it works</h2>
+<p>Saved instructions with a worked example or two make a model's answers more consistent.[[1]] But consistency is not accuracy. When researchers tested AI models on more than 500 contracts marked up by lawyers, the models found key clauses only moderately well.[[2]] A short test set built from your own playbook tells you whether this bot can be trusted with this job.</p>
+<p>A bot that colleagues use is a tool you are responsible for. Supervising AI use includes making sure the tools people rely on actually work.</p>
+<h2>Steps</h2>
+<ol class="steps">
+<li><strong>Write the instructions.</strong> Paste the playbook into a saved project or custom assistant, using the Try it prompt as a start.</li>
+<li><strong>Run the tests.</strong> Give it tests A to E from the matter file, one at a time. Record its marking and the rule it named.</li>
+<li><strong>Score it.</strong> Compare each result with the expected answer.</li>
+<li><strong>Fix and rerun.</strong> Change the instructions to fix each miss, then rerun all five tests.</li>
+<li><strong>Write a one-line owner note:</strong> who owns the bot, and when the tests must be rerun.</li>
+</ol>
+<h2>How it goes wrong</h2>
+<ul>
+<li><strong>No tests.</strong> The bot sounds confident, so nobody notices it ignores Rule 2.</li>
+<li><strong>Fixing one case only.</strong> A change that fixes Test C quietly breaks Test E.</li>
+<li><strong>No owner.</strong> The playbook changes, the bot does not, and people keep using the old rules.</li>
+</ul>

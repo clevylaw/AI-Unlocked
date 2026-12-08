@@ -1,0 +1,83 @@
+<!--
+{
+  "slug": "studio-coach",
+  "title": "Studio 5: AI as coach, not answer key",
+  "intro": "AI can make you faster today and weaker tomorrow, or it can make you better. In this studio you set it up to question you instead of answering for you.",
+  "tryIt": {
+    "tool": "ChatGPT, Claude or Gemini",
+    "prompt": "Act as a coach, not an answer key. I am learning how Westbrook courts treat limitation clauses in consumer storage contracts. Do not give me the answer. Ask me one question at a time, wait for my reply, and give a hint only if I am stuck. After five questions, tell me what I got right, what I missed and which source in my file I should reread. Sources: [paste the case library]"
+  },
+  "quiz": {
+    "q": "In the 2025 study, what made the difference between the AI tutor that helped learning and the one that hurt it?",
+    "opts": [
+      "The tutor that helped used a much larger and newer model",
+      "The helpful tutor guided with hints instead of answers",
+      "The helpful tutor was only available on the weekends",
+      "There was no real difference between the two tutors"
+    ],
+    "correct": 1,
+    "feedback": "Both tutors used GPT-4. The one with safeguards guided students instead of handing them answers, and that largely avoided the harm to learning."
+  },
+  "scenarios": [
+    {
+      "q": "You supervise a new paralegal learning contract review. Which use of AI builds their skill most?",
+      "opts": [
+        "Let them paste each clause into a chatbot and copy the result",
+        "Ban AI completely until they have five years of experience",
+        "Have the AI mark the clauses while the paralegal only proofreads",
+        "They mark clauses first, then an AI coach questions them"
+      ],
+      "correct": 3,
+      "feedback": "Trying first and then being questioned builds judgment. Copying answers builds dependence, as the 2025 study found."
+    },
+    {
+      "q": "Why can practice with an AI that gives answers feel like learning when it is not?",
+      "opts": [
+        "Because AI answers are always too short to learn anything from",
+        "Doing well in practice is a poor guide to what you learned",
+        "Because people can only really learn from printed books",
+        "Because the AI changes its answers every time you ask"
+      ],
+      "correct": 1,
+      "feedback": "Research on learning versus performance shows that doing well while practicing can hide how little sticks. Being quizzed, the harder route, is what lasts."
+    }
+  ],
+  "tech": "Coaching prompts work best when they set rules the model must follow: ask one question at a time, wait for a reply, give a hint before an answer and end with a summary of gaps. Many tools let you save this as custom instructions, so a trainee starts every session in coaching mode. Some education platforms build this in as a coaching setting. Quizzing yourself, called retrieval practice, is one of the study methods with the strongest research support.",
+  "checklist": [
+    "Try the task yourself before you ask the AI anything.",
+    "Tell the AI to ask questions and give hints, not answers.",
+    "Answer in your own words before you read any hint.",
+    "End each session by listing what you missed and what to reread.",
+    "Test yourself later without AI to see what stuck.",
+    "When training others, have them try first and use AI to question their reasoning."
+  ],
+  "log": [
+    "The coaching rules you gave the AI:",
+    "Two questions the coach asked that you could not answer at first:",
+    "What you could explain afterward, without AI, that you could not before:"
+  ],
+  "sources": [
+    {"title": "Hamsa Bastani et al., *Generative AI Without Guardrails Can Harm Learning: Evidence from High School Mathematics*, 122 Proc. Nat'l Acad. Sci. e2422633122 (2025)", "url": "https://doi.org/10.1073/pnas.2422633122"},
+    {"title": "Nicholas C. Soderstrom & Robert A. Bjork, *Learning Versus Performance: An Integrative Review*, 10 Perspect. Psychol. Sci. 176 (2015)", "url": "https://doi.org/10.1177/1745691615569000"},
+    {"title": "John Dunlosky et al., *Improving Students' Learning With Effective Learning Techniques*, 14 Psychol. Sci. Pub. Int. 4 (2013)", "url": "https://doi.org/10.1177/1529100612453266"}
+  ]
+}
+-->
+<h2>The studio</h2>
+<p>You use AI to learn the Westbrook law in the matter file, not to summarize it for you. The AI asks, you answer, and it gives hints only when you are stuck. This is also how to use AI to train junior lawyers and paralegals without weakening their skills.</p>
+<h2>Why it works</h2>
+<p>In a 2025 field experiment with nearly a thousand students, a standard chatbot raised grades while students had it and lowered them once it was taken away. A tutor built to give hints instead of answers largely avoided that harm.[[1]] Doing well during practice is a poor guide to what you learned,[[2]] and being quizzed is one of the study methods with the strongest research support.[[3]]</p>
+<h2>Steps</h2>
+<ol class="steps">
+<li><strong>Answer one question cold.</strong> Without AI, write two sentences on when a limitation clause is enforceable in Westbrook.</li>
+<li><strong>Start a coaching session</strong> with the Try it prompt and the case library.</li>
+<li><strong>Answer each question in your own words</strong> before asking for a hint.</li>
+<li><strong>Get the gap list</strong> at the end, and reread what it points you to.</li>
+<li><strong>Test yourself tomorrow</strong> without AI. Write the two sentences again and compare.</li>
+</ol>
+<h2>How it goes wrong</h2>
+<ul>
+<li><strong>Asking for the answer "just this once."</strong> The coaching only works if the answer comes from you.</li>
+<li><strong>Accepting hints too fast.</strong> The struggle before the hint is where the learning happens.</li>
+<li><strong>Training juniors with answer mode.</strong> They look productive now and struggle on their own later.</li>
+</ul>
