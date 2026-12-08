@@ -18,7 +18,7 @@ Every page is generated. Edit the files in `src/`, then run the build.
 | Recorded read-aloud audio | `audio/` (made by `make_audio.py`) |
 | Practice lab exercises (spot the fake citation, Can I use AI for this?) | `src/practice.json` (content) and `assets/practice.js` (how they work) |
 | How this course was checked page | `src/how-verified.html` |
-| AI studio (module 8): lessons `src/lessons/8-*.html` with a `log` field for the studio log; the made-up matter file | `src/matter-file.html`. Studio lessons are not recorded; `make_audio.py` skips slugs starting with `studio-`. |
+| AI studio (module 8): lessons `src/lessons/8-*.html` with a `log` field for the studio log; the made-up matter file | `src/matter-file.html`. |
 | What changed page | `src/changes.json`. Add an entry whenever a lesson changes because the law, a rule or a case changed. |
 
 ```bash

@@ -12,6 +12,7 @@ text, so only blocks whose words changed are recorded again, and old files are d
 The API key is read from the SPEECHIFY_API_KEY environment variable, or from the file
 ~/.config/ai-unlocked/speechify_api_key. It is never stored in this repository.
 """
+import socket
 import base64, json, os, re, sys, time, urllib.error, urllib.request
 import build
 
@@ -37,8 +38,6 @@ def lesson_scripts():
         m = re.search(r'<script type="application/json" id="read-data">(.*?)</script>', open(page, encoding="utf-8").read(), re.S)
         if not m:  # redirect pages for old addresses
             continue
-        if slug.startswith("studio-"):  # the advanced AI studio lessons are not recorded; they use the device voice
-            continue
         out[slug] = [b["t"] for b in json.loads(m.group(1).replace("<\\/", "</"))["blocks"]]
     return out
 
@@ -62,6 +61,12 @@ def speak(key, text):
                 time.sleep(wait)
                 continue
             sys.exit(f"Speechify returned {e.code}: {detail}")
+        except (socket.timeout, TimeoutError, ConnectionError) as e:
+            if attempt < 5:
+                print(f"  timed out, trying again", flush=True)
+                time.sleep(2 ** attempt * 2)
+                continue
+            sys.exit(f"Speechify timed out repeatedly: {e}")
         except urllib.error.URLError as e:
             if attempt < 5:
                 time.sleep(2 ** attempt * 2)
