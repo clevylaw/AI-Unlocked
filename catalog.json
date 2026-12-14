@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastChecked": "2026-12-07"
+    "lastChecked": "2026-12-14"
   },
   "tools": [
     {
@@ -572,7 +572,7 @@
     {
       "id": "gpt-6",
       "current": true,
-      "desc": "OpenAI's current models. In November 2026 it released GPT-6.2 Astra, its most capable model for hard projects, and GPT-6.2 Sol, a cheaper model for everyday work. ChatGPT's free plan uses GPT-6 Luna.",
+      "desc": "OpenAI's current models. In December 2026 it released GPT-6.3 Astra, its most capable model for hard projects. It can take in sound and video, and it can keep working on one task for hours. GPT-6.2 Sol is a cheaper model for everyday work. ChatGPT's free plan uses GPT-6 Luna.",
       "kind": "Flagship",
       "maker": "OpenAI",
       "name": "GPT-6 family",
