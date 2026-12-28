@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastChecked": "2026-12-21"
+    "lastChecked": "2026-12-28"
   },
   "tools": [
     {
@@ -563,7 +563,7 @@
     {
       "id": "claude-5",
       "current": true,
-      "desc": "Anthropic's current models. They include Haiku 5.5, Sonnet 5.5 and Opus 5.5, plus Claude Fable 5.2, its most capable public model, released in November 2026. Claude Mythos 5.2 is the same model without some of Fable's safety limits for cybersecurity and biology, and only approved organizations can use it.",
+      "desc": "Anthropic's current models. They include Haiku 5.5, Sonnet 5.6 and Opus 5.6 (the last two came out in December 2026), plus Claude Fable 5.2, its most capable public model, released in November 2026. Claude Mythos 5.2 is the same model without some of Fable's safety limits for cybersecurity and biology, and only approved organizations can use it.",
       "kind": "Flagship",
       "maker": "Anthropic",
       "name": "Claude 5 family",
