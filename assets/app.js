@@ -703,12 +703,34 @@
       $$(".catalog-status").forEach(x => { x.textContent = ""; });
       if (toolsGrid) toolsGrid.innerHTML = '<p class="empty">The list of tools didn\'t load. Refresh the page to try again.</p>';
       if (modelsBox) modelsBox.innerHTML = '<p class="empty">The list of models didn\'t load. Refresh the page to try again.</p>';
+      ["#model-news", "#model-abilities"].forEach(id => { const b = $(id); if (b) b.innerHTML = '<p class="empty">This part didn\'t load. Refresh the page to try again.</p>'; });
       return;
     }
     const d = fmtDate(cat.meta && cat.meta.lastChecked);
     $$(".catalog-status").forEach(x => { x.textContent = d ? `Last checked ${d}` : ""; });
     if (toolsGrid) renderTools(cat.tools || []);
-    if (modelsBox) renderModels(cat.models || []);
+    if (modelsBox) { renderUpdates(cat.updates || []); renderAbilities(cat.capabilities || []); renderModels(cat.models || []); }
+  }
+  const slugOk = x => typeof x === "string" && /^[a-z0-9]+(-[a-z0-9]+)*$/.test(x);
+  function renderUpdates(updates) {
+    // The newest quarter's note on what changed, from catalog.json "updates" (newest last).
+    const box = $("#model-news"); if (!box) return;
+    const u = [...updates].filter(x => x && x.period && Array.isArray(x.items)).pop();
+    if (!u) { box.closest("section")?.remove(); return; }
+    const d = fmtDate(u.checkedOn);
+    box.innerHTML = `<div class="callout model-news"><p class="label">${esc(u.period)}${d ? ` <span class="checked-on">Checked ${esc(d)}</span>` : ""}</p>
+      <ul>${u.items.map(i => `<li>${esc(curly(i))}</li>`).join("")}</ul>${u.meaning ? `<p class="news-meaning"><strong>What it means for legal work.</strong> ${esc(curly(u.meaning))}</p>` : ""}</div>`;
+  }
+  function renderAbilities(abilities) {
+    // What today's models can do, from catalog.json "capabilities", each with the date it was last checked.
+    const box = $("#model-abilities"); if (!box) return;
+    const live = abilities.filter(a => a && a.name && a.desc);
+    if (!live.length) { box.closest("section")?.remove(); return; }
+    box.innerHTML = live.map(a => { const d = fmtDate(a.checkedOn); return `<article class="tool-row ability-row">
+        <div class="tool-id"><h3>${esc(a.name)}</h3>${d ? `<p class="tool-maker">Checked ${esc(d)}</p>` : ""}</div>
+        <div class="tool-body"><p class="tool-desc">${esc(curly(a.desc))}</p>
+          <dl class="tool-facts">${a.legal ? `<div><dt>For legal work</dt><dd>${esc(curly(a.legal))}</dd></div>` : ""}${slugOk(a.lesson) ? `<div><dt>Learn more</dt><dd><a href="${ROOT}lessons/${a.lesson}/">Read the lesson</a></dd></div>` : ""}</dl></div>
+      </article>`; }).join("");
   }
   const hue = s => ["violet", "magenta", "berry", "coral", "crimson", "plum"][[...s].reduce((a, c) => a + c.charCodeAt(0), 0) % 6];
   const safeUrl = u => (typeof u === "string" && u.startsWith("https://")) ? u : null;
@@ -754,7 +776,7 @@
       let g = groups.find(x => x.id === id); if (!g) groups.push(g = { id, name, items: [] });
       g.items.push(m);
     }
-    modelsBox.innerHTML = groups.map(g => `<section class="model-era" aria-label="${esc(g.id)}: ${esc(g.name)}"><h2 class="era-label"><span class="era-years">${esc(g.id)}</span> ${esc(g.name)}</h2>
+    modelsBox.innerHTML = groups.map(g => `<section class="model-era" aria-label="${esc(g.id)}: ${esc(g.name)}"><h3 class="era-label"><span class="era-years">${esc(g.id)}</span> ${esc(g.name)}</h3>
       <div class="models-row">${g.items.map(m => `<article class="card model-card${m.current ? " is-current" : ""}">
         <div class="model-badges">${m.current ? '<span class="model-badge current">In use today</span>' : ""}<span class="model-badge">${esc(KIND[m.kind] || m.kind)}</span></div>
         <h3 class="model-name">${esc(m.name)}</h3><p class="model-maker">${esc(m.maker)} · ${esc(m.year)}</p>

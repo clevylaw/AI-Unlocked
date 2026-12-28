@@ -624,14 +624,21 @@ def build_pages(course):
 
     # Tools
     body = '''<div class="filters" id="tools-filter" role="group" aria-label="Show tools of one kind"></div>
-<div class="tools-list" id="tools-grid"><p class="empty">Loading the list of tools…</p></div>'''
+<div class="tools-list" id="tools-grid"><p class="empty">Loading the list of tools…</p><noscript><p class="empty">This list needs JavaScript. Turn it on in your browser to see the list, which is checked every week.</p></noscript></div>'''
     out["tools/"] = page("tools/", key="tools", title="AI tools", body=body,
                          intro='AI tools built for legal work, plus popular general tools. Each one shows what it is good for, what it costs and something to try first. A listing is not a recommendation. Use only tools your employer or school has approved for client or graded work. <span class="status-pill catalog-status"></span>',
                          desc="A plain-English guide to legal AI tools and popular general AI tools: what each is good for, what it costs and a first thing to try. Checked every week.")
-    body = '''<div id="models-timeline"><p class="empty">Loading the list of models…</p></div>'''
+    nojs = '<noscript><p class="empty">This list needs JavaScript. Turn it on in your browser to see the list, which is checked every week.</p></noscript>'
+    body = f'''<section class="models-part" aria-labelledby="news-h"><h2 id="news-h">What changed this quarter</h2>
+<div id="model-news"><p class="empty">Loading…</p></div></section>
+<section class="models-part" aria-labelledby="abilities-h"><h2 id="abilities-h">What today's models can do</h2>
+<p class="muted">What the main models can do now, what it means for legal work and when each line was last checked. The <a href="../lessons/studio-test-a-new-model/">model testing studio</a> shows how to judge a new model on your own tasks.</p>
+<div id="model-abilities"><p class="empty">Loading…</p></div></section>
+<section class="models-part" aria-labelledby="timeline-h"><h2 id="timeline-h">The models that shaped AI</h2>
+<div id="models-timeline"><p class="empty">Loading the list of models…</p>{nojs}</div></section>'''
     out["models/"] = page("models/", key="models", title="AI models", body=body,
-                          intro=f'A model is the AI system inside an app. These are the models that shaped AI, from 2017 to today. The lesson <a href="../lessons/choosing-an-ai-model/">Choosing an AI model</a> explains how they differ. <span class="status-pill catalog-status"></span>',
-                          desc="A timeline of the AI models that shaped AI, from 2017 to today, explained in plain English. Checked every week.")
+                          intro=f'A model is the AI system inside an app. This page shows what changed lately, what today\'s models can do and the models that shaped AI, from 2017 to today. The lesson <a href="../lessons/choosing-an-ai-model/">Choosing an AI model</a> explains how they differ. <span class="status-pill catalog-status"></span>',
+                          desc="What changed in AI models this quarter, what today's models can do for legal work, and a timeline of the models that shaped AI, in plain English. Checked every week.")
 
     # Glossary
     terms = sorted(course["glossary"], key=lambda g: g["term"].lower())

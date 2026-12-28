@@ -13,7 +13,7 @@ Every page is generated. Edit the files in `src/`, then run the build.
 | Page template and all page text outside lessons | `build.py` |
 | Look and layout | `assets/site.css` |
 | Progress, paths, quizzes, read-aloud, certificates | `assets/app.js` |
-| AI tools and AI models lists | `catalog.json`, updated every Monday by a cloud routine that follows `docs/weekly-update.md` and checks its work with `scripts/check_catalog.py` |
+| AI tools and AI models lists, plus the AI models page's "What today's models can do" and quarterly "What changed" notes | `catalog.json`, updated every Monday by a cloud routine that follows `docs/weekly-update.md` and checks its work with `scripts/check_catalog.py` |
 | Monthly check of the laws, rules and cases the lessons rely on | A cloud routine that follows `docs/law-check.md` and writes its findings to `docs/law-check-report.md`. It never changes lessons. |
 | Recorded read-aloud audio | `audio/` (made by `make_audio.py`) |
 | Practice lab exercises (spot the fake citation, Can I use AI for this?) | `src/practice.json` (content) and `assets/practice.js` (how they work) |

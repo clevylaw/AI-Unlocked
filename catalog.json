@@ -587,5 +587,76 @@
       "name": "Gemini 4 family",
       "year": 2026
     }
+  ],
+  "capabilities": [
+    {
+      "id": "long-documents",
+      "name": "Long documents",
+      "checkedOn": "2026-12-28",
+      "lesson": "tokens-and-context",
+      "desc": "The main chatbots can read files of hundreds of pages in one go, such as a full set of contracts or a long deposition.",
+      "legal": "Ask for page or paragraph numbers with every answer and check them. Details in the middle of a long file are the easiest to miss."
+    },
+    {
+      "id": "scans-and-pictures",
+      "name": "Scans, photos and handwriting",
+      "checkedOn": "2026-12-28",
+      "lesson": "ai-that-sees-and-hears",
+      "desc": "Models can read scanned pages, photos, charts and many kinds of handwriting.",
+      "legal": "Check names, numbers and dates against the original. Faint or handwritten text is where errors creep in."
+    },
+    {
+      "id": "speech-and-video",
+      "name": "Speech, sound and video",
+      "checkedOn": "2026-12-28",
+      "lesson": "ai-that-sees-and-hears",
+      "desc": "Many models turn speech into text and hold spoken conversations. Some newer models can also take in sound and video files.",
+      "legal": "Treat transcripts as drafts, and check recording laws before you record anyone."
+    },
+    {
+      "id": "web-search",
+      "name": "Web search with links",
+      "checkedOn": "2026-12-28",
+      "lesson": "checking-ai-legal-research",
+      "desc": "Chatbots can search the web and link to the pages they used.",
+      "legal": "Open each link. A real page can still be summed up wrongly, and a web search is not a legal research database."
+    },
+    {
+      "id": "thinking",
+      "name": "Thinking before answering",
+      "checkedOn": "2026-12-28",
+      "lesson": "choosing-an-ai-model",
+      "desc": "Thinking models work through a problem step by step before they answer, which helps with analysis, math and planning.",
+      "legal": "Careful reasoning can still rest on a made-up case or quote. Check every authority."
+    },
+    {
+      "id": "agents",
+      "name": "Working on its own",
+      "checkedOn": "2026-12-28",
+      "lesson": "ai-agents",
+      "desc": "Agents carry out tasks with many steps, using tools such as search and files, and some can keep working on one task for hours.",
+      "legal": "Decide which steps need a person's approval, and review the record of what the agent did."
+    },
+    {
+      "id": "connections",
+      "name": "Connecting to your systems",
+      "checkedOn": "2026-12-28",
+      "lesson": "mcp-servers",
+      "desc": "AI assistants can connect to other software, such as document systems and research tools, often through a shared standard called MCP.",
+      "legal": "Each connection can reach client information. Limit what it can see and do, and use only connections your organization has approved."
+    }
+  ],
+  "updates": [
+    {
+      "id": "2026-q4",
+      "period": "October to December 2026",
+      "checkedOn": "2026-12-28",
+      "items": [
+        "Google introduced its Gemini 4 models in October. Gemini 4 Argon is the most capable, and a faster, cheaper Neon model followed in November.",
+        "Anthropic released Claude Fable 5.2 in November as its most capable public model, followed by new Sonnet and Opus models in December.",
+        "OpenAI released GPT-6.3 Astra in December. It can take in sound and video and keep working on one task for hours."
+      ],
+      "meaning": "Models now take on longer tasks with less help. That makes it more important to decide which steps need a person's approval, to keep a record of what the AI did and to test a new model on your own tasks before you rely on it."
+    }
   ]
 }

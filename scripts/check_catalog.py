@@ -61,6 +61,47 @@ for key, required in (("tools", ["id", "name", "maker", "cat", "price", "url", "
         n = sum(1 for x in items if x.get("current") is True)
         if not 2 <= n <= 6: bad(f"models: {n} entries are marked current; keep about 2 to 5")
 
+# What today's models can do, and the quarterly note on what changed (both shown on the AI models page)
+DATE = r"\d{4}-\d{2}-\d{2}"
+caps = cat.get("capabilities", [])
+if not isinstance(caps, list):
+    bad("capabilities: must be a list")
+    caps = []
+cap_ids = [x.get("id") for x in caps]
+for dup in {i for i in cap_ids if cap_ids.count(i) > 1}:
+    bad(f"capabilities: duplicate id {dup}")
+lessons_dir = os.path.join(ROOT, "src", "lessons")
+lesson_slugs = set()
+for fn in os.listdir(lessons_dir):
+    m = re.search(r'"slug":\s*"([a-z0-9-]+)"', open(os.path.join(lessons_dir, fn), encoding="utf-8").read(2000))
+    if m:
+        lesson_slugs.add(m.group(1))
+for x in caps:
+    w = f"capabilities/{x.get('id')}"
+    for f in ("id", "name", "desc", "legal", "checkedOn"):
+        if not x.get(f):
+            bad(f"{w}: missing {f}")
+    if not re.fullmatch(DATE, str(x.get("checkedOn", ""))):
+        bad(f"{w}: checkedOn must be a YYYY-MM-DD date")
+    if x.get("lesson") and x["lesson"] not in lesson_slugs:
+        bad(f"{w}: lesson {x['lesson']!r} is not a lesson slug")
+    text_ok(w + " desc", x.get("desc")); text_ok(w + " legal", x.get("legal"))
+ups = cat.get("updates", [])
+if not isinstance(ups, list):
+    bad("updates: must be a list")
+    ups = []
+for x in ups:
+    w = f"updates/{x.get('id')}"
+    for f in ("id", "period", "checkedOn", "items"):
+        if not x.get(f):
+            bad(f"{w}: missing {f}")
+    if not re.fullmatch(DATE, str(x.get("checkedOn", ""))):
+        bad(f"{w}: checkedOn must be a YYYY-MM-DD date")
+    for i, item in enumerate(x.get("items") or []):
+        text_ok(f"{w} item {i + 1}", item)
+    if x.get("meaning"):
+        text_ok(w + " meaning", x["meaning"])
+
 if problems:
     print("catalog.json has problems:"); [print(" -", p) for p in problems]; sys.exit(1)
 print(f"catalog.json is OK: {len(cat['tools'])} tools, {len(cat['models'])} models, last checked {cat['meta']['lastChecked']}")
