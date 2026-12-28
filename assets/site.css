@@ -437,6 +437,12 @@ pre.code { background: var(--bg2); border: 1px solid var(--border); border-radiu
 .models-row { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 12px; }
 .model-card { padding: 16px; display: flex; flex-direction: column; gap: 8px; }
 .model-card.is-current { border-color: var(--accent); }
+.models-part { margin-bottom: 40px; }
+.models-part > h2 { font-size: 1.55rem; margin-bottom: 12px; }
+.models-part > .muted { margin-bottom: 6px; max-width: 46rem; }
+.model-news .checked-on { font-weight: 400; color: var(--ink3); margin-left: 6px; text-transform: none; letter-spacing: 0; }
+.model-news .news-meaning { margin-top: 12px; }
+.ability-row .tool-id h3 { font-size: 1.15rem; }
 .model-badges { display: flex; flex-wrap: wrap; gap: 6px; }
 .model-name { font-family: var(--font-display); font-weight: 600; font-size: 1.3rem; line-height: 1.25; }
 .model-maker { font-size: .88rem; color: var(--ink3); }

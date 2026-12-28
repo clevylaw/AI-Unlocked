@@ -200,14 +200,15 @@
       "color": "berry",
       "level": "Advanced",
       "title": "AI studio (advanced)",
-      "desc": "Hands-on studios on one made-up matter: frame before you prompt, make several AI models check each other, ground answers in your sources, build and test a playbook bot, use AI as a coach and work as a team.",
+      "desc": "Hands-on studios on one made-up matter: frame before you prompt, make several AI models check each other, ground answers in your sources, build and test a playbook bot, use AI as a coach, work as a team and test a new model yourself.",
       "recap": [
         "Try the problem yourself and frame the question, the place and the sources before you prompt.",
         "Have one model draft, a second audit against the sources and a third argue the other side. You decide.",
         "Ground answers in the right sources, require quotes and test what the tool does when the answer is not there.",
         "Turn a playbook into saved instructions, test them on known answers and name an owner.",
         "Use AI to question you, not answer for you, so the skill stays with you.",
-        "Work by matter in a shared space with roles, reviews and one person who signs off."
+        "Work by matter in a shared space with roles, reviews and one person who signs off.",
+        "Test every new model on the same small set of tasks with known answers, and compare before you rely on it."
       ],
       "scenario": {
         "q": "Three AI tools agree that clause 9 is unenforceable. The deadline is close. What is still required before the memo goes to the partner?",
@@ -362,7 +363,8 @@
         "5-4",
         "6-2",
         "7-6",
-        "4-7"
+        "4-7",
+        "4-8"
       ]
     },
     "builder": {
@@ -385,12 +387,13 @@
         "1-6",
         "2-2",
         "4-7",
+        "4-8",
         "4-5"
       ]
     },
     "advanced": {
       "name": "Advanced practice",
-      "summary": "For people who already use AI at work. A refresher on your duties and on checking research, then seven hands-on studios on one made-up matter: framing, cross-checking several models, grounding, building and testing a bot, coaching and teamwork.",
+      "summary": "For people who already use AI at work. A refresher on your duties and on checking research, then eight hands-on studios on one made-up matter: framing, cross-checking several models, grounding, building and testing a bot, coaching, teamwork and testing a new model.",
       "steps": [
         "2-1",
         "2-2",
@@ -404,7 +407,8 @@
         "8-4",
         "8-5",
         "8-6",
-        "8-7"
+        "8-7",
+        "8-8"
       ]
     }
   },
@@ -642,6 +646,34 @@
       "def": "The European Union's law on AI. It sorts AI systems by risk, with the strictest duties for high-risk uses such as hiring and credit."
     },
     {
+      "term": "Provider and deployer",
+      "def": "Roles under the EU AI Act. A provider builds an AI system or sells it under its own name. A deployer uses one in its work. Most law firms and legal departments are deployers."
+    },
+    {
+      "term": "General-purpose AI model",
+      "def": "Under the EU AI Act, a model that can do many different tasks, such as the models behind the main chatbots. Its makers have had their own duties since August 2025."
+    },
+    {
+      "term": "AI literacy",
+      "def": "A basic understanding of how AI works, what it does well and where it goes wrong. The EU AI Act asks companies that build or use AI to take reasonable steps to build it in their staff."
+    },
+    {
+      "term": "AI inventory",
+      "def": "A list of every AI tool and AI feature an organization uses, with what each one does, what data it touches, who is responsible for it and when it was last reviewed."
+    },
+    {
+      "term": "NIST AI Risk Management Framework",
+      "def": "A free framework from a U.S. agency for managing the risks of AI. It has four parts: govern, map, measure and manage."
+    },
+    {
+      "term": "Model card",
+      "def": "A document a company publishes with an AI model that describes what it was built for, how it was tested and where it falls short. A system card is a similar, longer report."
+    },
+    {
+      "term": "Indemnity",
+      "def": "A promise in a contract to cover the other side's losses from certain claims. In AI contracts, it often covers claims that the tool or its output infringes someone's rights."
+    },
+    {
       "term": "Bias audit",
       "def": "A test that compares an AI tool's results across groups of people, such as by sex and race, to find unfair differences."
     },
@@ -819,6 +851,9 @@
     ],
     "7-6": [
       "ai-agents-and-data-handling"
+    ],
+    "4-8": [
+      "ai-governance-guide"
     ]
   },
   "layout_history": {

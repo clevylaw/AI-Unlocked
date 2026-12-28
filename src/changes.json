@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-28",
+    "title": "AI laws, governance and what today's models can do",
+    "items": [
+      "The lesson on laws that regulate AI is now two lessons. AI laws in Europe lists each EU AI Act date, explains providers and deployers and covers the GDPR's rules on automated decisions. The new AI laws in the United States covers Illinois's law on AI in hiring, the federal lawsuit over Colorado's law and a first check for which laws apply.",
+      "Choosing a legal AI tool adds the contract terms that matter most for AI, such as training on your data, who owns the output, indemnity and notice of model changes, and NIST's four-part framework for the review. The vendor questions resource has a new section on contract terms.",
+      "The in-house lesson and the sample AI policy add an AI inventory and a list of uses that need extra review. The bar guidance resource now covers court policies, trackers of AI court orders and sanctions, and New York City's ethics opinion.",
+      "Keeping up adds what to do when a new model comes out. A new studio, Put a new model to the test, runs six fixed tasks from the studio matter file on any new model.",
+      "The AI models page now shows what changed this quarter and what today's models can do, with the date each line was last checked."
+    ],
+    "lessons": [
+      "laws-that-regulate-ai",
+      "ai-laws-in-the-us",
+      "courts-and-ai",
+      "choosing-a-legal-ai-tool",
+      "ai-in-house",
+      "keeping-up",
+      "studio-test-a-new-model"
+    ]
+  },
+  {
     "date": "2026-12-08",
     "title": "An advanced AI studio, and how the course was checked",
     "items": [

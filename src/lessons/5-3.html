@@ -40,11 +40,23 @@
       ],
       "correct": 2,
       "feedback": "Contract terms and privacy notices need to match what happens in practice. A notice that says one thing while the company does another creates legal risk."
+    },
+    {
+      "q": "A software update adds an AI feature to the document tool the whole company already uses. What should happen next?",
+      "opts": [
+        "Nothing, because the tool was approved before the update",
+        "Turn off every update to the tool from now on",
+        "Add the feature to the AI inventory and review it like a new tool",
+        "Let each employee decide whether to use the new feature"
+      ],
+      "correct": 2,
+      "feedback": "A new AI feature can send data to new places or change how decisions are made. Add it to the inventory and review it the way you would review a new tool."
     }
   ],
   "tech": "Many companies set up an AI review process that sorts proposed uses by risk. Low-risk uses, such as drafting internal emails, get a quick approval. High-risk uses, such as decisions about hiring, credit or customers' rights, get a fuller review of data, testing, human oversight and notices. Frameworks such as the NIST AI Risk Management Framework and the EU AI Act's risk categories are often used as a starting structure.",
   "checklist": [
     "Give employees a simple way to ask before using a new AI tool.",
+    "Keep an AI inventory of every AI tool and feature in use, with an owner and a review date.",
     "Review what data each tool touches, where it goes and what the contract promises.",
     "Flag high-risk uses, such as hiring, credit and access to services, for legal review before launch.",
     "Check the audits and notices the law requires for those uses.",
@@ -66,11 +78,19 @@
 </ul>
 <h2>The rules</h2>
 <p>Some AI helps decide who gets hired, who gets a loan or who gets a service. Special laws can apply to those uses. Examples are New York City's bias-audit law for hiring tools[[1]] and the EU AI Act's rules for high-risk uses.[[2]] Customers also ask more and more how the company uses AI with their data, so contract terms and privacy notices need to match what happens in practice.</p>
-<p>The legal team usually approves tools, writes the company's AI policy and gives employees a simple way to ask before using a new tool. The <a href="page:resources">vendor questions</a> resource can help with approvals.</p>
+<p>The legal team usually approves tools, writes the company's AI policy and gives employees a simple way to ask before using a new tool. A policy that works in practice covers four things.</p>
+<ul>
+<li><strong>Approved tools.</strong> Which tools may be used with company and customer data, and who approves new ones.</li>
+<li><strong>Uses that need extra review.</strong> Decisions about people, anything that talks to customers without a person checking it, and AI agents that can act without a person approving each step.</li>
+<li><strong>An AI inventory.</strong> A list of every AI tool and AI feature in use, with what data it touches, who is responsible for it and when it was last reviewed. AI laws apply to particular uses, so you need to know where AI is used to know which laws apply.</li>
+<li><strong>Vendor contracts.</strong> Terms on training with your data, who owns the output and notice before the vendor changes the AI model. The <a href="lesson:choosing-a-legal-ai-tool">Choosing a legal AI tool</a> lesson lists the terms to ask for.</li>
+</ul>
+<p>Training belongs in the policy too. If the company uses AI in the EU, the EU AI Act expects it to take reasonable steps to build their understanding of AI.[[2]] The <a href="../../resources/sample-ai-policy/">sample AI policy</a> and <a href="../../resources/vendor-questions/">vendor questions</a> resources are places to start.</p>
 <h2>How it goes wrong</h2>
 <ul>
 <li><strong>Tools nobody approved.</strong> Teams start using AI on customer or employee data before legal hears about it.</li>
 <li><strong>A high-risk use slips through.</strong> A hiring or credit tool goes live without the audit or notices the law requires.</li>
 <li><strong>Promises that do not match practice.</strong> A privacy notice says customer data is never used with AI, but it is.</li>
+<li><strong>An inventory that falls behind.</strong> A software update switches on an AI feature in a tool the company already uses, and it never reaches the list or the review.</li>
 </ul>
 <div class="callout"><p class="label">Legal operations</p><p>Legal operations teams run the business side of a legal department, such as its tools, budget and data. They often lead AI tool trials, measure time saved and train lawyers. The <a href="lesson:choosing-a-legal-ai-tool">Choosing a legal AI tool</a> lesson covers how to run a fair trial.</p></div>

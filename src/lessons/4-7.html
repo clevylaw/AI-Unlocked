@@ -1,11 +1,11 @@
 <!--
 {
   "slug": "laws-that-regulate-ai",
-  "title": "Laws that regulate AI",
-  "intro": "Lawmakers are writing rules for AI itself. Clients will ask about them, and they change often.",
+  "title": "AI laws in Europe",
+  "intro": "The European Union has the most detailed AI law so far, and it can reach companies outside Europe. Clients will ask about it, and its dates have changed.",
   "tryIt": {
     "tool": "A chatbot that can search the web, such as ChatGPT, Gemini or Perplexity",
-    "prompt": "What is the current status of the EU AI Act's rules for high-risk AI systems, and when do they apply? Give the official sources. (Then check the dates on the official EU website yourself, because they have changed.)"
+    "prompt": "What is the current status of the EU AI Act's rules for high-risk AI systems, and when do they apply? Give the official sources. (Then check the dates on the official EU website yourself, because they changed in 2026.)"
   },
   "quiz": {
     "q": "How does the EU AI Act sort AI systems?",
@@ -31,46 +31,49 @@
       "feedback": "The EU AI Act can apply to companies outside the EU that offer AI in the EU. Hiring is one of the high-risk uses."
     },
     {
-      "q": "When does Colorado's 2026 law on automated decisions start?",
+      "q": "Your firm's Paris office starts using a vendor's AI tool to sort job applications. Under the EU AI Act, what is the firm?",
       "opts": [
-        "It took effect in 2024 and has been enforced since then",
-        "January 1, 2027",
-        "It never passed the legislature",
-        "Only after Congress approves it"
-      ],
-      "correct": 1,
-      "feedback": "Colorado's 2024 law never took effect. In May 2026, the state replaced it with a narrower law that starts on January 1, 2027."
-    },
-    {
-      "q": "What does Executive Order 14365 do to state AI laws?",
-      "opts": [
-        "It cancels all state AI laws across the country immediately",
-        "It requires every state to pass its own AI law by 2027",
-        "It sets up a task force to challenge some state laws",
-        "It has no connection to state AI laws of any kind"
+        "A provider, because it chose the tool",
+        "Outside the Act, because the vendor built the tool",
+        "A deployer of a high-risk system, with duties of its own",
+        "Exempt, because law firms are regulated by their bars"
       ],
       "correct": 2,
-      "feedback": "The order told the Justice Department to set up a task force to challenge state AI laws that conflict with federal policy. An executive order does not cancel a state law. Courts decide those challenges."
+      "feedback": "The firm uses the tool, so it is a deployer. Hiring is a high-risk use, so the firm has its own duties, such as following the vendor's instructions and having a person oversee the results. The vendor, as the provider, has more."
+    },
+    {
+      "q": "A bank uses AI alone, with no person involved, to turn down loan applications from people in Spain. Which law already gives those people rights?",
+      "opts": [
+        "None, until the EU AI Act's high-risk rules apply in 2027",
+        "The GDPR, which limits decisions made only by automated means",
+        "Only Spanish banking law, since AI is not covered",
+        "None, because loan decisions are private business choices"
+      ],
+      "correct": 1,
+      "feedback": "The GDPR gives people a general right not to be subject to a decision made only by automated means when it has legal or similarly serious effects, such as turning down a loan. It applies now, on top of any AI law."
     }
   ],
-  "tech": "The EU AI Act entered into force in August 2024 and applies in stages. Bans on certain practices came first, then rules for general-purpose AI models, then rules for high-risk systems. In July 2026, the EU adopted a package of changes called the digital omnibus on AI, Regulation (EU) 2026/1744, which took effect on July 27, 2026. It moves the high-risk deadlines to December 2, 2027, for stand-alone systems and August 2, 2028, for AI built into regulated products. Check the version in force on EUR-Lex before advising anyone. In April 2023, several U.S. federal agencies, including the FTC and the EEOC, issued a joint statement that existing laws on consumer protection and discrimination apply to AI. Agency priorities have shifted since, so check current guidance.",
+  "tech": "The EU AI Act entered into force in August 2024. The July 2026 changes, called the digital omnibus on AI, are Regulation (EU) 2026/1744, which took effect on July 27, 2026. Under the Act, deployers of high-risk systems must use them as the provider instructs, assign trained people to oversee them, keep the logs the system makes and, when the system helps make decisions about people, tell those people. Check the version in force on EUR-Lex before advising anyone.",
   "checklist": [
     "Check whether the EU AI Act applies, including to companies outside the EU that offer AI there.",
-    "Check the current EU deadlines. They changed in 2026.",
-    "Check state laws where the client operates, such as Colorado, Texas and California.",
-    "Check city laws, such as NYC Local Law 144 for hiring tools.",
-    "Remember that existing laws on discrimination, consumer protection and privacy already apply.",
+    "Work out whether the client builds the AI (a provider) or uses it (a deployer). They have different duties.",
+    "Check the current EU deadlines. Several changed in 2026.",
+    "Check the GDPR when the AI uses personal data or makes decisions about people.",
     "Check official sources before advising a client. These laws change often."
   ],
   "sources": [
-    {"title": "Regulation (EU) 2024/1689 (Artificial Intelligence Act), OJ L, 12.7.2024", "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"},
-    {"title": "Regulation (EU) 2026/1744 (Digital Omnibus on AI), OJ L, 24.7.2026", "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj"},
-    {"title": "Exec. Order No. 14365, *Ensuring a National Policy Framework for Artificial Intelligence*, 90 Fed. Reg. 58499 (Dec. 16, 2025)", "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-16/pdf/2025-23092.pdf"},
-    {"title": "Colo. S.B. 24-205 (2024), *Consumer Protections for Artificial Intelligence*", "url": "https://leg.colorado.gov/bills/sb24-205"},
-    {"title": "Colo. S.B. 26-189 (2026), *Automated Decision-Making Technology* (repealing and reenacting S.B. 24-205, effective Jan. 1, 2027)", "url": "https://leg.colorado.gov/bills/sb26-189"},
-    {"title": "Tex. H.B. 149, 89th Leg., R.S. (2025) (Texas Responsible Artificial Intelligence Governance Act, adding Tex. Bus. & Com. Code tit. 11, subtit. D, eff. Jan. 1, 2026)", "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB00149F.htm"},
-    {"title": "Cal. S.B. 53 (2025), *Transparency in Frontier Artificial Intelligence Act*, Stats. 2025, ch. 138", "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"},
-    {"title": "N.Y.C. Local Law 144 of 2021, *Automated Employment Decision Tools* (Dep't of Consumer & Worker Prot.)", "url": "https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page"}
+    {
+      "title": "Regulation (EU) 2024/1689 (Artificial Intelligence Act), OJ L, 12.7.2024",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "title": "Regulation (EU) 2026/1744 (Digital Omnibus on AI), OJ L, 24.7.2026",
+      "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj"
+    },
+    {
+      "title": "Regulation (EU) 2016/679 (General Data Protection Regulation), arts. 22 and 35, OJ L 119, 4.5.2016",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    }
   ]
 }
 -->
@@ -81,14 +84,18 @@
 <div><dt>High risk</dt><dd>Uses that affect people's lives, such as hiring, credit, education and access to public services. These carry strict duties for testing, records, human oversight and transparency.</dd></div>
 <div><dt>Lower risk</dt><dd>Lighter duties, such as telling people they are talking to a chatbot or that content was made by AI.</dd></div>
 </dl>
-<p>The law applies in stages. In July 2026, the EU adopted changes that moved the main high-risk deadlines to December 2, 2027, and August 2, 2028.[[2]] The law can also apply to companies outside the EU that offer AI in the EU. Always check the current dates.</p>
-<h2>The United States</h2>
-<p>The U.S. has no single law that covers all AI. Rules come from several places.</p>
+<h2>Who has which duties</h2>
+<p>The Act gives different duties to different roles. A <strong>provider</strong> builds an AI system or sells it under its own name. A <strong>deployer</strong> uses one in its work. Most law firms and legal departments are deployers. Providers carry most of the duties, but deployers of high-risk systems have duties too, such as using the system as instructed and having a person oversee its results.[[1]] The law can also apply to companies outside the EU that offer AI in the EU.</p>
+<h2>When each part applies</h2>
+<p>The law applies in stages. The EU moved some dates in July 2026.[[2]]</p>
 <ul>
-<li><strong>Federal policy.</strong> In December 2025, Executive Order 14365 told the Justice Department to set up a task force to challenge state AI laws that conflict with federal policy.[[3]] An executive order does not cancel a state law. Courts decide those challenges.</li>
-<li><strong>Existing laws.</strong> Laws against discrimination, unfair business practices and privacy violations already apply when AI is used.</li>
-<li><strong>States.</strong> Colorado passed a broad AI law in 2024,[[4]] but it never took effect. In May 2026, the state replaced it with a narrower law that starts on January 1, 2027.[[5]] It covers computer systems that help make big decisions about people, such as jobs, housing, loans, insurance and health care. A business that uses one must tell people. After a decision that goes against someone, it must explain the system's role, let the person correct wrong data and offer a review by a person. Texas and California have AI laws that took effect on January 1, 2026. Texas bans some harmful uses of AI, such as using it to discriminate on purpose, and requires government agencies to tell people when they are dealing with AI.[[6]] California requires the largest AI developers to publish how they manage serious risks and to report serious safety incidents.[[7]] Other states have passed narrower laws.</li>
-<li><strong>Cities.</strong> New York City's Local Law 144 requires bias audits for AI hiring tools.[[8]]</li>
-<li><strong>Courts and bars.</strong> Court orders and ethics opinions govern how lawyers use AI, as earlier lessons showed.</li>
+<li><strong>February 2, 2025.</strong> The bans took effect. So did a duty for providers and deployers to help their staff understand AI. The 2026 changes softened that duty to taking reasonable steps, such as training.</li>
+<li><strong>August 2, 2025.</strong> Rules for general-purpose AI models, such as the models behind the main chatbots, took effect.</li>
+<li><strong>August 2, 2026.</strong> Transparency rules took effect. For example, people must be told when they are talking to an AI, and deepfakes must be labeled.</li>
+<li><strong>December 2, 2026.</strong> New bans on AI that makes sexual pictures or videos of real people without their consent, or child sexual abuse material. AI tools already on the market must also mark what they make so machines can detect it.</li>
+<li><strong>December 2, 2027.</strong> Rules for stand-alone high-risk systems, such as hiring and credit tools.</li>
+<li><strong>August 2, 2028.</strong> Rules for high-risk AI built into products that are already regulated, such as medical devices.</li>
 </ul>
-<div class="callout"><p class="label">Check current law</p><p>Several of these laws changed in 2026. Treat anything in this lesson as a starting point, and check current official sources before advising a client.</p></div>
+<h2>Privacy law already covers AI</h2>
+<p>When AI uses personal data, privacy laws apply on top of any AI law. Europe's privacy law, the GDPR, gives people a general right not to be subject to a decision made only by automated means when it has legal or similarly serious effects on them, such as turning down a loan. It also requires a written assessment of the risks before using personal data in ways likely to be high risk.[[3]]</p>
+<div class="callout"><p class="label">Check current law</p><p>Several EU dates changed in 2026. Treat this lesson as a starting point, and check the version in force on EUR-Lex before advising a client. The next lesson, <a href="lesson:ai-laws-in-the-us">AI laws in the United States</a>, covers U.S. rules and a first check for which laws apply.</p></div>

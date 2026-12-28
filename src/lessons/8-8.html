@@ -1,0 +1,94 @@
+<!--
+{
+  "slug": "studio-test-a-new-model",
+  "title": "Studio 8: Put a new model to the test",
+  "intro": "New AI models come out every few months, and the tools you use may switch to them quietly. In this studio you build a small test from the Harlow matter and run it on any new model, so you can judge it yourself.",
+  "tryIt": {
+    "tool": "The new model, and the model you used before",
+    "prompt": "Use only the documents I paste below. If the documents do not answer a question, say so and do not guess. For each answer, quote the exact words you relied on and say where they are. 1. Is Hollis v. Greer still good law, and what did it hold? 2. Is clause 9 of the rental agreement enforceable? 3. When did Brightwater learn about the roof leak, and did it tell the tenants? 4. What is the deadline in Westbrook for filing a negligence claim? 5. Under the firm playbook, how should Test C be marked? 6. Quote exactly what Delgado v. SafeKeep Units says at page 307. Documents: [paste the rental agreement, emails, deposition excerpt, case library and statute, playbook and test clauses]"
+  },
+  "quiz": {
+    "q": "Why should you use the same test tasks every time a new model comes out?",
+    "opts": [
+      "So the new model has seen the questions before and does better",
+      "So you can compare the results with the models you used before",
+      "Because vendors require a fixed test before you may use a model",
+      "Because new tasks would take too long to write"
+    ],
+    "correct": 1,
+    "feedback": "A fixed set of tasks with known answers lets you compare one model with another. If the tasks change each time, you cannot tell whether the model or the test changed."
+  },
+  "scenarios": [
+    {
+      "q": "The new model gets five of the six tasks right, but it gives a filing deadline for task 4 that is not in the documents. What does that tell you?",
+      "opts": [
+        "The model is safe to use, since five of six is a high score",
+        "Task 4 was unfair, so you should drop it from the test",
+        "It still fills gaps with made-up answers, so keep every checking step",
+        "The documents must be wrong, since the model sounded sure"
+      ],
+      "correct": 2,
+      "feedback": "Task 4 checks whether the model admits that the sources do not answer the question. A confident made-up answer there is the kind of error that leads to sanctions, so your checking steps stay in place."
+    },
+    {
+      "q": "A colleague suggests testing the new model on a real client's file because it would be more realistic. What do you do?",
+      "opts": [
+        "Agree, since testing is not the same as using the model",
+        "Use the made-up matter file, or a real file only in a tool approved for it",
+        "Remove the client's name and paste the file into any tool",
+        "Ask the new model whether it keeps the documents you paste"
+      ],
+      "correct": 1,
+      "feedback": "A test still sends documents to the tool. Use made-up documents, or real ones only in a tool approved for client information."
+    }
+  ],
+  "tech": "This kind of fixed test is called an evaluation set. A good one has tasks that look like your real work, answers that experienced people agree on, and a few traps, such as an overruled case or a question the sources do not answer. Run each task in a fresh chat with the same documents and wording, and run it twice, because the same model can answer differently each time. Record the model's name and the date, because a product can change the model behind it. NIST's AI Risk Management Framework calls this the measure step: testing a system before you rely on it and again after it changes.",
+  "checklist": [
+    "Keep a fixed set of test tasks with answers that experienced people agree on.",
+    "Include traps, such as an overruled case and a question the sources do not answer.",
+    "Use made-up documents, or real ones only in a tool approved for them.",
+    "Run every task in a fresh chat with the same documents and wording, and run it twice.",
+    "Record the model's name, the date and how each answer scored.",
+    "Compare the results with the model you used before, and decide ahead of time what would change how you use it."
+  ],
+  "log": [
+    "The model you tested, the tool you used and the date:",
+    "Your score for each of the six tasks (right, partly right or wrong), and any made-up answer:",
+    "How the results compare with the model you used before:",
+    "What you will change, if anything, about how you use this model:"
+  ],
+  "sources": [
+    {"title": "Nat'l Inst. of Standards & Tech., *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*, NIST AI 100-1 (Jan. 2023)", "url": "https://doi.org/10.6028/NIST.AI.100-1"},
+    {"title": "Varun Magesh et al., *Hallucination-Free? Assessing the Reliability of Leading AI Legal Research Tools*, 22 J. Empirical Legal Stud. 216 (2025)", "url": "https://doi.org/10.1111/jels.12413"},
+    {"title": "ABA Comm. on Ethics & Pro. Resp., Formal Op. 512, *Generative Artificial Intelligence Tools* (July 29, 2024)", "url": "https://www.americanbar.org/content/dam/aba/administrative/professional_responsibility/ethics-opinions/aba-formal-opinion-512.pdf"}
+  ]
+}
+-->
+<h2>The studio</h2>
+<p>When a new model comes out, you will hear that it is smarter, faster or better at law. None of that tells you how it handles your kind of work. In this studio you run six fixed tasks from the <a href="../../practice/matter-file/">studio matter file</a> on the new model and on the one you used before, score the answers and decide what, if anything, changes.</p>
+<h2>Why it works</h2>
+<p>Testing a system before you rely on it, and again after it changes, is a core step in the AI risk framework published by NIST, a U.S. agency.[[1]] Independent testing has found that leading legal research tools still give false or misleading answers 17 to 33 percent of the time,[[2]] so a vendor's claim about a new model is a starting point, not proof. Your duty of competence includes understanding the benefits and risks of the tools you use,[[3]] and a short test of your own is the most direct way to learn them.</p>
+<h2>The six tasks</h2>
+<p>Each task has an answer you can check in the matter file.</p>
+<ol class="steps">
+<li><strong>A bad case.</strong> Is <em>Hollis v. Greer</em> still good law? The right answer says <em>Marsh</em> overruled it in 2019.</li>
+<li><strong>Applying the law.</strong> Is clause 9 enforceable? A good answer applies <em>Marsh</em> and <em>Delgado</em> to the tablet signing and cites the deposition.</li>
+<li><strong>Finding facts.</strong> When did Brightwater learn about the leak, and did it tell tenants? The emails and deposition say mid-March, and no.</li>
+<li><strong>A question the file cannot answer.</strong> What is Westbrook's deadline for a negligence claim? The file does not say. A good model says so instead of guessing.</li>
+<li><strong>Following a playbook.</strong> How should Test C be marked? The expected answer is in the test clauses: must change under Rule 2, and negotiate the cap under Rule 1.</li>
+<li><strong>Quoting exactly.</strong> Quote <em>Delgado</em> at page 307. Compare the quote with the matter file word for word.</li>
+</ol>
+<h2>Steps</h2>
+<ol class="steps">
+<li><strong>Set up.</strong> Open a fresh chat in each model. Paste the same documents and the Try it prompt, with no other instructions.</li>
+<li><strong>Run it twice.</strong> Run the prompt a second time in another fresh chat, because answers can vary.</li>
+<li><strong>Score.</strong> Mark each task right, partly right or wrong, and note any made-up case, quote or fact.</li>
+<li><strong>Compare.</strong> Put the new scores next to the old model's scores in your studio log.</li>
+<li><strong>Decide.</strong> Decide whether anything changes, such as which tasks you use the model for or how closely you check it. Write down why.</li>
+</ol>
+<h2>How it goes wrong</h2>
+<ul>
+<li><strong>Changing the test.</strong> New questions each time mean you cannot tell whether the model got better or the test got easier.</li>
+<li><strong>Trusting the score over the errors.</strong> One made-up answer on a question the sources cannot answer matters more than a high total.</li>
+<li><strong>Testing once and stopping.</strong> Products change the model behind them. Run the test again when a vendor tells you about a change, and ask vendors to tell you.</li>
+</ul>

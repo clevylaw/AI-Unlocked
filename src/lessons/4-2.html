@@ -51,21 +51,34 @@
       ],
       "correct": 1,
       "feedback": "Put promises about data use and security in the contract, so they can be enforced if something goes wrong."
+    },
+    {
+      "q": "A vendor's contract says it may use \"usage data\" to improve its services. What should you ask before you sign?",
+      "opts": [
+        "Nothing, since every vendor uses the same wording",
+        "Whether usage data includes what you enter and what the tool gives back",
+        "Whether the vendor will lower the price in exchange",
+        "Whether other firms have already agreed to the term"
+      ],
+      "correct": 1,
+      "feedback": "Vague terms can cover your inputs and outputs. Ask what the term includes, and get a written promise that your data will not be used to train or improve models without your agreement."
     }
   ],
   "tech": "A simple test plan has four parts. First, pick 30 to 50 tasks that look like your real work, such as research questions or contracts to review, where experienced lawyers already know the right answer. Second, run them through the tool and record every answer. Third, have lawyers grade the answers for accuracy and for errors that would cause harm. Fourth, repeat the test after major updates. Include the time spent checking when you measure time saved.",
   "checklist": [
     "Pick one task that takes a lot of time and has a clear right answer.",
     "Ask the vendor about data use, security, accuracy testing, sources, access controls and cost.",
-    "Put promises about data use and security in the contract.",
+    "Get contract terms on training, keeping and deleting data, who owns the output, indemnity and notice of model changes.",
     "Run a small trial on made-up or permitted documents, and compare it with work by experienced people.",
     "Count the time spent checking the tool's output, not only the time it saves.",
     "Decide ahead of time what results would make you stop.",
+    "Use the NIST framework's four parts, govern, map, measure and manage, to organize the review.",
     "After you adopt it, write a short policy, train people and review both as things change."
   ],
   "sources": [
     {"title": "Nat'l Inst. of Standards & Tech., *Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile*, NIST AI 600-1 (July 2024)", "url": "https://doi.org/10.6028/NIST.AI.600-1"},
-    {"title": "Varun Magesh et al., *Hallucination-Free? Assessing the Reliability of Leading AI Legal Research Tools*, 22 J. Empirical Legal Stud. 216 (2025)", "url": "https://doi.org/10.1111/jels.12413"}
+    {"title": "Varun Magesh et al., *Hallucination-Free? Assessing the Reliability of Leading AI Legal Research Tools*, 22 J. Empirical Legal Stud. 216 (2025)", "url": "https://doi.org/10.1111/jels.12413"},
+    {"title": "Nat'l Inst. of Standards & Tech., *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*, NIST AI 100-1 (Jan. 2023)", "url": "https://doi.org/10.6028/NIST.AI.100-1"}
   ]
 }
 -->
@@ -80,9 +93,28 @@
 <li><strong>Control.</strong> Can we limit who sees which matters? Can we export or delete our data?</li>
 <li><strong>Cost.</strong> How is it priced, and how will we explain any costs to clients?</li>
 </ul>
-<div class="callout"><p class="label">Get it in writing</p><p>Put promises about data use and security in the contract. Involve whoever handles your IT security and your ethics or risk questions. The <em>Contracting with AI Vendors</em> guide under Further reading has sample clauses.</p></div>
+<h2>Terms to get in the contract</h2>
+<p>A vendor's promises count only if the contract says them. A sales page or a demo can change without notice. These terms matter most for AI tools.</p>
+<ul>
+<li><strong>Training on your data.</strong> Ask for a promise that neither the vendor nor the companies behind its AI models will train or improve models with what you enter or what the tool gives back.</li>
+<li><strong>Keeping and deleting data.</strong> Ask how long your inputs and outputs are kept, and for a promise to delete or return them when you ask and when the contract ends.</li>
+<li><strong>Who owns the output.</strong> Ask for terms that say you own what you put in and what the tool gives back, and that the vendor may use it only to provide the service.</li>
+<li><strong>Indemnity.</strong> Ask the vendor to defend you if someone claims the tool or its output infringes their rights, such as a copyright. Read what the promise leaves out and whether a cap on liability shrinks it.</li>
+<li><strong>Model changes.</strong> Ask for notice before the vendor switches the AI model inside the product, so you can test it again.</li>
+<li><strong>Other companies.</strong> Ask for a list of the other companies that handle your data, such as the AI model provider, and notice before the list changes.</li>
+<li><strong>Security incidents.</strong> Ask how quickly the vendor must tell you about a breach and what help it must give.</li>
+</ul>
+<div class="callout"><p class="label">Bring in the right people</p><p>Involve whoever handles your IT security and your ethics or risk questions. The <a href="../../resources/vendor-questions/">vendor questions</a> resource is a printable list, and the <em>Contracting with AI Vendors</em> guide under Further reading has sample clauses.</p></div>
 <h2>Run a small trial</h2>
 <p>Test the tool with a small group, using made-up documents or documents you are allowed to use. Compare its results with work by experienced people. Count the time spent checking its output as well as the time it saves. Decide ahead of time what would make you stop.</p>
 <p>Two outside sources help. The National Institute of Standards and Technology, a U.S. agency, publishes a free guide to the risks of generative AI and ways to manage them.[[1]] Independent testing has found that leading legal research tools still give false or misleading answers 17 to 33 percent of the time, so a vendor's own numbers are not enough.[[2]]</p>
+<h2>A framework for the whole review</h2>
+<p>NIST also publishes a free, voluntary AI Risk Management Framework that can organize this work. It has four parts, and they fit a legal team's review of any AI tool.[[3]]</p>
+<dl class="kinds">
+<div><dt>Govern</dt><dd>Decide who approves AI tools, what your policy says and who answers for each tool.</dd></div>
+<div><dt>Map</dt><dd>Write down what the tool will be used for, whose data it touches and what could go wrong.</dd></div>
+<div><dt>Measure</dt><dd>Test it on your own tasks, and test again after updates and model changes.</dd></div>
+<div><dt>Manage</dt><dd>Decide what to do about each risk, such as limits on use, extra review, training or not buying.</dd></div>
+</dl>
 <h2>After you adopt it</h2>
-<p>Write a short policy on what the tool may and may not be used for. Train people on how to check its work. Review the policy as the tool and the rules change.</p>
+<p>Write a short policy on what the tool may and may not be used for, and add the tool to your list of approved AI tools. Train people on how to check its work. Review the policy as the tool and the rules change. The <a href="../../resources/sample-ai-policy/">sample AI policy</a> is a place to start.</p>
