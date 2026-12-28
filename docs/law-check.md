@@ -33,7 +33,8 @@ Lessons known to depend on changing law, as of December 2026 (the course was reo
 - 2-4, 2-5, 5-7: *Fletcher v. Experian* (5th Cir. 2026); *Lnu v. Blanche* (9th Cir. 2026)
 - 2-3, 3-5, 3-6: ABA Formal Op. 512; Florida Op. 24-1; Oregon Formal Op. 2026-208; NALA Code of Ethics
 - 3-4: Fed. R. Civ. P. 26(g)
-- 4-7: EU AI Act and Regulation (EU) 2026/1744 deadlines, including the staged dates listed in the lesson (Feb. 2, 2025; Aug. 2, 2025; Aug. 2, 2026; Dec. 2, 2026; Dec. 2, 2027; Aug. 2, 2028) and the softened AI literacy duty; GDPR arts. 22 and 35; Colorado S.B. 26-189 (effective January 1, 2027) and *X.AI LLC v. Weiser* (D. Colo., No. 1:26-cv-01515) and its enforcement stay; Illinois Pub. Act 103-0804 (H.B. 3773); NYC Local Law 144; Texas H.B. 149; California S.B. 53; Executive Order 14365
+- 4-7: EU AI Act and Regulation (EU) 2026/1744 deadlines, including the staged dates listed in the lesson (Feb. 2, 2025; Aug. 2, 2025; Aug. 2, 2026; Dec. 2, 2026; Dec. 2, 2027; Aug. 2, 2028) and the softened AI literacy duty; GDPR arts. 22 and 35
+- 4-8: Colorado S.B. 26-189 (effective January 1, 2027) and *X.AI LLC v. Weiser* (D. Colo., No. 1:26-cv-01515) and its enforcement stay; Illinois Pub. Act 103-0804 (H.B. 3773); NYC Local Law 144; Texas H.B. 149; California S.B. 53; Executive Order 14365
 - 5-4: Oregon Formal Op. 2026-208; ABA Formal Op. 498
 - 5-3: NYC Local Law 144; EU AI Act (including the AI literacy duty in Article 4)
 - 4-2, 8-8: NIST AI 100-1 (AI RMF 1.0); NIST AI 600-1
